@@ -1,0 +1,168 @@
+# Software Requirements Specification
+## For Ingenuity Incubator
+
+Version 0.1<br> 
+Prepared by Team Aquafina <br>
+Weijie Liang - <br>
+Kexin Liu - <br>
+Shanghong Shen - <br>
+Liyang Wang - <br>
+Fang Ye - 400273067 <br>
+**Instructor** : Dr. Jacques Carette <br>
+**Course** : COMPSCI 4ZP6 <br>
+**Date** : 2020-10-08
+  
+
+Table of Contents
+=================
+* [Revision History](#revision-history)
+* 1 [Introduction](#1-introduction)
+  * 1.1 [Document Purpose](#11-document-purpose)
+  * 1.2 [Product Scope](#12-product-scope)
+  * 1.3 [Definitions, Acronyms and Abbreviations](#13-definitions-acronyms-and-abbreviations)
+  * 1.4 [References](#14-references)
+  * 1.5 [Document Overview](#15-document-overview)
+* 2 [Product Overview](#2-product-overview)
+  * 2.1 [Product Perspective](#21-product-perspective)
+  * 2.2 [Product Functions](#22-product-functions)
+  * 2.3 [Product Constraints](#23-product-constraints)
+  * 2.4 [User Characteristics](#24-user-characteristics)
+  * 2.5 [Assumptions and Dependencies](#25-assumptions-and-dependencies)
+  * 2.6 [Apportioning of Requirements](#26-apportioning-of-requirements)
+* 3 [Requirements](#3-requirements)
+  * 3.1 [External Interfaces](#31-external-interfaces)
+    * 3.1.1 [User Interfaces](#311-user-interfaces)
+    * 3.1.2 [Hardware Interfaces](#312-hardware-interfaces)
+    * 3.1.3 [Software Interfaces](#313-software-interfaces)
+  * 3.2 [Functional](#32-functional)
+  * 3.3 [Quality of Service](#33-quality-of-service)
+    * 3.3.1 [Performance](#331-performance)
+    * 3.3.2 [Security](#332-security)
+    * 3.3.3 [Reliability](#333-reliability)
+    * 3.3.4 [Availability](#334-availability)
+  * 3.4 [Compliance](#34-compliance)
+  * 3.5 [Design and Implementation](#35-design-and-implementation)
+    * 3.5.1 [Installation](#351-installation)
+    * 3.5.2 [Distribution](#352-distribution)
+    * 3.5.3 [Maintainability](#353-maintainability)
+    * 3.5.4 [Reusability](#354-reusability)
+    * 3.5.5 [Portability](#355-portability)
+    * 3.5.6 [Cost](#356-cost)
+    * 3.5.7 [Deadline](#357-deadline)
+    * 3.5.8 [Proof of Concept](#358-proof-of-concept)
+* 4 [Verification](#4-verification)
+* 5 [Appendixes](#5-appendixes)
+
+## Revision History
+| Name | Date    | Reason For Changes  | Version   |
+| ---- | ------- | ------------------- | --------- |
+|      |         |                     |           |
+|      |         |                     |           |
+|      |         |                     |           |
+
+## 1. Introduction
+### 1.1 Document Purpose
+This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description for a new web-based e-commerce software which acts as a community marketplace using virtual currency for Reframery. It will mainly explain the purpose of this web application, the user interfaces and the specific functions of the web application. It also explains the constraints of this software and the expected software quality. 
+
+This document is intended for the following stakeholders:
+
+* **The Instructor for 4ZP6**
+
+Dr. Carette is the instructor for the Computer Science Capstone Project: COMP SCI 4ZP6. Dr. Carette designs the requirements and milestones, and will mark all the required documents and the project implementation.  
+
+* **The Teaching Assistants for 4ZP6**
+
+Ethan and Brendan are the teaching assistant for this course, and they will assistant Dr. Carette mark the deliverables, and help students by providing valuable suggestions and feedback.
+
+* **The Client**
+
+The team leaded by Dr. Benson Honig is the client of this project, and they found Reframery which provides entrepreneurship consulting and coaching services for diverse individuals to start new economic activities. Dr. Benson Honig is a professor of Degroote School of Business in McMaster University and the co-founder of Reframery and he will focus on how the product will achieve their team mission - supporting diverse individuals and communities. Dr. Ana Cristina Siqueira is also the co-founder of Reframery, and she will focus on the expected product interfaces and functions. Dr. Sandra Moraes and two students in the their team did some research about community currency and they will focus on the technical solutions in this project.
+
+* **The Aquafina**
+
+The Aquafina is composed of five students enrolled in the Computer Science Capstone Project. They are Weijie Liang, Kexin Liu, Shanghong Shen, Liyang Wang and Fang Ye. The team will be responsible for managing the project effectively and distributing tasks amongst the team members, including requirement gathering, documentation, designing, developing and testing.
+
+* **Users**
+
+The target users are diverse adult individuals who hope to commercialize their products, services and knowledge in the community network, and most the users maybe at the bottom of the pyramid. The web application will be used in Canada, the USA and Brazil in the first stage. Thus, most users will have basic experiences using online transaction software. 
+
+* **Hackers**
+
+Users will have the RC dollars in their personal accounts, and the RC dollars can be used to trade valuable products and services in the transaction software. There maybe some hackers accessing users accounts, and making fraudulent transactions. 
+
+### 1.2 Product Scope
+
+The Ingenuity Incubator is a web-based e-commerce software where people can trade their products and service including knowledge using virtual community currency. Users can create their lists of product or service details in different categories and search the items they needs. The software will record the transaction history and details for the each user and keep track of the balance for currency, products and services. The Ingenuity Incubator software is a part of the Reframery Information System, which aims to integrate the virtual currency based on blockchain and the marketplace application. However, the Ingenuity Incubator will be a independent transaction software, and the  integration the e-commerce software with the blockchain backend software is not considered in scope for this product. 
+
+This e-commerce software will help the diverse individuals to start their commercial activities in their social network and improve their personal life. People who have competence and creativity will engage in the community well and make their potential contribution to local economies. Thus, it will also plays a positive impact on the community economies during the global economic stagnation. What the web application can do will help the Reframery team to fulfill their mission. The Reframery team can improved their consulting and training service for their client based on the data in the information system. 
+
+### 1.3 Definitions, Acronyms and Abbreviations
+
+The acronyms and abbreviations in this document are listed below: 
+| Acronym/Abbreviations | Meaning   |
+| ---- | ------- | 
+|   RC   |    Currency Code for Reframery Currency     |
+|    \$  |    Currency Symbol for Reframery Currency     |
+|    DBMS  |    Database Management System     |
+|    UI  |    User Interface     |
+
+
+### 1.4 References
+The following table shows the reference documents that is used in this document and shall be taken into account during the software development .
+| Title | Links   |
+| ---- | ------- | 
+|  Reframery   |    https://www.reframery.org/     |
+|  jam01/SRS-Template   |    https://github.com/jam01/SRS-Template     |
+
+### 1.5 Document Overview
+The outline of this document is based on IEEE 830, and ISO/IEC/IEEE 29148, and the rest of the document contains the detailed specification for the e-commerce software. It is organized as follows: 
+
+* Section 2: Product Overview
+
+It provides a general description for the product perspective, user characteristics, constraints and dependencies which will affect the e-commerce software and its requirements.  Except that, It also provides a background for the product functions which are described in detail in Section 3 of this document. 
+
+* Section 3: Requirements <br>
+
+It describes the requirements for the external interfaces, functions, quality-related property in detail, which enables designers to design the software and tests to test it to satisfy the requirements. 
+
+* Section 4: Verification <br>
+
+It provides the plan for verification approaches to qualify the software.
+* Section 5: Appendixes <br>
+No appendix is provided in this document. 
+
+
+## 2. Product Overview
+
+## 3. Requirements
+
+### 3.1 External Interfaces
+
+### 3.2 Functional
+
+### 3.3 Quality of Service
+
+### 3.5 Design and Implementation
+
+
+## 4. Verification
+The verification activities shall be performed upon the various requirements stated in Section 3, and the verification methods are depended on the properties of the requirements. For user interface requirements, analysis method shall be design to verify the elements and the layout of the UI. For functional requirements, Unit tests shall be designed, implemented and executed to test each individual components composing the software, and integration tests shall be designed, implemented and executed to mainly verity the interfaces between frontend and backend. For the quality requirements, System testing shall be designed, implemented and executed to validate the whole software. 
+The specific verification methods planned to verify the functional requirements and quality requirements are shown in the following table:
+| Requirement Index| Requirement    | verification method | Acceptance Criteria  |
+| ----------- | -------------- | ------------------- | --------- |
+|      R1    |  user - registration  |       unit testing               |  can register successfully and the information will be saved in the database      |
+|     R2      |    user - log-in      |         unit testing            |     can log in successfully after registration     |
+|     R3      |      user - create product/service category   |         unit testing            |     can view the the categories in users account    |
+|     R4      |      user - add a new product/service    |           unit testing          |      can view the products/service in the required categories and save the data in the database   |
+|     R5      |      user - edit product/service information   |      unit testing               |     show update information in users account and main page  and update database      |
+|     R6      |      user - search a product/service   |           integration testing          |    show the list of product/service matching the key word in the main page        |
+|     R7      |      user - purchase a product/service   |         integration testing              |      update product/service information and update the RC dollars in both seller and buyer accounts, update database    |
+|     R8      |  administrator -  place currency to user    |       unit testing              |      user get the initial RC dollars     |
+|     R9      |  administrator -  approve users' proposal   |       unit testing              |     only users approved can make transactions and their product/service can be shown in the main page      |
+|     R10      |      record wallet balance   |         integration testing             |     show the records and balance of users' RC correctly      |
+|     R11     |      record selling   |          integration testing            |     show the records of users' selling correctly    |
+|     R12     |      record purchase   |          integration testing            |    show the records of users' purchase correctly        |
+|     R13     |      security - user authentication   |           system testing           |      only users have the correct information in the database can log in      |
+
+## 5. Appendixes
+No appendix is needed since all the requirements are included in the content of this document.  
