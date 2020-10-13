@@ -184,7 +184,7 @@ There are three kinds of users of The Ingenuity Incubator.
 * Safety: We assumed that there is no hackers attacking our system deliberately.
 
 ### 2.6 Apportioning of Requirements
-| Requirement Index| Requirement    | software element |
+| Requirement Index| Requirement    | Software Elements |
 | ----------- | -------------- | ------------------- |
 |      R1    |  user - registration  |        name/id,password,email,address              |  
 |     R2      |    user - log-in      |        name/id,password          |    
