@@ -6,7 +6,7 @@ Prepared by Team Aquafina <br>
 Weijie Liang - 400180358<br>
 Kexin Liu - <br>
 Shanghong Shen - <br>
-Liyang Wang - <br>
+Liyang Wang - 001427336<br>
 Fang Ye - 400273067 <br>
 **Instructor** : Dr. Jacques Carette <br>
 **Course** : COMPSCI 4ZP6 <br>
