@@ -249,8 +249,17 @@ Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standa
 ### 3.5 Design and Implementation
 
 #### 3.5.1 installation
+(Discussion needed, webpage no installation needed, how about mobile version?)
+* The webpage application shall be viewable from Internet Explorer 4.0 or later, Netscape Navigator/Communicator 3.0 or later, and the America Online web browser version 3.0 or later.
+* The system should be able to accommodate new products and product lines without major reengineering.
+* The size of the installation package for the mobile application
+* Operating System Requirement
+* MOBILE PHONE Hardware Requirement
+
 
 #### 3.5.2 Distribution 
+* The application should fit the user needs in the region of Brasil, US, and Canada for the current project scope.
+* The application should be able to fit the user needs from other regions, including some developing countries in Africa.
 
 #### 3.5.3 Maintainability 
 * The application should adopt standards-based integration for extensibility and scalability.
