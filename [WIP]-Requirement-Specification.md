@@ -30,7 +30,7 @@ Table of Contents
   * 2.4 [Product Constraints](#24-product-constraints)
   * 2.5 [User Characteristics](#25-user-characteristics)
   * 2.6 [Assumptions and Dependencies](#26-assumptions-and-dependencies)
-  * 2.7[Apportioning of Requirements](#27-apportioning-of-requirements)
+  * 2.7 [Apportioning of Requirements](#27-apportioning-of-requirements)
 * 3 [Requirements](#3-requirements)
   * 3.1 [External Interfaces](#31-external-interfaces)
     * 3.1.1 [User Interfaces](#311-user-interfaces)
@@ -146,7 +146,7 @@ No appendix is provided in this document.
 ### 2.1 Product Perspective
 The Ingenuity Incubator is an electronic commerce software supporting product, service, and knowledge trade using the Reframery currency within a community. This system is expected to support a number of functions for both users(buyers and sellers) and the system administrator, and implement the client-server model.
 
-The software must be available to users in targetted communities and it must work correctly in different mobile systems, including Android and iOS. 
+The software must be available to users in targetted communities and it must work correctly in different operating systems, including Windows, Mac OS, Android, IOS, and Linux systems. 
 
 ### 2.2 Product Functions
 The Ingenuity Incubator will provide a number of functions:
@@ -164,22 +164,22 @@ b. currency:
 
 c. administrator:
 * Administrator can validate the registration of users.
-* Administrator can assign a currency to users.
+* Administrator can assign some amount of currency to users.
 * Administrator can stop any suspicious transactions.
 * Administrator can view the history of transactions.
 
 d. products/service/knowledge:
 * Products/service/knowledge in the marketplace will be originally listed by alphabetical order.
-* Products/service/knowledge can be searched by typing in related descriptive keywords.
+* Products/service/knowledge can be searched by related descriptive keywords.
 * Users(sellers) can register, edit and discard their selling products/service/knowledge with detailed descriptions.
 * All users can view the lists for products/service/knowledge using filters.
 * The system will record purchase/selling history of products/service/knowledge.
 
 ### 2.3 Product Constraints
 * Initial release can only allow a limited number of products/services/knowledge in research results owing to restrictions by the database system.
-* Initial release can only be supported on the iOS and Andriod system.
-* The Ingenuity Incubator can not work without javascript support.
-* The Internet connection is also a constraint. Since the app fetches data from the database over the Internet, a reliable internet connection is important to make our app behave functionally.
+* Initial release can only be supported on the Windows, Mac OS, Android, IOS, and Linux systems.
+* The Ingenuity Incubator can not work without Javascript support.
+* The Internet connection is also another constraint. Since the app fetches data from the database over the Internet, a reliable internet connection is important to make our app behave functionally.
 
 ### 2.4 Stakeholders
 * **The Instructor for 4ZP6**
@@ -213,8 +213,8 @@ There are three kinds of users of The Ingenuity Incubator.
 * Administrator: They are responsible for maintaining the system of The Ingenuity Incubator and will participate in software fixes, deployment, and regular maintenance.
 
 ### 2.6 Assumptions and Dependencies
-* Users: We have assumed all users have access to their mobile phones and they are capable of operating basic functions of iOS or Andriod system. For example, they are able to install the app from the app store and open it using their phones. After that, they are able to register a new account and then login with usernames and passwords.
-* Providers: We assumed that the app store of the iOS or Andriod system will allow our app to be installed by users.
+* Users: We have assumed all users have access to their mobile phones and they are capable of operating basic functions of Windows, Mac OS, Android, IOS, and Linux systems. For example, they are able to install the app from the app store or Internet and open it using their phones or laptops. After that, they are able to register a new account and then login with usernames and passwords.
+* Providers: We assumed that the app store of Windows, Mac OS, Android, IOS, and Linux systems will allow our app to be installed by users.
 
 
 ### 2.7 Apportioning of Requirements
