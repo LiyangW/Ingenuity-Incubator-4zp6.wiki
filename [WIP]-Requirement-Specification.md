@@ -181,7 +181,7 @@ There are three kinds of users of The Ingenuity Incubator.
 ### 2.5 Assumptions and Dependencies
 * Users: We have assumed all users have access to their mobile phones and they are capable of operating basic functions of iOS or Andriod system. For example, they are able to install the app from the app store and open it using their phones. After that, they are able to register a new account and then login with usernames and passwords.
 * Providers: We assumed that the app store of the iOS or Andriod system will allow our app to be installed by users.
-* Safety: We assumed that there are no hackers attacking our system deliberately.
+
 
 ### 2.6 Apportioning of Requirements
 | Requirement Index| Requirement    | Software Elements |
