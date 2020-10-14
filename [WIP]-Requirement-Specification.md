@@ -84,6 +84,23 @@ The Ingenuity Incubator is a webpage application where people can trade their it
 
 This webpage application will help the diverse individuals to start their commercial activities in their social network and improve their personal life. People who are creative and have competence will engage in the community well and make their potential contribution to local economies. Thus, it will also plays a positive impact on the community economies during the global economic stagnation. Moreover, the web application can also help the Reframery team to fulfill their mission, and they can improved their consulting and training service for their client based on the data in the marketplace system. 
 
+**Use Case Diagram**
+
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/Images/use_case_diagram.png)
+
+**Product Use Case(PUC) Table**
+| PUC | PUC Name |Actors | preconditions | 
+| ---- | ------- |------- |------- |
+| 1 | View Items |User, Administrator | a list of items exists in the database | 
+| 2 | Registration| User, Administrator | none | 
+| 3 | Login | User, Administrator | the user/administrator is registered | 
+| 4 | User Management | Administrator | the administrator is logged in | 
+| 5 | Add Category/Item |User | the user is logged in and validated by administrator | 
+| 6 | Delete Category/Item | User | after the category/item is added  | 
+| 7 | Update Item | User | after the category/item is added  | 
+| 8 | Query Item/Currency| User| a list of the user's items exists in the database | 
+| 9 | Make Purchase | User | the user is logged in and has completed a search for the product to be purchased | 
+| 10 | Checkout |User | the user have sufficient balance in their wallet  | 
 
 
 ### 1.4 Definitions, Acronyms and Abbreviations
