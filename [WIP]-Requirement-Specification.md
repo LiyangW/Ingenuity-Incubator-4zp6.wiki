@@ -18,17 +18,19 @@ Table of Contents
 * [Revision History](#revision-history)
 * 1 [Introduction](#1-introduction)
   * 1.1 [Document Purpose](#11-document-purpose)
-  * 1.2 [Product Scope](#12-product-scope)
-  * 1.3 [Definitions, Acronyms and Abbreviations](#13-definitions-acronyms-and-abbreviations)
-  * 1.4 [References](#14-references)
-  * 1.5 [Document Overview](#15-document-overview)
+  * 1.2 [work Scope](#12-product-scope)
+  * 1.3 [Product Scope](#13-product-scope)
+  * 1.4 [Definitions, Acronyms and Abbreviations](#14-definitions-acronyms-and-abbreviations)
+  * 1.5 [References](#15-references)
+  * 1.6 [Document Overview](#16-document-overview)
 * 2 [Product Overview](#2-product-overview)
   * 2.1 [Product Perspective](#21-product-perspective)
   * 2.2 [Product Functions](#22-product-functions)
-  * 2.3 [Product Constraints](#23-product-constraints)
-  * 2.4 [User Characteristics](#24-user-characteristics)
-  * 2.5 [Assumptions and Dependencies](#25-assumptions-and-dependencies)
-  * 2.6 [Apportioning of Requirements](#26-apportioning-of-requirements)
+  * 2.3 [Stakeholders](#23-Stakeholders)
+  * 2.4 [Product Constraints](#24-product-constraints)
+  * 2.5 [User Characteristics](#25-user-characteristics)
+  * 2.6 [Assumptions and Dependencies](#26-assumptions-and-dependencies)
+  * 2.7[Apportioning of Requirements](#27-apportioning-of-requirements)
 * 3 [Requirements](#3-requirements)
   * 3.1 [External Interfaces](#31-external-interfaces)
     * 3.1.1 [User Interfaces](#311-user-interfaces)
@@ -62,41 +64,30 @@ Table of Contents
 
 ## 1. Introduction
 ### 1.1 Document Purpose
-This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description for a novel web-based e-commerce software which acts as a community marketplace using virtual currency for Reframery. It will mainly explain the purpose of this web application, the user interfaces and the specific functions of the web application. It also explains the constraints of this software and the expected software quality. 
+This requirement document is for the final year capstone project which is being developed by the team Aquafina.The purpose of this document is to present a detailed description for a new webpage application which acts as a community marketplace using virtual currency for Reframery. It will mainly explain the purpose of this web application, the user interfaces and the specific functions of the web application. It also explains the constraints of this application and the expected software quality. This document is intended for the developers, testers and stakeholders of the application, and the detailed stakeholders are described in section 2. 
 
-This document is intended for the following stakeholders:
+### 1.2 Work Scope 
 
-* **The Instructor for 4ZP6**
+**The Current Situation**
 
-Dr. Carette is the instructor for the Computer Science Capstone Project: COMP SCI 4ZP6. Dr. Carette designs the requirements and milestones and will mark all the required documents and project implementation.  
+The client provides us a prototype of the Reframery Information System(RIS), and a new marketplace webpage application is needed to create as a subsystem for the  RIS. The work for this subsystem is independent and the integration work will be done by the client's team.  
 
-* **The Teaching Assistants for 4ZP6**
+**The Context of the Work**
 
-Ethan and Brendan are the teaching assistant for this course, and they will assistant Dr. Carette to mark the deliverables and help students by providing valuable suggestions and feedback.
+  * The webpage application is being developed as a final-year capstone project for the clients. 
+  * The final product can be used in a portfolio for employment.
+  * Further implementation of the webpage application in not necessary after finishing the course. 
+ 
 
-* **The Client**
+### 1.3 Product Scope
 
-The team led by Dr. Benson Honig is the client of this project, and they found Reframery which provides entrepreneurship consulting and coaching services for diverse individuals to start new economic activities. Dr. Benson Honig is a professor at Degroote School of Business at McMaster University and the co-founder of Reframery and he will focus on how the product will achieve their team mission - supporting diverse individuals and communities. Dr. Ana Cristina Siqueira is also the co-founder of Reframery, and she will focus on the expected product interfaces and functions. Dr. Sandra Moraes and two students in their team did some research about community currency and they will focus on the technical solutions in this project.
+The Ingenuity Incubator is a webpage application where people can trade their products and service including knowledge using virtual community currency. Users can create their lists of product or service details in different categories and search the items they needs. The system will record the transaction history and details for the each user and keep track of the balance for currency, products and services. The Ingenuity Incubator application is a part of the RIS, which aims to integrate the virtual currency based on blockchain and the marketplace application. However, the Ingenuity Incubator will be a independent marketplace application, and the  integration the webpage application with the blockchain backend system is not considered in scope for this product. 
 
-* **The Aquafina**
+This webpage application will help the diverse individuals to start their commercial activities in their social network and improve their personal life. People who have competence and creativity will engage in the community well and make their potential contribution to local economies. Thus, it will also plays a positive impact on the community economies during the global economic stagnation. What the web application can do will help the Reframery team to fulfill their mission. The Reframery team can improved their consulting and training service for their client based on the data in the information system. 
 
-The Aquafina is composed of five students enrolled in the Computer Science Capstone Project. They are Weijie Liang, Kexin Liu, Shanghong Shen, Liyang Wang and Fang Ye. The team will be responsible for managing the project effectively and distributing tasks amongst the team members, including requirement gathering, documentation, designing, developing and testing.
 
-* **Users**
 
-The target users are diverse adult individuals who hope to commercialize their products, services and knowledge in the community network, and most of the users may be at the bottom of the pyramid. The web application will be used in Canada, the USA and Brazil in the first stage. Thus, most users will have basic experiences using online transaction software. 
-
-* **Hackers**
-
-Users will have the RC dollars in their personal accounts, and the RC dollars can be used to trade valuable products and services in the transaction software. There may be some hackers accessing users' accounts, and making fraudulent transactions. 
-
-### 1.2 Product Scope
-
-The Ingenuity Incubator is a web-based e-commerce software where people can trade their products and service including knowledge using virtual community currency. Users can create their lists of product or service details in different categories and search the items they need. The software will record the transaction history and details for each user and keep track of the balance for currency, products and services. The Ingenuity Incubator software is a part of the Reframery Information System, which aims to integrate the virtual currency based on blockchain and the marketplace application. However, the Ingenuity Incubator will be an independent transaction software, and the integration of the e-commerce software with the blockchain backend software is not considered in scope for this product. 
-
-This e-commerce software will help diverse individuals to start their commercial activities in their social network and improve their personal life. People who have competence and creativity will engage in the community well and make their potential contribution to local economies. Thus, it will also play a positive impact on the community economies during the global economic stagnation. What the web application can do will help the Reframery team to fulfill its mission. The Reframery team can improve its consulting and training service for their client based on the data in the information system. 
-
-### 1.3 Definitions, Acronyms and Abbreviations
+### 1.4 Definitions, Acronyms and Abbreviations
 
 The acronyms and abbreviations in this document are listed below: 
 | Acronym/Abbreviations | Meaning   |
@@ -108,14 +99,14 @@ The acronyms and abbreviations in this document are listed below:
 | FR | Functional Requirement |
 
 
-### 1.4 References
+### 1.5 References
 The following table shows the reference documents that are used in this document and shall be taken into account during software development.
 | Title | Links   |
 | ---- | ------- | 
 |  Reframery   |    https://www.reframery.org/     |
 |  jam01/SRS-Template   |    https://github.com/jam01/SRS-Template     |
 
-### 1.5 Document Overview
+### 1.6 Document Overview
 The outline of this document is based on IEEE 830, and ISO/IEC/IEEE 29148, and the rest of the document contains the detailed specification for the e-commerce software. It is organized as follows: 
 
 * Section 2: Product Overview
@@ -173,18 +164,43 @@ d. products/service/knowledge:
 * The Ingenuity Incubator can not work without javascript support.
 * The Internet connection is also a constraint. Since the app fetches data from the database over the Internet, a reliable internet connection is important to make our app behave functionally.
 
-### 2.4 User Characteristics
+### 2.4 Stakeholders
+* **The Instructor for 4ZP6**
+
+Dr. Carette is the instructor for the Computer Science Capstone Project: COMP SCI 4ZP6. Dr. Carette designs the requirements and milestones, and will mark all the required documents and the project implementation.  
+
+* **The Teaching Assitants for 4ZP6**
+
+Ethan and Brendan are the teaching assistant for this course, and they will assistant Dr. Carette mark the deliverables, and help students by providing valuable suggestions and feedback.
+
+* **The Client**
+
+The team leaded by Dr. Benson Honig is the client of this project, and they found Reframery which provides entrepreneurship consulting and coaching services for diverse individuals to start new economic activities. Dr. Benson Honig is a professor of Degroote School of Business in McMaster University and the co-founder of Reframery and he will focus on how the product will achieve their team mission - supporting diverse individuals and communities. Dr. Ana Cristina Siqueira is also the co-founder of Reframery, and she will focus on the expected product interfaces and functions. Dr. Sandra Moraes and two students in the their team did some research about community currency and they will focus on the technical solutions in this project.
+
+* **The Aquafina**
+
+The Aquafina is composed of five students enrolled in the Computer Science Capstone Project. They are Weijie Liang, Kexin Liu, Shanghong Shen, Liyang Wang and Fang Ye. The team will be responsible for managing the project effectively and distributing tasks amongst the team members, including requirement gathering, documentation, designing, developing and testing.
+
+* **Users**
+
+The target users are diverse adult individuals who hope to commercialize their products, services and knowledge in the community network, and most the users maybe at the bottom of the pyramid. The web application will be used in Canada, the USA and Brazil in the first stage. Thus, most users will have basic experiences using online transaction software. 
+
+* **Hackers**
+
+Users will have the RC dollars in their personal accounts, and the RC dollars can be used to trade valuable products and services in the transaction software. There maybe some hackers accessing users accounts, and making fraudulent transactions.
+
+### 2.5 User Characteristics
 There are three kinds of users of The Ingenuity Incubator.
 * Users(sellers): These users will access the system most frequently since they need to monitor any requests for products/service/knowledge. They are supposed to provide information on their sales as detailed as possible. Since the majority of sellers have the minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They also need notifications from the software when there are requests for their selling goods.
 * Users(buyers): These users will access the system when they seek for products/service/knowledge to satisfy their needs. Since the majority of buyers have the minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They may require the function of searching using keywords to fastly identify related products/services/knowledge for sales. They may also require a filter to sort the lists of goods.
 * Administrator: They are responsible for maintaining the system of The Ingenuity Incubator and will participate in software fixes, deployment, and regular maintenance.
 
-### 2.5 Assumptions and Dependencies
+### 2.6 Assumptions and Dependencies
 * Users: We have assumed all users have access to their mobile phones and they are capable of operating basic functions of iOS or Andriod system. For example, they are able to install the app from the app store and open it using their phones. After that, they are able to register a new account and then login with usernames and passwords.
 * Providers: We assumed that the app store of the iOS or Andriod system will allow our app to be installed by users.
 
 
-### 2.6 Apportioning of Requirements
+### 2.7 Apportioning of Requirements
 
 Requirements that may be delayed until future versions of the system:
 * It will have multiple language versions.
@@ -195,29 +211,33 @@ Requirements that may be delayed until future versions of the system:
 
 #### 3.1.1 User interfaces
 The user interface for the ingenuity incubator project has been designed in the early-stage prototype by the client. The application shall inherit its functionality, allowing users to trade products and services using community currency. The user interface shall be simple and focus on usability. The user interface shall be compatible to any browser by which user can access to the product.
-> The application should have following user interaces:
+> The application should have following user interfaces:
 * Home page should also include navigation bar, sidebar, search bar and lists of product/service/knowledge.
 * Registration page for new users. The screen should require users to type in their preferred username, password, email and address.
 * Login page for authenticating users. The screen should accept login user name and password. 
 * User main page should include personal information, such as username, email and address.
 * Product page for all users should include information on product/service/knowledge, such as title, seller name and price.
-* Pages for adding/editing/delelting products should include the title, price, basic description of product/service/knowledge.
+* Pages for adding/editing/deleting products should include the title, price, basic description of product/service/knowledge.
 * A page for user currency account will include username, currency balance.
 * A page for transaction record will include names of both sellers and buyers, title and price of product/service/knowledge.
 * A page for user currency record will include the amount of each currency transaction.
 * The page for buyers' shopping cart will include title and price of product/service/knowledge.
-* The page for shipping infomation will include name, address, email of buyers, estimated delivery time and delivery provider's name.
+* The page for shipping information will include name, address, email of buyers, estimated delivery time and delivery provider's name.
 * The payment page for buyers will include title and price of product/service/knowledge.
 * After finishing buying, the buyers are expected to access the order page including title and price of product/service/knowledge, seller's name and shipping information.
 * Admin page will include the username and currency amount to be assigned, and the view of requests from users for authorization.  
 
 #### 3.1.2 Hardware interfaces
-The Ingenuity Incubator application is web-based and has no direct hardware interface.
+The Ingenuity Incubator application is web-based and has no direct hardware interface. The webpage application runs on web server hosted on enterprise hardware. 
 
 #### 3.1.3 Software interfaces
-The application shall communicate with the internet.
-The application shall communicate with user and product database 
-The application shall communicate with block chain for community currency.
+* The application shall communicate with the internet.
+
+The web application requires an internet connection to communicate with other users and make transactions. 
+* The application shall communicate with user and product database 
+
+The transaction records and the Reframery records are needed to show in the webpage application for users. Thus, the data of users information, product/service information, and transaction information shall be saved in a database. Considering the data in this project are relational, DBMS such as Postagres or MySQL are good for the product. DBMS is used as a communicator between the frontend and the backend using message-based protocol and different interfaces will be provided base on the final development languages.  
+
 
 ### 3.2 Functional
 
