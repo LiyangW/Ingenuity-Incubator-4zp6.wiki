@@ -196,10 +196,20 @@ Requirements that may be delayed until future versions of the system:
 #### 3.1.1 User interfaces
 The user interface for the ingenuity incubator project has been designed in the early-stage prototype by the client. The application shall inherit its functionality, allowing users to trade products and services using community currency. The user interface shall be simple and focus on usability. The user interface shall be compatible to any browser by which user can access to the product.
 > The application should have following user interaces:
-* Initial page with the a preview of information such as the name of the community, the number of participants, and the start-up reframery currency
-* Main page for selling and buying products. The screen should display the trader's name and the product's price（？）
-* Login page for authenticating users. The screen should accept new user registration and login user name and password. (?)
-
+* Home page should also include navigation bar, sidebar, search bar and lists of product/service/knowledge.
+* Registration page for new users. The screen should require users to type in their preferred username, password, email and address.
+* Login page for authenticating users. The screen should accept login user name and password. 
+* User main page should include personal information, such as username, email and address.
+* Product page for all users should include information on product/service/knowledge, such as title, seller name and price.
+* Pages for adding/editing/delelting products should include the title, price, basic description of product/service/knowledge.
+* A page for user currency account will include username, currency balance.
+* A page for transaction record will include names of both sellers and buyers, title and price of product/service/knowledge.
+* A page for user currency record will include the amount of each currency transaction.
+* The page for buyers' shopping cart will include title and price of product/service/knowledge.
+* The page for shipping infomation will include name, address, email of buyers, estimated delivery time and delivery provider's name.
+* The payment page for buyers will include title and price of product/service/knowledge.
+* After finishing buying, the buyers are expected to access the order page including title and price of product/service/knowledge, seller's name and shipping information.
+* Admin page will include the username and currency amount to be assigned, and the request from users for authorization.  
 
 #### 3.1.2 Hardware interfaces
 The Ingenuity Incubator application is web-based and has no direct hardware interface.
