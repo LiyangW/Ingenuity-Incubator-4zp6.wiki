@@ -333,20 +333,13 @@ Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standa
 
 #### 3.5.6 Cost
 * 500 Canadian dollars for renting a server to host the web application is expected.
+* Labour cost will be covered as the courseload of COMPSCI 4ZP6 at McMaster University.
 
 
 #### 3.5.7 Deadline
 The scheduled delivery date for the first release is early March 2021. The remaining time by the end of April 2021 should be used on the testing process and documentation.
 
-#### 3.5.8 Project Schedule
-
-#### 3.5.9 Proof of Concept
-
-
-
-
-
-
+#### 3.5.8 Proof of Concept
 
 
 ## 4. Verification
