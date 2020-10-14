@@ -280,6 +280,10 @@ The scheduled delivery date for the first release is early March 2021. The remai
 * The mean time to view a web page over a 56Kbps modem connection shall not exceed x seconds.
 * The mean time to download and view and whitepaper in PDF format for a 56Kbps modem shall not exceed x seconds.
 
+#### 3.10 Availability 
+* The application should be available 99.999% of the times throughout the targeted region specified in **Distribution**. 
+* All software upgrades, patches, and fixes should be done without shutting down the application. * There should be a disaster recovery environment to handle natural disasters.
+
 
 
 
