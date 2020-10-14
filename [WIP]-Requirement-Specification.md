@@ -76,14 +76,13 @@ The client provides us a prototype of the Reframery Information System(RIS), and
 
   * The webpage application is being developed as a final-year capstone project for the clients. 
   * The final product can be used in a portfolio for employment.
-  * Further implementation of the webpage application in not necessary after finishing the course. 
  
 
 ### 1.3 Product Scope
 
-The Ingenuity Incubator is a webpage application where people can trade their products and service including knowledge using virtual community currency. Users can create their lists of product or service details in different categories and search the items they needs. The system will record the transaction history and details for the each user and keep track of the balance for currency, products and services. The Ingenuity Incubator application is a part of the RIS, which aims to integrate the virtual currency based on blockchain and the marketplace application. However, the Ingenuity Incubator will be a independent marketplace application, and the  integration the webpage application with the blockchain backend system is not considered in scope for this product. 
+The Ingenuity Incubator is a webpage application where people can trade their items including products, service and knowledge while using virtual community currency. Users can create their items in the three different categories, and update the detailed items information. Users also can search the items that they need to purpase. The system will record the transaction history and details for the each user and keep track of the balance for the currency and their purchase. The Ingenuity Incubator application is a part of the RIS, which aims to integrate the virtual currency based on blockchain and the marketplace application. However, the Ingenuity Incubator will be a independent marketplace application, and the integration the webpage application with the blockchain backend system is not considered in scope for this product. 
 
-This webpage application will help the diverse individuals to start their commercial activities in their social network and improve their personal life. People who have competence and creativity will engage in the community well and make their potential contribution to local economies. Thus, it will also plays a positive impact on the community economies during the global economic stagnation. What the web application can do will help the Reframery team to fulfill their mission. The Reframery team can improved their consulting and training service for their client based on the data in the information system. 
+This webpage application will help the diverse individuals to start their commercial activities in their social network and improve their personal life. People who are creative and have competence will engage in the community well and make their potential contribution to local economies. Thus, it will also plays a positive impact on the community economies during the global economic stagnation. Moreover, the web application can also help the Reframery team to fulfill their mission, and they can improved their consulting and training service for their client based on the data in the marketplace system. 
 
 
 
@@ -116,7 +115,7 @@ It provides a general description for the product perspective, user characterist
 
 * Section 3: Requirements <br>
 
-It describes the requirements for the external interfaces, functions, quality-related property in detail, which enables designers to design the software and tests to test it to satisfy the requirements. 
+It describes the requirements for the external interfaces, functions, quality-related properties in detail, which enables designers to design the software and tests to test it to satisfy the requirements. 
 
 * Section 4: Verification <br>
 
@@ -212,7 +211,7 @@ Requirements that may be delayed until future versions of the system:
 
 #### 3.1.1 User interfaces
 The user interface for the ingenuity incubator project has been designed in the early-stage prototype by the client. The application shall inherit its functionality, allowing users to trade products and services using community currency. The user interface shall be simple and focus on usability. The user interface shall be compatible to any browser by which user can access to the product.
-> The application should have following user interfaces:
+The application should have following user interfaces:
 * Home page should also include navigation bar, sidebar, search bar and lists of product/service/knowledge.
 * Registration page for new users. The screen should require users to type in their preferred username, password, email and address.
 * Login page for authenticating users. The screen should accept login user name and password. 
