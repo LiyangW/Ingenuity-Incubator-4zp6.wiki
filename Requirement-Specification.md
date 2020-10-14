@@ -47,9 +47,10 @@ Table of Contents
     * 3.5.3 [Maintainability](#353-maintainability)
     * 3.5.4 [Reusability](#354-reusability)
     * 3.5.5 [Portability](#355-portability)
-    * 3.5.6 [Cost](#356-cost)
-    * 3.5.7 [Deadline](#357-deadline)
-    * 3.5.8 [Proof of Concept](#358-proof-of-concept)
+    * 3.5.6 [Security] (#356-security)
+    * 3.5.7 [Cost](#357-cost)
+    * 3.5.8 [Deadline](#358-deadline)
+    * 3.5.9 [Proof of Concept](#359-proof-of-concept)
 * 4 [Verification](#4-verification)
 * 5 [Appendixes](#5-appendixes)
 
@@ -62,21 +63,21 @@ Table of Contents
 
 ## 1. Introduction
 ### 1.1 Document Purpose
-This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description for a new web-based e-commerce software which acts as a community marketplace using virtual currency for Reframery. It will mainly explain the purpose of this web application, the user interfaces and the specific functions of the web application. It also explains the constraints of this software and the expected software quality. 
+This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description of new web-based e-commerce software that acts as a community marketplace using virtual currency for Reframery. It will mainly explain the purpose of this web application, the user interfaces and the specific functions of the web application. It also explains the constraints of this software and the expected software quality. 
 
 This document is intended for the following stakeholders:
 
 * **The Instructor for 4ZP6**
 
-Dr. Carette is the instructor for the Computer Science Capstone Project: COMP SCI 4ZP6. Dr. Carette designs the requirements and milestones, and will mark all the required documents and the project implementation.  
+Dr. Carette is the instructor for the Computer Science Capstone Project: COMP SCI 4ZP6. Dr. Carette designs the requirements and milestones and will mark all the required documents and project implementation.  
 
 * **The Teaching Assistants for 4ZP6**
 
-Ethan and Brendan are the teaching assistant for this course, and they will assistant Dr. Carette mark the deliverables, and help students by providing valuable suggestions and feedback.
+Ethan and Brendan are the teaching assistant for this course, and they will assistant Dr. Carette to mark the deliverables and help students by providing valuable suggestions and feedback.
 
 * **The Client**
 
-The team leaded by Dr. Benson Honig is the client of this project, and they found Reframery which provides entrepreneurship consulting and coaching services for diverse individuals to start new economic activities. Dr. Benson Honig is a professor of Degroote School of Business in McMaster University and the co-founder of Reframery and he will focus on how the product will achieve their team mission - supporting diverse individuals and communities. Dr. Ana Cristina Siqueira is also the co-founder of Reframery, and she will focus on the expected product interfaces and functions. Dr. Sandra Moraes and two students in the their team did some research about community currency and they will focus on the technical solutions in this project.
+The team led by Dr. Benson Honig is the client of this project, and they found Reframery which provides entrepreneurship consulting and coaching services for diverse individuals to start new economic activities. Dr. Benson Honig is a professor at Degroote School of Business at McMaster University and the co-founder of Reframery and he will focus on how the product will achieve their team mission - supporting diverse individuals and communities. Dr. Ana Cristina Siqueira is also the co-founder of Reframery, and she will focus on the expected product interfaces and functions. Dr. Sandra Moraes and two students in their team did some research about community currency and they will focus on the technical solutions in this project.
 
 * **The Aquafina**
 
@@ -84,17 +85,17 @@ The Aquafina is composed of five students enrolled in the Computer Science Capst
 
 * **Users**
 
-The target users are diverse adult individuals who hope to commercialize their products, services and knowledge in the community network, and most the users maybe at the bottom of the pyramid. The web application will be used in Canada, the USA and Brazil in the first stage. Thus, most users will have basic experiences using online transaction software. 
+The target users are diverse adult individuals who hope to commercialize their products, services and knowledge in the community network, and most of the users may be at the bottom of the pyramid. The web application will be used in Canada, the USA and Brazil in the first stage. Thus, most users will have basic experiences using online transaction software. 
 
 * **Hackers**
 
-Users will have the RC dollars in their personal accounts, and the RC dollars can be used to trade valuable products and services in the transaction software. There maybe some hackers accessing users accounts, and making fraudulent transactions. 
+Users will have the RC dollars in their personal accounts, and the RC dollars can be used to trade valuable products and services in the transaction software. There may be some hackers accessing users' accounts, and making fraudulent transactions. 
 
 ### 1.2 Product Scope
 
-The Ingenuity Incubator is a web-based e-commerce software where people can trade their products and service including knowledge using virtual community currency. Users can create their lists of product or service details in different categories and search the items they needs. The software will record the transaction history and details for the each user and keep track of the balance for currency, products and services. The Ingenuity Incubator software is a part of the Reframery Information System, which aims to integrate the virtual currency based on blockchain and the marketplace application. However, the Ingenuity Incubator will be a independent transaction software, and the  integration the e-commerce software with the blockchain backend software is not considered in scope for this product. 
+The Ingenuity Incubator is a web-based e-commerce software where people can trade their products and service including knowledge using virtual community currency. Users can create their lists of product or service details in different categories and search the items they need. The software will record the transaction history and details for each user and keep track of the balance for currency, products and services. The Ingenuity Incubator software is a part of the Reframery Information System, which aims to integrate the virtual currency based on blockchain and the marketplace application. However, the Ingenuity Incubator will be an independent transaction software, and the integration of the e-commerce software with the blockchain backend software is not considered in scope for this product. 
 
-This e-commerce software will help the diverse individuals to start their commercial activities in their social network and improve their personal life. People who have competence and creativity will engage in the community well and make their potential contribution to local economies. Thus, it will also plays a positive impact on the community economies during the global economic stagnation. What the web application can do will help the Reframery team to fulfill their mission. The Reframery team can improved their consulting and training service for their client based on the data in the information system. 
+This e-commerce software will help diverse individuals to start their commercial activities in their social network and improve their personal life. People who have competence and creativity will engage in the community well and make their potential contribution to local economies. Thus, it will also play a positive impact on the community economies during the global economic stagnation. What the web application can do will help the Reframery team to fulfill its mission. The Reframery team can improve its consulting and training service for their client based on the data in the information system. 
 
 ### 1.3 Definitions, Acronyms and Abbreviations
 
@@ -108,7 +109,7 @@ The acronyms and abbreviations in this document are listed below:
 
 
 ### 1.4 References
-The following table shows the reference documents that is used in this document and shall be taken into account during the software development .
+The following table shows the reference documents that are used in this document and shall be taken into account during software development.
 | Title | Links   |
 | ---- | ------- | 
 |  Reframery   |    https://www.reframery.org/     |
@@ -119,7 +120,7 @@ The outline of this document is based on IEEE 830, and ISO/IEC/IEEE 29148, and t
 
 * Section 2: Product Overview
 
-It provides a general description for the product perspective, user characteristics, constraints and dependencies which will affect the e-commerce software and its requirements.  Except that, It also provides a background for the product functions which are described in detail in Section 3 of this document. 
+It provides a general description for the product perspective, user characteristics, constraints, and dependencies which will affect the e-commerce software and its requirements. In addition, It also provides a background for the product functions which are described in detail in Section 3 of this document. 
 
 * Section 3: Requirements <br>
 
@@ -135,7 +136,7 @@ No appendix is provided in this document.
 ## 2. Product Overview
 
 ### 2.1 Product Perspective
-The Ingenuity Incubator is an electronic commerce software supporting product, service and knowledge trade using the Reframery currency within a community. This system is expected to support a number of functions for both users(buyers and sellers) and the system administrator, and implement client-server model.
+The Ingenuity Incubator is an electronic commerce software supporting product, service, and knowledge trade using the Reframery currency within a community. This system is expected to support a number of functions for both users(buyers and sellers) and the system administrator, and implement the client-server model.
 
 The software must be available to users in targetted communities and it must work correctly in different mobile systems, including Android and iOS. 
 
@@ -144,44 +145,44 @@ The Ingenuity Incubator will provide a number of functions:
 
 a. users:
 * Users are identified as buyers or sellers.
-* Each user has an unique username, a non-restricted password, a non-restricted email address and a physical address.
+* Each user has a unique username, a non-restricted password, a non-restricted email address and a physical address.
 * Any person within a targetted community can sign up for a new user account.
 * Users can access the platform and check their balance and transaction history.
 
 b. currency:
-* There is a common-pool fund, which contains overall amount of currency to be assigned.
-* Each user is originally assigned to own a number of currency in their wallet.
+* There is a common-pool fund, which contains the overall amount of currency to be assigned.
+* Each user is originally assigned to own an amount of currency in their wallet.
 * The amount of currency involved in each transaction will be recorded.
 
 c. administrator:
-* Administrator can validate registration of users.
-* Administrator can assign currency to users.
+* Administrator can validate the registration of users.
+* Administrator can assign a currency to users.
 * Administrator can stop any suspicious transactions.
 * Administrator can view the history of transactions.
 
 d. products/service/knowledge:
 * Products/service/knowledge in the marketplace will be originally listed by alphabetical order.
-* Products/service/knowledge can be searched by typing in related descriptive key words.
-* Users(sellers) can register,edit and discard their selling products/service/knowledge with detailed descriptions.
+* Products/service/knowledge can be searched by typing in related descriptive keywords.
+* Users(sellers) can register, edit and discard their selling products/service/knowledge with detailed descriptions.
 * All users can view the lists for products/service/knowledge using filters.
 * The system will record purchase/selling history of products/service/knowledge.
 
 ### 2.3 Product Constraints
-* Initial release can only allow a limited number of products/service/knowledge in research result owing to restrictions by database system.
-* Initial release can only be supported on iOS and Andriod system.
-* The Ingenuity Incubator can not work without JavaScipt support.
-* The Internet connection is also a constraint. Since the app fetches data from the database over the Internet, reliable internet connection is important to make our app bahave functionally.
+* Initial release can only allow a limited number of products/services/knowledge in research results owing to restrictions by the database system.
+* Initial release can only be supported on the iOS and Andriod system.
+* The Ingenuity Incubator can not work without javascript support.
+* The Internet connection is also a constraint. Since the app fetches data from the database over the Internet, a reliable internet connection is important to make our app behave functionally.
 
 ### 2.4 User Characteristics
 There are three kinds of users of The Ingenuity Incubator.
-* Users(sellers): These users will access the system most frequently since they need to monitor any requests for products/service/knowledge. They are supposed to provide information on their sales as detailed as possible. Since the majority of sellers have minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They also need notifications from the software when there are requests for their selling goods.
-* Users(buyers): These users will access the system when they seek for products/service/knowledge to satisfy their needs. Since the majority of buyers have minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They may require the function of searching using key words to fastly identify related products/service/knowledge for sales. They may also require a filter to sort the lists of goods.
-* Administrator: They are responsible for maintaining the system of The Ingenuity Incubator and will participate in software fixes, deployment and regular maintenance.
+* Users(sellers): These users will access the system most frequently since they need to monitor any requests for products/service/knowledge. They are supposed to provide information on their sales as detailed as possible. Since the majority of sellers have the minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They also need notifications from the software when there are requests for their selling goods.
+* Users(buyers): These users will access the system when they seek for products/service/knowledge to satisfy their needs. Since the majority of buyers have the minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They may require the function of searching using keywords to fastly identify related products/services/knowledge for sales. They may also require a filter to sort the lists of goods.
+* Administrator: They are responsible for maintaining the system of The Ingenuity Incubator and will participate in software fixes, deployment, and regular maintenance.
 
 ### 2.5 Assumptions and Dependencies
-* Users: We have assumed all users have access to their mobile phones and they are capable of operating basic functions of iOS or Andriod system. For example, they are able to install the app from app store and open it using their phones. After that, they are able to register a new account and then login with usernames and passwords.
-* Providers: We assumed that the app store of iOS or Andriod system will allow our app to be installed by users.
-* Safety: We assumed that there is no hackers attacking our system deliberately.
+* Users: We have assumed all users have access to their mobile phones and they are capable of operating basic functions of iOS or Andriod system. For example, they are able to install the app from the app store and open it using their phones. After that, they are able to register a new account and then login with usernames and passwords.
+* Providers: We assumed that the app store of the iOS or Andriod system will allow our app to be installed by users.
+* Safety: We assumed that there are no hackers attacking our system deliberately.
 
 ### 2.6 Apportioning of Requirements
 | Requirement Index| Requirement    | Software Elements |
@@ -201,9 +202,9 @@ There are three kinds of users of The Ingenuity Incubator.
 |     R13     |      security - user authentication   |      user email     |    
 
 Requirements that may be delayed until future versions of the system:
-* It will have multiple languages versions.
+* It will have multiple language versions.
 * It will be added support for visually impaired users.
-* It will be added the function of online customer service.  
+* It will be added to the function of online customer service.  
 
 ## 3. Requirements
 
@@ -217,20 +218,38 @@ Requirements that may be delayed until future versions of the system:
 
 ### 3.5 Design and Implementation
 
+#### 3.5.1 installation
+
+#### 3.5.2 Distribution 
+
+#### 3.5.3 Maintainability 
+
+#### 3.5.4 Reusability 
+
+#### 3.5.5 Portability
+
+#### 3.5.6 Security
+
+#### 3.5.7 Cost
+
+#### 3.5.8 Deadline
+
+#### 3.5.9 Proof of Concept
+
 
 
 
 ## 4. Verification
-The verification activities shall be performed upon the various requirements stated in Section 3, and the verification methods are depended on the properties of the requirements. For user interface requirements, analysis method shall be design to verify the elements and the layout of the UI. For functional requirements, Unit tests shall be designed, implemented and executed to test each individual components composing the software, and integration tests shall be designed, implemented and executed to mainly verity the interfaces between frontend and backend. For the quality requirements, System testing shall be designed, implemented and executed to validate the whole software. 
+The verification activities shall be performed upon the various requirements stated in Section 3, and the verification methods are depended on the properties of the requirements. For user interface requirements, the analysis method shall be designed to verify the elements and the layout of the UI. For functional requirements, Unit tests shall be designed, implemented and executed to test each individual component composing the software, and integration tests shall be designed, implemented and executed to mainly verify the interfaces between the frontend and backend. For the quality requirements, System testing shall be designed, implemented and executed to validate the whole software. 
 The specific verification methods planned to verify the functional requirements and quality requirements are shown in the following table:
 | Requirement Index| Requirement    | verification method | Acceptance Criteria  |
 | ----------- | -------------- | ------------------- | --------- |
 |      R1    |  user - registration  |       unit testing               |  can register successfully and the information will be saved in the database      |
 |     R2      |    user - log-in      |         unit testing            |     can log in successfully after registration     |
-|     R3      |      user - create product/service category   |         unit testing            |     can view the the categories in users account    |
+|     R3      |      user - create product/service category   |         unit testing            |     can view the categories in users account    |
 |     R4      |      user - add a new product/service    |           unit testing          |      can view the products/service in the required categories and save the data in the database   |
-|     R5      |      user - edit product/service information   |      unit testing               |     show update information in users account and main page  and update database      |
-|     R6      |      user - search a product/service   |           integration testing          |    show the list of product/service matching the key word in the main page        |
+|     R5      |      user - edit product/service information   |      unit testing               |     show update information in users account and main page and update database      |
+|     R6      |      user - search a product/service   |           integration testing          |    show the list of product/service matching the keyword in the main page        |
 |     R7      |      user - purchase a product/service   |         integration testing              |      update product/service information and update the RC dollars in both seller and buyer accounts, update database    |
 |     R8      |  administrator -  place currency to user    |       unit testing              |      user get the initial RC dollars     |
 |     R9      |  administrator -  approve users' proposal   |       unit testing              |     only users approved can make transactions and their product/service can be shown in the main page      |
