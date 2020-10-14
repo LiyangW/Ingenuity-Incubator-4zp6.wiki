@@ -105,6 +105,7 @@ The acronyms and abbreviations in this document are listed below:
 |    \$  |    Currency Symbol for Reframery Currency     |
 |    DBMS  |    Database Management System     |
 |    UI  |    User Interface     |
+| FR | Functional Requirement |
 
 
 ### 1.4 References
