@@ -243,6 +243,15 @@ Requirements that may be delayed until future versions of the system:
 
 
 ### 3.3 Quality of Service
+#### 3.3.1 Performance
+#### 3.3.2 Security
+* Login operation should be performed using transport layer security (HTTPS) to protect the private information of users.
+* All user ID and password information should be encrypted using one-way hash algorithms in the database.
+* Registration process should use CAPTCHA to prevent machine/robot brute force attacks.
+* All input fields should be validated for SQL injection scenarios and HTML reserved word scenarios. Input should be sanitized before sending them to the upstream systems.
+* There should be a well-defined password policy covering password change frequency, invalid attempts allowed, etc.
+#### 3.3.3 Reliability 
+#### 3.3.4 Availability 
 
 ### 3.4 Compliance 
 * The layout should be developed according to **User Experience (UX) best practices** that seek to improve the user experience and optimize conversions, to stimulate the emotional connection.
@@ -274,12 +283,8 @@ Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standa
 
 #### 3.5.5 Portability
 
-#### 3.5.6 Security
-* Login operation should be performed using transport layer security (HTTPS) to protect the private information of users.
-* All user ID and password information should be encrypted using one-way hash algorithms in the database.
-* Registration process should use CAPTCHA to prevent machine/robot brute force attacks.
-* All input fields should be validated for SQL injection scenarios and HTML reserved word scenarios. Input should be sanitized before sending them to the upstream systems.
-* There should be a well-defined password policy covering password change frequency, invalid attempts allowed, etc.
+#### 3.5.6 Cost
+
 
 #### 3.5.7 Deadline
 The scheduled delivery date for the first release is early March 2021. The remaining time by the end of April 2021 should be used on the testing process and documentation.
