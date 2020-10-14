@@ -208,7 +208,21 @@ Requirements that may be delayed until future versions of the system:
 
 ## 3. Requirements
 
-### 3.1 External Interfaces
+#### 3.1.1 User interfaces
+The user interface for the ingenuity incubator project has been designed in the early-stage prototype by the client. The application shall inherit its functionality, allowing users to trade products and services using community currency. The user interface shall be simple and focus on usability. The user interface shall be compatible to any browser by which user can access to the product.
+> The application should have following user interaces:
+* Initial page with the a preview of information such as the name of the community, the number of participants, and the start-up reframery currency
+* Main page for selling and buying products. The screen should display the trader's name and the product's price（？）
+* Login page for authenticating users. The screen should accept new user registration and login user name and password. (?)
+
+
+#### 3.1.2 Hardware interfaces
+The Ingenuity Incubator application is web-based and has no direct hardware interface.
+
+#### 3.1.3 Software interfaces
+The application shall communicate with the internet.
+The application shall communicate with user and product database 
+The application shall communicate with block chain for community currency.
 
 ### 3.2 Functional
 
