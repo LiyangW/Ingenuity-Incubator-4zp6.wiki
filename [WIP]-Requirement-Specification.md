@@ -345,22 +345,29 @@ The scheduled delivery date for the first release is early March 2021. The remai
 
 ## 4. Verification
 The verification activities shall be performed upon the various requirements stated in Section 3, and the verification methods are depended on the properties of the requirements. For user interface requirements, the analysis method shall be designed to verify the elements and the layout of the UI. For functional requirements, Unit tests shall be designed, implemented and executed to test each individual component composing the software, and integration tests shall be designed, implemented and executed to mainly verify the interfaces between the frontend and backend. For the quality requirements, System testing shall be designed, implemented and executed to validate the whole software. 
-The specific verification methods planned to verify the functional requirements and quality requirements are shown in the following table:
+
+The specific verification methods planned to verify the functional requirements are shown in the following table:
+
 | Requirement Index| Requirement    | verification method | Acceptance Criteria  |
 | ----------- | -------------- | ------------------- | --------- |
-|      R1    |  user - registration  |       unit testing               |  can register successfully and the information will be saved in the database      |
-|     R2      |    user - log-in      |         unit testing            |     can log in successfully after registration     |
-|     R3      |      user - create product/service category   |         unit testing            |     can view the categories in users account    |
-|     R4      |      user - add a new product/service    |           unit testing          |      can view the products/service in the required categories and save the data in the database   |
-|     R5      |      user - edit product/service information   |      unit testing               |     show update information in users account and main page and update database      |
-|     R6      |      user - search a product/service   |           integration testing          |    show the list of product/service matching the keyword in the main page        |
-|     R7      |      user - purchase a product/service   |         integration testing              |      update product/service information and update the RC dollars in both seller and buyer accounts, update database    |
-|     R8      |  administrator -  place currency to user    |       unit testing              |      user get the initial RC dollars     |
-|     R9      |  administrator -  approve users' proposal   |       unit testing              |     only users approved can make transactions and their product/service can be shown in the main page      |
-|     R10      |      record wallet balance   |         integration testing             |     show the records and balance of users' RC correctly      |
-|     R11     |      record selling   |          integration testing            |     show the records of users' selling correctly    |
-|     R12     |      record purchase   |          integration testing            |    show the records of users' purchase correctly        |
-|     R13     |      security - user authentication   |           system testing           |      only users have the correct information in the database can log in      |
+|      FR1    |  user registration  |       unit testing               |  can register successfully and the information will be saved in the database      |
+|     FR2      |    user login      |         unit testing            |     can log in successfully after registration     |
+|     FR3      |    user deletion      |         unit testing            |     user can not log in after the deletion     |
+|     FR4      |    user information Update     |         unit testing            |     user information is updated for the database and login verification     |
+|     FR5      |    user information Query     |         unit testing            |     show users information only when the user id is valid    |
+|     FR6      |    category creation     |         unit testing            |     can view the categories in users pages    |
+|     FR7      |    category query     |         unit testing            |     show the list of categrory information when the user id is valid    |
+|     FR8      |    item creation    |         unit testing            |     show the item information correctly in users pages and database    |
+|     FR9      |    item query    |         unit testing            |     show the list of item information in users pages    |
+|     FR10      |    item update    |         unit testing            |     update the list of item information in users pages and database   |
+|     FR11      |    item delete    |         unit testing            |     update the list of item information in users pages and database   |
+|     FR12      |    item search   |         unit testing            |     show the list of item information matching the keyword in home pages   |
+|     FR13      |    item purchase   |         integration testing             |     show purchase requests correctly in users account   |
+|     FR14      |    balance query   |         integration testing             |     show the records of purchase, sales and RC correctly in users account  |
+|     FR15      |    purchase confirmation  |         integration testing             |    show purchase information correctly in users account   |
+|     FR16      |    purchase completion  |         integration testing             |   item information the RC dollars in both seller and buyer accounts are show correctly, database information is updated    |
+|     FR17      |    balance update  |         integration testing             |   update users's balance in users account and database after operation    |
+|     FR18      |    user validation  |         integration testing             |  only users approved can make transactions and their items can be shown in the home page   |
 
 ## 5. Appendixes
 No appendix is needed since all the requirements are included in the content of this document.  
