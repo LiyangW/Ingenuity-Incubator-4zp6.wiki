@@ -225,12 +225,21 @@ Padrões Brasil e-Gov (2019)* (the Usability Booklet of the Brasil e-Gov Standar
 #### 3.5.2 Distribution 
 
 #### 3.5.3 Maintainability 
+* The application should adopt standards-based integration for extensibility and scalability.
+* Layers of code should be created, .css and .js code containers should be imported, and comments should be minimalist to keep the code clean and readable for future edit.
+* All code artifacts should have proper documentation.
+* All code components should be thoroughly tested and the test coverage should be more than 95%.
 
 #### 3.5.4 Reusability 
 
 #### 3.5.5 Portability
 
 #### 3.5.6 Security
+* Login operation should be performed using transport layer security (HTTPS) to protect the private information of users.
+* All user ID and password information should be encrypted using one-way hash algorithms in the database.
+* Registration process should use CAPTCHA to prevent machine/robot brute force attacks.
+* All input fields should be validated for SQL injection scenarios and HTML reserved word scenarios. Input should be sanitized before sending them to the upstream systems.
+* There should be a well-defined password policy covering password change frequency, invalid attempts allowed, etc.
 
 #### 3.5.7 Deadline
 
