@@ -288,6 +288,7 @@ The transaction records and the Reframery records are needed to show in the webp
 * Email authentication needed for user registration.
 
 #### 3.3.3 Reliability 
+* The probability of failure on demand (POFOD) of the application shall be 0.0001.
 
 #### 3.3.4 Availability 
 * The application should be available 99.999% of the times throughout the targeted region specified in **Distribution**. 
@@ -298,17 +299,15 @@ The transaction records and the Reframery records are needed to show in the webp
 * The layout should be developed according to **User Experience (UX) best practices** that seek to improve the user experience and optimize conversions, to stimulate the emotional connection.
 * The layout should follow the standards suggested by **cartilha de Usabilidade do Projeto
 Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standards Project).
+* The requirement documentation should follow the IEEE standards **iso-iec-ieee-29148-2011**.
 
 ### 3.5 Design and Implementation
 
 #### 3.5.1 installation
-(Discussion needed, webpage no installation needed, how about mobile version?)
 * The webpage application shall be viewable from Internet Explorer 4.0 or later, Netscape Navigator/Communicator 3.0 or later, and the America Online web browser version 3.0 or later.
 * The system should be able to accommodate new products and product lines without major reengineering.
-* The size of the installation package for the mobile application
-* Operating System Requirement
-* MOBILE PHONE Hardware Requirement
-
+* The size of the installation package for the mobile application should be minimized considering the limited storage space in some devices.
+* The application should support installation on Windows, Mac OS, Android, IOS, and Linux systems.
 
 #### 3.5.2 Distribution 
 * The application should fit the user needs in the region of Brasil, US, and Canada for the current project scope.
@@ -321,8 +320,16 @@ Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standa
 * All code components should be thoroughly tested and the test coverage should be more than 95%.
 
 #### 3.5.4 Reusability 
+* Programming best practices including modular programming and encapsulation should be adopted to reduce redundant coding.
+* The functionality of selling products/services should be reused on selling skills/competence.
+* The functionality of viewing products/services for sale should be reused on viewing skills/competence for sale.
+* The functionality of the log-in/registration page for community users should be reused on the log-in/registration page for administrators.
+* The functionality of displaying a drop-down list of competencies should be reused on display items in the virtual market place.
+* Searching, sorting, and filtering algorithms should be reused on the functionalities of the application if applicable.
 
 #### 3.5.5 Portability
+* The application should be available to users on multiple operating systems.
+* When switching to a device with a different operating system, the user should be able to use the application seamlessly on the new operating system with all previous data preserved.
 
 #### 3.5.6 Cost
 * 500 Canadian dollars for renting a server to host the web application is expected.
