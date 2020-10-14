@@ -227,15 +227,18 @@ Requirements that may be delayed until future versions of the system:
 | FR10 | item update | user can update their items after creation | Item id, updated item information | updated item information | existing item with the input id must exist| 
 | FR11 | item delete | user can delete their items after creation | Item id | none | existing item with the input id must exist| 
 | FR12 | item search | user can query the database with keywords to get back a list of matching items | Searching keywords | list of item information | none | 
-| FR13 | item purchase | users can purchase items with their balance | Item id | none | users must have sufficient balance in their account before the purchase| 
+| FR13 | item purchase | users (buyes) can send purchase requests for items | Item id , item quantitiy | purchase id | users must have sufficient balance in their account before the purchase| 
 | FR14 | balance querying | users can query the existing balance on their account | user id | balance amount | none |
+| FR15 | purchase confirmation | users (sellers) can confirm purchases made to their selling item and start operation | purchase id | none | none |
+| FR16 | purchase completion | users (buyes) can confirm the purchase is completed | purchase id | none | users (buyes) must have sufficient balance in their wallet | 
+
 
 
 ## Admin Facing Functions 
 | Functional Req. No. | Name | Description | Input | Output | Contrains |
 | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
-| FR15 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id|
-| FR16 | user validation | admins can validate new users' registrations | user id | none | must be unvalidated users | 
+| FR16 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id|
+| FR17 | user validation | admins can validate new users' registrations | user id | none | must be unvalidated users | 
 
 
 
