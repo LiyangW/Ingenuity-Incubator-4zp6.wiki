@@ -274,10 +274,9 @@ The transaction records and the Reframery records are needed to show in the webp
 
 ### 3.3 Quality of Service
 #### 3.3.1 Performance
-(Discussion needed with Team Reframery, but also depends on the backend?)
-* The system should be able to support x simultaneous users.
-* The mean time to view a web page over a 56Kbps modem connection shall not exceed x seconds.
-* The mean time to download and view and whitepaper in PDF format for a 56Kbps modem shall not exceed x seconds.
+* The system should be able to support 1000 simultaneous users.
+* The mean time to view a web page over a 56Kbps modem connection shall not exceed 3 seconds.
+* The mean time to download and view and whitepaper in PDF format for a 56Kbps modem shall not exceed 3 seconds.
 
 #### 3.3.2 Security
 * Login operation should be performed using transport layer security (HTTPS) to protect the private information of users.
