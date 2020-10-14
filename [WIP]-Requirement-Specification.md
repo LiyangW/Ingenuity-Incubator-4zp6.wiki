@@ -185,21 +185,6 @@ There are three kinds of users of The Ingenuity Incubator.
 
 
 ### 2.6 Apportioning of Requirements
-| Requirement Index| Requirement    | Software Elements |
-| ----------- | -------------- | ------------------- |
-|      R1    |  user - registration  |        name/id,password,email,address              |  
-|     R2      |    user - log-in      |        name/id,password          |    
-|     R3      |      user - create product/service/knowledge category   |      category name           |    
-|     R4      |      user - add a new product/service/knowledge    |      titles, details of product/service/knowledge              |     
-|     R5      |      user - edit product/service/knowledge information   |      titles, details of product/service/knowledge              |    
-|     R6      |      user - search a product/service/knowledge   |    type-in keywords, titles and details of product/service/knowledge             |   
-|     R7      |      user - purchase a product/service/knowledge   |      currency balance, price             |      
-|     R8      |  administrator -  place currency to user    |       currency amount, user name/id            |      
-|     R9      |  administrator -  approve users' proposal   |    username/id            |     
-|     R10      |      record wallet balance   |    currency balance                |     
-|     R11     |      record selling   |     currency balance, price              |     
-|     R12     |      record purchase   |         currency balance, price             |   
-|     R13     |      security - user authentication   |      user email     |    
 
 Requirements that may be delayed until future versions of the system:
 * It will have multiple language versions.
