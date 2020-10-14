@@ -213,9 +213,10 @@ Requirements that may be delayed until future versions of the system:
 
 ### 3.3 Quality of Service
 
+### 3.4 Compliance 
+
 ### 3.5 Design and Implementation
 
-### 3.6 Compliance 
 
 
 
