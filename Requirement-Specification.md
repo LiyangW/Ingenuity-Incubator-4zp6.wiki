@@ -5,7 +5,7 @@ Version 0.1<br>
 Prepared by Team Aquafina <br>
 Weijie Liang - 400180358<br>
 Kexin Liu - <br>
-Shanghong Shen - <br>
+Shanghong Shen - 400054943<br>
 Liyang Wang - 001427336<br>
 Fang Ye - 400273067 <br>
 **Instructor** : Dr. Jacques Carette <br>
@@ -214,6 +214,9 @@ Requirements that may be delayed until future versions of the system:
 ### 3.3 Quality of Service
 
 ### 3.5 Design and Implementation
+
+### 3.6 Compliance 
+
 
 
 ## 4. Verification
