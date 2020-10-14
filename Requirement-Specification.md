@@ -237,8 +237,8 @@ Requirements that may be delayed until future versions of the system:
 #### Admin Facing Functions 
 | Functional Req. No. | Name | Description | Input | Output | Contrains |
 | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
-| FR16 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id|
-| FR17 | user validation | admins can validate new users' registrations | user id | none | must be unvalidated users | 
+| FR17 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id|
+| FR18 | user validation | admins can validate new users' registrations | user id | none | must be unvalidated users | 
 
 
 
