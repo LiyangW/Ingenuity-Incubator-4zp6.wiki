@@ -244,6 +244,10 @@ Requirements that may be delayed until future versions of the system:
 
 ### 3.3 Quality of Service
 #### 3.3.1 Performance
+(Discussion needed with Team Reframery, but also depends on the backend?)
+* The system should be able to support x simultaneous users.
+* The mean time to view a web page over a 56Kbps modem connection shall not exceed x seconds.
+* The mean time to download and view and whitepaper in PDF format for a 56Kbps modem shall not exceed x seconds.
 #### 3.3.2 Security
 * Login operation should be performed using transport layer security (HTTPS) to protect the private information of users.
 * All user ID and password information should be encrypted using one-way hash algorithms in the database.
@@ -251,7 +255,11 @@ Requirements that may be delayed until future versions of the system:
 * All input fields should be validated for SQL injection scenarios and HTML reserved word scenarios. Input should be sanitized before sending them to the upstream systems.
 * There should be a well-defined password policy covering password change frequency, invalid attempts allowed, etc.
 #### 3.3.3 Reliability 
+
 #### 3.3.4 Availability 
+* The application should be available 99.999% of the times throughout the targeted region specified in **Distribution**. 
+* All software upgrades, patches, and fixes should be done without shutting down the application. * There should be a disaster recovery environment to handle natural disasters.
+
 
 ### 3.4 Compliance 
 * The layout should be developed according to **User Experience (UX) best practices** that seek to improve the user experience and optimize conversions, to stimulate the emotional connection.
@@ -291,15 +299,7 @@ The scheduled delivery date for the first release is early March 2021. The remai
 
 #### 3.5.8 Proof of Concept
 
-#### 3.5.9 Performance
-(Discussion needed with Team Reframery, but also depends on the backend?)
-* The system should be able to support x simultaneous users.
-* The mean time to view a web page over a 56Kbps modem connection shall not exceed x seconds.
-* The mean time to download and view and whitepaper in PDF format for a 56Kbps modem shall not exceed x seconds.
 
-#### 3.10 Availability 
-* The application should be available 99.999% of the times throughout the targeted region specified in **Distribution**. 
-* All software upgrades, patches, and fixes should be done without shutting down the application. * There should be a disaster recovery environment to handle natural disasters.
 
 
 
