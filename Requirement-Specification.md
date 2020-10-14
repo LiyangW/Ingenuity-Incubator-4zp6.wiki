@@ -211,7 +211,7 @@ Requirements that may be delayed until future versions of the system:
 
 ### 3.2 Functional
 
-## User Facing Functions
+#### User Facing Functions
 
 | Functional Req. No. | Name | Description | Input | Output | Contrains |
 | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
@@ -234,7 +234,7 @@ Requirements that may be delayed until future versions of the system:
 
 
 
-## Admin Facing Functions 
+#### Admin Facing Functions 
 | Functional Req. No. | Name | Description | Input | Output | Contrains |
 | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
 | FR16 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id|
