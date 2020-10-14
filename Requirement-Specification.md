@@ -47,10 +47,9 @@ Table of Contents
     * 3.5.3 [Maintainability](#353-maintainability)
     * 3.5.4 [Reusability](#354-reusability)
     * 3.5.5 [Portability](#355-portability)
-    * 3.5.6 [Security] (#356-security)
-    * 3.5.7 [Cost](#357-cost)
-    * 3.5.8 [Deadline](#358-deadline)
-    * 3.5.9 [Proof of Concept](#359-proof-of-concept)
+    * 3.5.6 [Cost](#356-cost)
+    * 3.5.7 [Deadline](#357-deadline)
+    * 3.5.8 [Proof of Concept](#358-proof-of-concept)
 * 4 [Verification](#4-verification)
 * 5 [Appendixes](#5-appendixes)
 
@@ -230,11 +229,9 @@ Requirements that may be delayed until future versions of the system:
 
 #### 3.5.6 Security
 
-#### 3.5.7 Cost
+#### 3.5.7 Deadline
 
-#### 3.5.8 Deadline
-
-#### 3.5.9 Proof of Concept
+#### 3.5.8 Proof of Concept
 
 
 
