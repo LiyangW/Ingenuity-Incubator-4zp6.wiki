@@ -214,6 +214,9 @@ Requirements that may be delayed until future versions of the system:
 ### 3.3 Quality of Service
 
 ### 3.4 Compliance 
+* The layout should be developed according to *User Experience (UX) best practices* that seek to improve the user experience and optimize conversions, to stimulate the emotional connection.
+* The layout should follow the standards suggested by *cartilha de Usabilidade do Projeto
+Padrões Brasil e-Gov (2019)* (the Usability Booklet of the Brasil e-Gov Standards Project).
 
 ### 3.5 Design and Implementation
 
