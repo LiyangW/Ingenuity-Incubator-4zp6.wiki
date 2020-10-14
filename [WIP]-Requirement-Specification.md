@@ -209,7 +209,7 @@ The user interface for the ingenuity incubator project has been designed in the 
 * The page for shipping infomation will include name, address, email of buyers, estimated delivery time and delivery provider's name.
 * The payment page for buyers will include title and price of product/service/knowledge.
 * After finishing buying, the buyers are expected to access the order page including title and price of product/service/knowledge, seller's name and shipping information.
-* Admin page will include the username and currency amount to be assigned, and the request from users for authorization.  
+* Admin page will include the username and currency amount to be assigned, and the view of requests from users for authorization.  
 
 #### 3.1.2 Hardware interfaces
 The Ingenuity Incubator application is web-based and has no direct hardware interface.
