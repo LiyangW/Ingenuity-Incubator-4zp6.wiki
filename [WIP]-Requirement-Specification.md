@@ -97,6 +97,7 @@ The acronyms and abbreviations in this document are listed below:
 |    DBMS  |    Database Management System     |
 |    UI  |    User Interface     |
 | FR | Functional Requirement |
+| RIS | Reframery Information System |
 
 
 ### 1.5 References
