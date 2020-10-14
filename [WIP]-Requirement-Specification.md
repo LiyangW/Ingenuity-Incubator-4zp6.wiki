@@ -249,12 +249,15 @@ Requirements that may be delayed until future versions of the system:
 * The system should be able to support x simultaneous users.
 * The mean time to view a web page over a 56Kbps modem connection shall not exceed x seconds.
 * The mean time to download and view and whitepaper in PDF format for a 56Kbps modem shall not exceed x seconds.
+
 #### 3.3.2 Security
 * Login operation should be performed using transport layer security (HTTPS) to protect the private information of users.
 * All user ID and password information should be encrypted using one-way hash algorithms in the database.
 * Registration process should use CAPTCHA to prevent machine/robot brute force attacks.
 * All input fields should be validated for SQL injection scenarios and HTML reserved word scenarios. Input should be sanitized before sending them to the upstream systems.
 * There should be a well-defined password policy covering password change frequency, invalid attempts allowed, etc.
+* Email authentication needed for user registration.
+
 #### 3.3.3 Reliability 
 
 #### 3.3.4 Availability 
@@ -293,12 +296,15 @@ Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standa
 #### 3.5.5 Portability
 
 #### 3.5.6 Cost
+* 500 Canadian dollars for renting a server to host the web application is expected.
 
 
 #### 3.5.7 Deadline
 The scheduled delivery date for the first release is early March 2021. The remaining time by the end of April 2021 should be used on the testing process and documentation.
 
-#### 3.5.8 Proof of Concept
+#### 3.5.8 Project Schedule
+
+#### 3.5.9 Proof of Concept
 
 
 
