@@ -62,7 +62,7 @@ Table of Contents
 
 ## 1. Introduction
 ### 1.1 Document Purpose
-This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description of new web-based e-commerce software that acts as a community marketplace using virtual currency for Reframery. It will mainly explain the purpose of this web application, the user interfaces and the specific functions of the web application. It also explains the constraints of this software and the expected software quality. 
+This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description for a novel web-based e-commerce software which acts as a community marketplace using virtual currency for Reframery. It will mainly explain the purpose of this web application, the user interfaces and the specific functions of the web application. It also explains the constraints of this software and the expected software quality. 
 
 This document is intended for the following stakeholders:
 
@@ -210,6 +210,34 @@ Requirements that may be delayed until future versions of the system:
 ### 3.1 External Interfaces
 
 ### 3.2 Functional
+
+## User Facing Functions
+
+| Functional Req. No. | Name | Description | Input | Output | Contrains |
+| -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
+| FR1 | user registration | new users submit a registration to admins  | username, email address, password | none | no duplicate username/email exisiting in the database, must be validated by admins |
+| FR2 | user Login | users can login with existing email/username and password | username/Email, password | user information | Matching user must exists in the database |
+| FR3 | user Deletion | users can be deleted | username/email | none | Matching user must exist in the database |
+| FR4 | user Information update | users' information can be updated | updated user information | updated user information | Matching user must exists in the database |
+| FR5 | users information query | users can query their saved information in database | user id | user information | must be valid user id
+| FR6 | category creation | users can create custom category for knowledge, service or product | category name, category type | category id | no exisitng category with the same name exists under the same type|
+| FR7 | category query | users can query their created categories | user id | list of category information | must be valid user id
+| FR8 | item creation | users can create an item for sell under one of the existing category | Item title, item details, item price, category id | Item id | no existing item with the same title exists in database |
+| FR9 | item querying | users can query the items under their account | user id | list of item ids | user id must be valid | 
+| FR10 | item update | user can update their items after creation | Item id, updated item information | updated item information | existing item with the input id must exist| 
+| FR11 | item delete | user can delete their items after creation | Item id | none | existing item with the input id must exist| 
+| FR12 | item search | user can query the database with keywords to get back a list of matching items | Searching keywords | list of item information | none | 
+| FR13 | item purchase | users can purchase items with their balance | Item id | none | users must have sufficient balance in their account before the purchase| 
+| FR14 | balance querying | users can query the existing balance on their account | user id | balance amount | none |
+
+
+## Admin Facing Functions 
+| Functional Req. No. | Name | Description | Input | Output | Contrains |
+| -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
+| FR15 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id|
+| FR16 | user validation | admins can validate new users' registrations | user id | none | must be unvalidated users | 
+
+
 
 ### 3.3 Quality of Service
 
