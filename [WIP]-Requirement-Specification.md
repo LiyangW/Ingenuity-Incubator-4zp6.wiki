@@ -1,5 +1,5 @@
 # Software Requirements Specification
-## For Ingenuity Incubator
+## For Reframery Community Currency
 
 Version 0.1<br> 
 Prepared by Team Aquafina <br>
@@ -64,13 +64,13 @@ Table of Contents
 
 ## 1. Introduction
 ### 1.1 Document Purpose
-This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description of a new webpage application that acts as a community marketplace using virtual currency for Reframery. It will mainly explain the purpose of this web application, the user interfaces, and the specific functions of the web application. It also explains the constraints of this application and the expected software quality. This document is intended for the developers, testers and stakeholders of the application, and the detailed stakeholders are described in section 2. 
+This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description for a new webpage application which acts as a community currency wallet and a marketplace for the client of the project - the team Reframery. It will mainly explain the purpose of this web application, the user interfaces and the specific functions of the web application. It also explains the constraints of this application and the expected software quality. This document is intended for the developers, testers and the stakeholders of the application, and the detailed stakeholders are described in section 2. 
 
 ### 1.2 Work Scope 
 
 **The Current Situation**
 
-The client provides a prototype of the Reframery Information System(RIS), and a new marketplace webpage application is needed to create as a subsystem for the  RIS. The work for developing the marketplace webpage application is independent, and the integrating this application with other subsystems is not required in this project.   
+The client plans to create a community currency based on blockchain technology and its corresponding marketplace to help individuals and to improve the local economy. The team Aquafina is responsible to develop a new webpage application with a wallet to manage the community currency and a marketplace where people can trade the items using the community currency in their wallet. Team Aquafina will work on the frontend of the community currency(wallet), and the backend of the community currency based on blockchain technology will be developed by another team from the course 4ZP6. For the marketplace part, both of the frontend and backend will be developed by the team Aquafina. The two teams need to work closely to design the APIs for the webpage application to manage the community currency.     
 
 **The Context of the Work**
 
@@ -80,9 +80,10 @@ The client provides a prototype of the Reframery Information System(RIS), and a 
 
 ### 1.3 Product Scope
 
-The Ingenuity Incubator is a webpage application where people can trade their items including products, service and knowledge while using virtual community currency. Users can create their items in the three different categories, and update the detailed items information. Users also can search the items that they need to purpose. The system will record the transaction history and details for each user and keep track of the balance for the currency and their purchase. The Ingenuity Incubator application is a part of the RIS, which aims to integrate the virtual currency based on blockchain and the marketplace application. However, the Ingenuity Incubator will be an independent marketplace application, and the integration of the webpage application with the blockchain backend system is not considered in scope for this product. 
+The Reframery Community Currency(RCC) is a webpage application where people can trade their items including products, service, time and competence while using virtual community currency. Users can create their items in the four different categories, and update the detail items information in different categories. Users also can search the items that they need to purchase and make the transactions. The system will record the transaction history for the each user and keep track of the balance of their currency. The administrator of the webpage application can take currencies from the pool, and send it to a validated RCC user. The RCC system aims to integrate the virtual currency based on blockchain technology and the marketplace application. Thus, the integration the webpage application with the blockchain backend system is also considered in the scope for this product.  
 
-This webpage application will help diverse individuals to start their commercial activities in their social network and improve their personal life. People who are creative and have competence will engage in the community well and make their potential contribution to local economies. Thus, it will also play a positive impact on the community economies during the global economic stagnation. Moreover, the web application can also help the Reframery team to fulfill their mission, and they can improve their consulting and training service for their client based on the data in the marketplace system. 
+This webpage application will help the diverse individuals to start their commercial activities in their social network and improve their personal life. People who are creative and have competence will engage in the community well and make their potential contribution to local economies. Thus, it will also plays a positive impact on the community economies during the global economic stagnation. Moreover, the web application can also help the Reframery team to fulfill their mission, and they can improved their consulting and training service for their client based on the data in the marketplace system. 
+
 
 **Use Case Diagram**
 
