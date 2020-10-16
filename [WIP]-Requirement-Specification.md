@@ -70,7 +70,7 @@ This requirement document is for the final year capstone project which is being 
 
 **The Current Situation**
 
-The client provides us a prototype of the Reframery Information System(RIS), and a new marketplace webpage application is needed to create as a subsystem for the  RIS. The work for this subsystem is independent and the integration work will be done by the client's team.  
+The client provides a prototype of the Reframery Information System(RIS), and a new marketplace webpage application is needed to create as a subsystem for the  RIS. The work for developing the marketplace webpage application is independent, and the integrating this application with other subsystems is not required in this project.   
 
 **The Context of the Work**
 
