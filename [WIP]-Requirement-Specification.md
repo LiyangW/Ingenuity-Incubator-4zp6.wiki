@@ -94,13 +94,105 @@ This webpage application will help diverse individuals to start their commercial
 | 1 | View Items |User, Administrator | a list of items exists in the database | 
 | 2 | Registration| User, Administrator | none | 
 | 3 | Login | User, Administrator | the user/administrator is registered | 
-| 4 | User Management | Administrator | the administrator is logged in | 
-| 5 | Add Category/Item |User | the user is logged in and validated by administrator | 
-| 6 | Delete Category/Item | User | after the category/item is added  | 
-| 7 | Update Item | User | after the category/item is added  | 
-| 8 | Query Item/Currency| User| a list of the user's items exists in the database | 
-| 9 | Make Purchase | User | the user is logged in and has completed a search for the product to be purchased | 
-| 10 | Checkout |User | the user have sufficient balance in their wallet  | 
+| 4 | User Information Update | User, Administrator | the user/administrator is registered |
+| 5 | User Management | Administrator | the administrator is logged in | 
+| 6 | Add Category |User | the user is logged in | 
+| 7 | Delete Category | User | after the category is added  |
+| 8 | Add Item |User | the user is logged in  | 
+| 9 | Delete Item | User | after the item is added  | 
+| 10 | Update Item | User | after the item is added  | 
+| 11 | Query Item/Currency| User| a list of the user's items exists in the database | 
+| 12 | Make Purchase | User | the user is logged in and is validated by administrator | 
+
+**Individual Product Use Cases(PUCs)**
+| PUC No.1| View Items |
+| ---- | ------- |
+| Description| A user/administrator can view a list of items on the home page. This information is stored in a database |
+| Preconditions| a list of items exists in the database |
+| Procedure| 1. The user/administrator visits the home page and view the items in the home page<br> 2. the user/administrator can search times by entering key words <br>  |
+| Postconditions| none |
+
+
+| PUC No.2| Registration |
+| ---- | ------- |
+| Description| To buy and sell items in the application, a user needs to create a account.  |
+| Preconditions|  none|
+| Procedure| 1. The user requests to create a new account <br> 2. The user enters in the e-mail address, username, and password, and then submits the form<br>  3. the backend stores the information in database and redirects the user to the login page<br>  |
+| Postconditions| A new user account has been created |
+
+| PUC No.3| Login |
+| ---- | ------- |
+| Description| A user/administrator can log in with the user id and password to become an authorized user/administrator   |
+| Preconditions|  The user/administrator is registered|
+| Procedure|1. A user/administrator visits the home page, and goes to the login page<br> 2. The user/administrator enters in a username and password, and chooses if he/she is a administrator, then submits the form<br> 3. The backend checks the user information and verifies the user id <br> 4. The user becomes a authorized user, and goes to the user-only page or administrator-only page |
+| Postconditions| the user can perform functions as a User or a Administrator |
+
+| PUC No.4| User Information Update |
+| ---- | ------- |
+| Description| A user can update their account details and the update details are stored in the database  |
+| Preconditions|  the user/administrator is registered and has logged in |
+| Procedure| 1. The user request the Edit User Account page<br> 2. The backend presents a new page<br> 2. The users changes the username, email address and password displayed in the corresponding field<br> 3. The user submits the page back to backed<br> 4. The backed update the information in database <br> 5. The user is redirected to the home page<br> |
+| Postconditions| The user information is updated in the database|
+
+| PUC No.5| User Management|
+| ---- | ------- |
+| Description| A administrator can validate the user's request for selling and purchasing items |
+| Preconditions| The administrator is logged in  |
+| Procedure|  1. The administrator is in the administrator page <br> 2. The administrator clicks the verify button in the list of User requests<br>  3. The User receives a confirmation about the validation <br> |
+| Postconditions| The User who has been validated can make purchase/sale |
+
+
+| PUC No.6|Add Category| 
+| ---- | ------- |
+| Description| A user can add a category of Product or Service or Knowledge in the User account|
+| Preconditions|   the user is logged |
+| Procedure| 1. The user clicks the Add button on the category page<br> 2. A window is pop up and asks the user to choose a category type <br> 3. The user chooses a category<br> 4. A new category is add in the category page <br>  5. The user is redirected to the category page<br> |
+| Postconditions| A new category is added in user account and the database |
+
+| PUC No.7|Delete Category|
+| ---- | ------- |
+| Description| A user can delete a category , the deleted category will be removed from database |
+| Preconditions|  The category must be empty |
+| Procedure| 1. The user clicks the Delete button on the category page<br> 2. A window is pop up, and ask the user to confirm the deletion <br> 3. The user confirms the information  <br> 4. The deleted categories removed from the database <br> 5. The user is redirected to the category page<br> |
+| Postconditions| A category is removed from user account and the database |
+
+| PUC No.8|Add Item| 
+| ---- | ------- |
+| Description| The user also can add items in the three different categories respectively|
+| Preconditions|   the user is logged in and the category is added |
+| Procedure| 1. The user clicks the Add button on the item page<br> 2. A page with a form is pop up<br> 3. The user enters a product name and a price in the corresponding field<br> 4. The user submits the page back to backend<br> 5. The backed update the information in database <br> 6. The user is redirected to the item page<br> |
+| Postconditions| A new item is added in the user account and the database |
+
+| PUC No.9|Delete Item|
+| ---- | ------- |
+| Description| A user can delete a item in a category, the deleted item will be removed from database |
+| Preconditions|  after the category/item is added |
+| Procedure| 1. The user clicks the Delete button on the category/item page<br> 2. The page pop up a message to ask the user to confirm the deletion <br> 3. The user confirms the information  <br> 4. The backed delete the item in database <br> 5. The user is redirected to the category/item page<br> |
+| Postconditions| The item is removed form the user account and the database |
+
+
+| PUC No.10| Update Item |
+| ---- | ------- |
+| Description| A user can update their items details on the user account page. The update details are stored in the database  |
+| Preconditions|  after the a item is added |
+| Procedure| 1. The user clicks the Edit button on the item page<br> 2. The backend send a page with the item<br> 3. The users changes the name and price displayed in the corresponding field<br> 4. The user submits the page back to backed<br> 5. The backed update the information in database <br> 6. The user is redirected to the item page<br> |
+| Postconditions|  The details of the item is updated in the user account and the database |
+
+
+| PUC No.11| Account Balance |
+| ---- | ------- |
+| Description| A user can view the records of purchase, sales and RC in the user account |
+| Preconditions| the user is logged in and has been validated by a administrator  |
+| Procedure| 1. The user goes to the account page <br>  2. The user clicks the Transactions Records button <br> 3. A transactions records will be shown in the account page <br> |
+| Postconditions| none |
+
+
+| PUC No.12| Make Purchase |
+| ---- | ------- |
+| Description| A user can place an order for a product   |
+| Preconditions| the user is logged in and has completed a search for the product to be purchased |
+| Procedure| 1. The user clicks the Add to Cart button beside a item <br>  2. The item is added to the user's cart <br> 3. The user go to the cart page<br> 4. The user click choose the items that he/she want to buy<br> 5. The user click the Buy button<br> 6. The user is directed to a shipping page<br> 7. The user choose the delivering method(pick up in person or send by post) and filled the related information<br>  8. The user click the Place Order button <br> 9. The backend will check if the user has sufficient RC balance, if yes, the order placement succeed, else, A prompt message is displayed<br> | 
+| Postconditions| The item is sold, and the item information and RC balance is updated in the accounts of the buyer and seller |
 
 
 ### 1.4 Definitions, Acronyms and Abbreviations
@@ -114,6 +206,7 @@ The acronyms and abbreviations in this document are listed below:
 |    UI  |    User Interface     |
 | FR | Functional Requirement |
 | RIS | Reframery Information System |
+| PUC | Product Use Case |
 
 
 ### 1.5 References
