@@ -322,7 +322,7 @@ Requirements that may be delayed until future versions of the system:
 #### 3.1.1 User interfaces
 The user interface for the ingenuity incubator project has been designed in the early-stage prototype by the client. The application shall inherit its functionality, allowing users to trade products and services using community currency. The user interface shall be simple and focus on usability. The user interface shall be compatible with any browser by which users can access the product.
 The application should have the following user interfaces:
-* Home page should also include the navigation bar, sidebar, search bar, and lists of product/service/knowledge.
+* Home page should include the navigation bar, sidebar, search bar, and lists of product/service/knowledge.
 * Registration page for new users. The screen should require users to type in their preferred username, password, email and address.
 * Login page for authenticating users. The screen should accept a login user name and password. 
 * User main page should include personal information, such as username, email, and address.
