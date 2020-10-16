@@ -4,7 +4,7 @@
 Version 0.1<br> 
 Prepared by Team Aquafina <br>
 Weijie Liang - 400180358<br>
-Kexin Liu - <br>
+Kexin Liu - 400138024<br>
 Shanghong Shen - 400054943<br>
 Liyang Wang - 001427336<br>
 Fang Ye - 400273067 <br>
