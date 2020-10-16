@@ -80,7 +80,7 @@ The client plans to create a community currency based on blockchain technology a
 
 ### 1.3 Product Scope
 
-The Reframery Community Currency(RCC) is a webpage application where people can trade their items including products, service, time and competence while using virtual community currency. Users can create their items in the four different categories, and update the detail items information in different categories. Users also can search the items that they need to purchase and make the transactions. The system will record the transaction history for the each user and keep track of the balance of their currency. The administrator of the webpage application can take currencies from the pool, and send it to a validated RCC user. The RCC system aims to integrate the virtual currency based on blockchain technology and the marketplace application. Thus, the integration the webpage application with the blockchain backend system is also considered in the scope for this product.  
+The Reframery Community Currency(RCC) is a webpage application where people can trade their items including products, service and competence while using virtual community currency. Users can create their items in the three different categories, and update the detail items information in different categories. Users also can search the items that they need to purchase and make the transactions. The system will record the transaction history for the each user and keep track of the balance of their currency. The administrator of the webpage application can take currencies from the pool, and send it to a validated RCC user. The RCC system aims to integrate the virtual currency based on blockchain technology and the marketplace application. Thus, the integration the webpage application with the blockchain backend system is also considered in the scope for this product.  
 
 This webpage application will help the diverse individuals to start their commercial activities in their social network and improve their personal life. People who are creative and have competence will engage in the community well and make their potential contribution to local economies. Thus, it will also plays a positive impact on the community economies during the global economic stagnation. Moreover, the web application can also help the Reframery team to fulfill their mission, and they can improved their consulting and training service for their client based on the data in the marketplace system. 
 
@@ -110,7 +110,7 @@ This webpage application will help the diverse individuals to start their commer
 | ---- | ------- |
 | Description| A user/administrator can view a list of items on the home page. This information is stored in a database |
 | Preconditions| a list of items exists in the database |
-| Procedure| 1. The user/administrator visits the home page and view the items in the home page<br> 2. the user/administrator can search times by entering key words <br>  |
+| Procedure| 1. The user/administrator visits the home page and view the items in the home page<br> 2. the user/administrator can search items by entering key words <br>  |
 | Postconditions| none |
 
 
@@ -137,15 +137,15 @@ This webpage application will help the diverse individuals to start their commer
 
 | PUC No.5| User Management|
 | ---- | ------- |
-| Description| A administrator can validate the user's request for selling and purchasing items |
+| Description| A administrator can validate the user's request for getting the initial currency from the pool|
 | Preconditions| The administrator is logged in  |
-| Procedure|  1. The administrator is in the administrator page <br> 2. The administrator clicks the verify button in the list of User requests<br>  3. The User receives a confirmation about the validation <br> |
-| Postconditions| The User who has been validated can make purchase/sale |
+| Procedure|  1. The administrator is in the administrator page <br> 2. The administrator clicks the verify button in the list of User requests<br>  3. The User receives a confirmation about the validation and a 25 community currency dollars ($25) is saved in the user's wallet <br>|
+| Postconditions| The User can make purchase using the currency in the user's wallet |
 
 
 | PUC No.6|Add Category| 
 | ---- | ------- |
-| Description| A user can add a category of Product or Service or Knowledge in the User account|
+| Description| A user can add a category of Product, Service, Competence in the User account|
 | Preconditions|   the user is logged |
 | Procedure| 1. The user clicks the Add button on the category page<br> 2. A window is pop up and asks the user to choose a category type <br> 3. The user chooses a category<br> 4. A new category is add in the category page <br>  5. The user is redirected to the category page<br> |
 | Postconditions| A new category is added in user account and the database |
@@ -201,7 +201,7 @@ This webpage application will help the diverse individuals to start their commer
 The acronyms and abbreviations in this document are listed below: 
 | Acronym/Abbreviations | Meaning   |
 | ---- | ------- | 
-|   RC   |    Currency Code for Reframery Currency     |
+|   RCC   |    Currency Code for Reframery Community Currency     |
 |    \$  |    Currency Symbol for Reframery Currency     |
 |    DBMS  |    Database Management System     |
 |    UI  |    User Interface     |
