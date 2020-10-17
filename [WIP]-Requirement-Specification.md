@@ -319,7 +319,7 @@ Requirements that may be delayed until future versions of the system:
 * It will be added to the function of online customer service.  
 
 ## 3. Requirements
-
+### 3.1 External Interfaces]
 #### 3.1.1 User interfaces
 The user interface for the ingenuity incubator project has been designed in the early-stage prototype by the client. The application shall inherit its functionality, allowing users to trade products and services using community currency. The user interface shall be simple and focus on usability. The user interface shall be compatible with any browser by which users can access the application.
 The application should have the following user interfaces:
