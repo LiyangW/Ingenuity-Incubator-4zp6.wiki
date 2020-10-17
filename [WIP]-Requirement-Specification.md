@@ -309,7 +309,7 @@ There are three kinds of users of The Ingenuity Incubator.
 ### 2.6 Assumptions and Dependencies
 * Users: We have assumed all users have access to their mobile phones and they are capable of operating basic functions of Windows, Mac OS, Android, IOS, and Linux systems. For example, they are able to install the app from the app store or the Internet and open it using their phones or laptops. After that, they are able to register a new account and then login with usernames and passwords.
 * Providers: We assumed that the app store of Windows, Mac OS, Android, IOS, and Linux systems will allow our app to be installed by users.
-
+* Scope of transaction: We assumed each users should only transact within their own community. 
 
 ### 2.7 Apportioning of Requirements
 
