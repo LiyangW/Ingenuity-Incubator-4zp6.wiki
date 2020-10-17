@@ -7,7 +7,7 @@ Weijie Liang - 400180358<br>
 Kexin Liu - 400138024<br>
 Shanghong Shen - 400054943<br>
 Liyang Wang - 001427336<br>
-Fang Ye - 400273067 <br>
+Fang Ye - 400273067<br>
 **Instructor** : Dr. Jacques Carette <br>
 **Course** : COMPSCI 4ZP6 <br>
 **Date** : 2020-10-08
@@ -18,7 +18,7 @@ Table of Contents
 * [Revision History](#revision-history)
 * 1 [Introduction](#1-introduction)
   * 1.1 [Document Purpose](#11-document-purpose)
-  * 1.2 [work Scope](#12-product-scope)
+  * 1.2 [Work Scope](#12-product-scope)
   * 1.3 [Product Scope](#13-product-scope)
   * 1.4 [Definitions, Acronyms and Abbreviations](#14-definitions-acronyms-and-abbreviations)
   * 1.5 [References](#15-references)
@@ -64,13 +64,13 @@ Table of Contents
 
 ## 1. Introduction
 ### 1.1 Document Purpose
-This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description for a new webpage application which acts as a community currency wallet and a marketplace for the client of the project - the team Reframery. It will mainly explain the purpose of this web application, the user interfaces and the specific functions of the web application. It also explains the constraints of this application and the expected software quality. This document is intended for the developers, testers and the stakeholders of the application, and the detailed stakeholders are described in section 2. 
+This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description of a new webpage application that acts as a community currency wallet and a marketplace for the client of the project - the team Reframery. It will mainly explain the purpose of this web application, the user interfaces, and the specific functions of the web application. It also explains the constraints of this application and the expected software quality. This document is intended for the developers, testers, the stakeholders of the application, and the detailed stakeholders are described in section 2. 
 
 ### 1.2 Work Scope 
 
 **The Current Situation**
 
-The client plans to create a community currency based on blockchain technology and its corresponding marketplace to help individuals and to improve the local economy. The team Aquafina is responsible to develop a new webpage application with a wallet to manage the community currency and a marketplace where people can trade the items using the community currency in their wallet. Team Aquafina will work on the frontend of the community currency(wallet), and the backend of the community currency based on blockchain technology will be developed by another team from the course 4ZP6. For the marketplace part, both of the frontend and backend will be developed by the team Aquafina. The two teams need to work closely to design the APIs for the webpage application to manage the community currency.     
+The client plans to create a community currency based on blockchain technology and its corresponding marketplace to help individuals and to improve the local economy. The team Aquafina is responsible to develop a new webpage application with a wallet to manage the community currency and a marketplace where people can trade the items using the community currency in their wallet. Team Aquafina will work on the frontend of the community currency(wallet), and the backend of the community currency based on blockchain technology will be developed by another team from the course 4ZP6. For the marketplace part, both the frontend and backend will be developed by the team Aquafina. The two teams need to work closely to design the APIs for the webpage application to manage the community currency.     
 
 **The Context of the Work**
 
@@ -80,9 +80,9 @@ The client plans to create a community currency based on blockchain technology a
 
 ### 1.3 Product Scope
 
-The Reframery Community Currency(RCC) is a webpage application where people can trade their items including products, service and competence while using virtual community currency. Users can create their items in the three different categories, and update the detail items information in different categories. Users also can search the items that they need to purchase and make the transactions. The system will record the transaction history for the each user and keep track of the balance of their currency. The administrator of the webpage application can take currencies from the pool, and send it to a validated RCC user. The RCC system aims to integrate the virtual currency based on blockchain technology and the marketplace application. Thus, the integration the webpage application with the blockchain backend system is also considered in the scope for this product.  
+The Reframery Community Currency(RCC) is a webpage application where people can trade their items including products, service, and competence while using virtual community currency. Users can create their items in the three different categories, and update the detail items information in different categories. Users also can search the items that they need to purchase and make the transactions. The system will record the transaction history for each user and keep track of the balance of their currency. The administrator of the webpage application can take currencies from the pool, and send it to a validated RCC user. The RCC system aims to integrate the virtual currency based on blockchain technology and the marketplace application. Thus, the integration of the webpage application with the blockchain backend system is also considered in the scope of this product.  
 
-This webpage application will help the diverse individuals to start their commercial activities in their social network and improve their personal life. People who are creative and have competence will engage in the community well and make their potential contribution to local economies. Thus, it will also plays a positive impact on the community economies during the global economic stagnation. Moreover, the web application can also help the Reframery team to fulfill their mission, and they can improved their consulting and training service for their client based on the data in the marketplace system. 
+This webpage application will help diverse individuals to start their commercial activities in their social network and improve their personal life. People who are creative and have competence will engage in the community well and make their potential contribution to local economies. Thus, it will also play a positive impact on the community economies during the global economic stagnation. Moreover, the web application can also help the Reframery team to fulfill their mission, and they can improve their consulting and training service for their client based on the data in the marketplace system. 
 
 
 **Use Case Diagram**
@@ -110,81 +110,81 @@ This webpage application will help the diverse individuals to start their commer
 | ---- | ------- |
 | Description| A user/administrator can view a list of items on the home page. This information is stored in a database |
 | Preconditions| a list of items exists in the database |
-| Procedure| 1. The user/administrator visits the home page and view the items in the home page<br> 2. the user/administrator can search items by entering key words <br>  |
+| Procedure| 1. The user/administrator visits the home page and views the items on the home page<br> 2. the user/administrator can search items by entering keywords <br>  |
 | Postconditions| none |
 
 
 | PUC No.2| Registration |
 | ---- | ------- |
-| Description| To buy and sell items in the application, a user needs to create a account.  |
+| Description| To buy and sell items in the application, a user needs to create an account.  |
 | Preconditions|  none|
-| Procedure| 1. The user requests to create a new account <br> 2. The user enters in the e-mail address, username, and password, and then submits the form<br>  3. the backend stores the information in database and redirects the user to the login page<br>  |
+| Procedure| 1. The user requests to create a new account <br> 2. The user enters in the e-mail address, username, and password, and then submits the form<br>  3. the backend stores the information in the database and redirects the user to the login page<br>  |
 | Postconditions| A new user account has been created |
 
 | PUC No.3| Login |
 | ---- | ------- |
 | Description| A user/administrator can log in with the user id and password to become an authorized user/administrator   |
 | Preconditions|  The user/administrator is registered|
-| Procedure|1. A user/administrator visits the home page, and goes to the login page<br> 2. The user/administrator enters in a username and password, and chooses if he/she is a administrator, then submits the form<br> 3. The backend checks the user information and verifies the user id <br> 4. The user becomes a authorized user, and goes to the user-only page or administrator-only page |
-| Postconditions| the user can perform functions as a User or a Administrator |
+| Procedure|1. A user/administrator visits the home page and goes to the login page<br> 2. The user/administrator enters in a username and password, and chooses if he/she is an administrator, then submits the form<br> 3. The backend checks the user information and verifies the user id <br> 4. The user becomes an authorized user, and goes to the user-only page or administrator-only page |
+| Postconditions| the user can perform functions as a User or an Administrator |
 
 | PUC No.4| User Information Update |
 | ---- | ------- |
 | Description| A user can update their account details and the update details are stored in the database  |
 | Preconditions|  the user/administrator is registered and has logged in |
-| Procedure| 1. The user request the Edit User Account page<br> 2. The backend presents a new page<br> 2. The users changes the username, email address and password displayed in the corresponding field<br> 3. The user submits the page back to backed<br> 4. The backed update the information in database <br> 5. The user is redirected to the home page<br> |
+| Procedure| 1. The user requests the Edit User Account page<br> 2. The backend presents a new page<br> 2. The users change the username, email address and password displayed in the corresponding field<br> 3. The user submits the page back to backed<br> 4. The backed updates the information in the database <br> 5. The user is redirected to the home page<br> |
 | Postconditions| The user information is updated in the database|
 
 | PUC No.5| User Management|
 | ---- | ------- |
 | Description| A administrator can validate the user's request for getting the initial currency from the pool|
 | Preconditions| The administrator is logged in  |
-| Procedure|  1. The administrator is in the administrator page <br> 2. The administrator clicks the verify button in the list of User requests<br>  3. The User receives a confirmation about the validation and a 25 community currency dollars ($25) is saved in the user's wallet <br>|
-| Postconditions| The User can make purchase using the currency in the user's wallet |
+| Procedure|  1. The administrator is on the administrator page <br> 2. The administrator clicks the verify button in the list of User requests<br>  3. The User receives a confirmation about the validation and a 25 community currency dollars ($25) is saved in the user's wallet <br>|
+| Postconditions| The User can make a purchase using the currency in the user's wallet |
 
 
 | PUC No.6|Add Category| 
 | ---- | ------- |
 | Description| A user can add a category of Product, Service, Competence in the User account|
 | Preconditions|   the user is logged |
-| Procedure| 1. The user clicks the Add button on the category page<br> 2. A window is pop up and asks the user to choose a category type <br> 3. The user chooses a category<br> 4. A new category is add in the category page <br>  5. The user is redirected to the category page<br> |
-| Postconditions| A new category is added in user account and the database |
+| Procedure| 1. The user clicks the Add button on the category page<br> 2. A window pops up and asks the user to choose a category type <br> 3. The user chooses a category<br> 4. A new category is added to the category page <br>  5. The user is redirected to the category page<br> |
+| Postconditions| A new category is added to the user account and the database |
 
 | PUC No.7|Delete Category|
 | ---- | ------- |
-| Description| A user can delete a category , the deleted category will be removed from database |
+| Description| A user can delete a category, the deleted category will be removed from the database |
 | Preconditions|  The category must be empty |
-| Procedure| 1. The user clicks the Delete button on the category page<br> 2. A window is pop up, and ask the user to confirm the deletion <br> 3. The user confirms the information  <br> 4. The deleted categories removed from the database <br> 5. The user is redirected to the category page<br> |
-| Postconditions| A category is removed from user account and the database |
+| Procedure| 1. The user clicks the Delete button on the category page<br> 2. A window pops up and asks the user to confirm the deletion <br> 3. The user confirms the information  <br> 4. The deleted categories were removed from the database <br> 5. The user is redirected to the category page<br> |
+| Postconditions| A category is removed from the user account and the database |
 
 | PUC No.8|Add Item| 
 | ---- | ------- |
 | Description| The user also can add items in the three different categories respectively|
 | Preconditions|   the user is logged in and the category is added |
-| Procedure| 1. The user clicks the Add button on the item page<br> 2. A page with a form is pop up<br> 3. The user enters a product name and a price in the corresponding field<br> 4. The user submits the page back to backend<br> 5. The backed update the information in database <br> 6. The user is redirected to the item page<br> |
-| Postconditions| A new item is added in the user account and the database |
+| Procedure| 1. The user clicks the Add button on the item page<br> 2. A page with a form is pop up<br> 3. The user enters a product name and a price in the corresponding field<br> 4. The user submits the page back to backend<br> 5. The backed updates the information in the database <br> 6. The user is redirected to the item page<br> |
+| Postconditions| A new item is added to the user account and the database |
 
 | PUC No.9|Delete Item|
 | ---- | ------- |
-| Description| A user can delete a item in a category, the deleted item will be removed from database |
+| Description| A user can delete an item in a category, the deleted item will be removed from the database |
 | Preconditions|  after the category/item is added |
-| Procedure| 1. The user clicks the Delete button on the category/item page<br> 2. The page pop up a message to ask the user to confirm the deletion <br> 3. The user confirms the information  <br> 4. The backed delete the item in database <br> 5. The user is redirected to the category/item page<br> |
-| Postconditions| The item is removed form the user account and the database |
+| Procedure| 1. The user clicks the Delete button on the category/item page<br> 2. The page pops up a message to ask the user to confirm the deletion <br> 3. The user confirms the information  <br> 4. The backed delete the item in the database <br> 5. The user is redirected to the category/item page<br> |
+| Postconditions| The item is removed from the user account and the database |
 
 
 | PUC No.10| Update Item |
 | ---- | ------- |
-| Description| A user can update their items details on the user account page. The update details are stored in the database  |
-| Preconditions|  after the a item is added |
-| Procedure| 1. The user clicks the Edit button on the item page<br> 2. The backend send a page with the item<br> 3. The users changes the name and price displayed in the corresponding field<br> 4. The user submits the page back to backed<br> 5. The backed update the information in database <br> 6. The user is redirected to the item page<br> |
+| Description| A user can update the details of the items on the user account page. The update details are stored in the database  |
+| Preconditions|  after the item is added |
+| Procedure| 1. The user clicks the Edit button on the item page<br> 2. The backend sends a page with the item<br> 3. The users change the name and price displayed in the corresponding field<br> 4. The user submits the page back to backed<br> 5. The backed updates the information in the database <br> 6. The user is redirected to the item page<br> |
 | Postconditions|  The details of the item is updated in the user account and the database |
 
 
 | PUC No.11| Account Balance |
 | ---- | ------- |
-| Description| A user can view the records of purchase, sales and RC in the user account |
-| Preconditions| the user is logged in and has been validated by a administrator  |
-| Procedure| 1. The user goes to the account page <br>  2. The user clicks the Transactions Records button <br> 3. A transactions records will be shown in the account page <br> |
+| Description| A user can view the records of purchase, sales, and RC in the user account |
+| Preconditions| the user is logged in and has been validated by an administrator  |
+| Procedure| 1. The user goes to the account page <br>  2. The user clicks the Transactions Records button <br> 3. A transactions records will be shown on the account page <br> |
 | Postconditions| none |
 
 
@@ -192,11 +192,11 @@ This webpage application will help the diverse individuals to start their commer
 | ---- | ------- |
 | Description| A user can place an order for a product   |
 | Preconditions| the user is logged in and has completed a search for the product to be purchased |
-| Procedure| 1. The user clicks the Add to Cart button beside a item <br>  2. The item is added to the user's cart <br> 3. The user go to the cart page<br> 4. The user click choose the items that he/she want to buy<br> 5. The user click the Buy button<br> 6. The user is directed to a shipping page<br> 7. The user choose the delivering method(pick up in person or send by post) and filled the related information<br>  8. The user click the Place Order button <br> 9. The backend will check if the user has sufficient RC balance, if yes, the order placement succeed, else, A prompt message is displayed<br> | 
+| Procedure| 1. The user clicks the Add to Cart button beside an item <br>  2. The item is added to the user's cart <br> 3. The user goes to the cart page<br> 4. The user clicks to choose the items that he/she want to buy<br> 5. The user clicks the Buy button<br> 6. The user is directed to a shipping page<br> 7. The user chooses the delivery method(pick up in person or send by post) and filled in the related information<br>  8. The user clicks the Place Order button <br> 9. The backend will check if the user has sufficient RC balance, if yes, the order placement succeed, else, A prompt message is displayed<br> | 
 | Postconditions| The item is sold, and the item information and RC balance is updated in the accounts of the buyer and seller |
 
 
-### 1.4 Definitions, Acronyms and Abbreviations
+### 1.4 Definitions, Acronyms, and Abbreviations
 
 The acronyms and abbreviations in this document are listed below: 
 | Acronym/Abbreviations | Meaning   |
@@ -222,7 +222,7 @@ The outline of this document is based on IEEE 830, and ISO/IEC/IEEE 29148, and t
 
 * Section 2: Product Overview
 
-It provides a general description of the product perspective, user characteristics, constraints, and dependencies which will affect the e-commerce software and its requirements. In addition, It also provides a background for the product functions which are described in detail in Section 3 of this document. 
+It provides a general description of the product perspective, user characteristics, constraints, and dependencies which will affect the e-commerce software and its requirements. Also, It provides a background for the product functions which are described in detail in Section 3 of this document. 
 
 * Section 3: Requirements <br>
 
@@ -290,11 +290,11 @@ The team led by Dr. Benson Honig is the client of this project, and they found R
 
 * **The Aquafina**
 
-The Aquafina is composed of five students enrolled in the Computer Science Capstone Project. They are Weijie Liang, Kexin Liu, Shanghong Shen, Liyang Wang and Fang Ye. The team will be responsible for managing the project effectively and distributing tasks amongst the team members, including requirement gathering, documentation, designing, developing and testing.
+The Aquafina is composed of five students enrolled in the Computer Science Capstone Project. They are Weijie Liang, Kexin Liu, Shanghong Shen, Liyang Wang, and Fang Ye. The team will be responsible for managing the project effectively and distributing tasks amongst the team members, including requirement gathering, documentation, designing, developing, and testing.
 
 * **Users**
 
-The target users are diverse adult individuals who hope to commercialize their products, services and knowledge in the community network, and most of the users may be at the bottom of the pyramid. The web application will be used in Canada, the USA and Brazil in the first stage. Thus, most users will have basic experiences using online transaction software. 
+The target users are diverse adult individuals who hope to commercialize their products, services, and knowledge in the community network, and most of the users may be at the bottom of the pyramid. The web application will be used in Canada, the USA, and Brazil in the first stage. Thus, most users will have basic experiences using online transaction software. 
 
 * **Hackers**
 
@@ -309,7 +309,7 @@ There are three kinds of users of The Ingenuity Incubator.
 ### 2.6 Assumptions and Dependencies
 * Users: We have assumed all users have access to their mobile phones and they are capable of operating basic functions of Windows, Mac OS, Android, IOS, and Linux systems. For example, they are able to install the app from the app store or the Internet and open it using their phones or laptops. After that, they are able to register a new account and then login with usernames and passwords.
 * Providers: We assumed that the app store of Windows, Mac OS, Android, IOS, and Linux systems will allow our app to be installed by users.
-* Scope of transaction: We assumed each users should only transact within their own community. 
+* Scope of transaction: We assumed each user should only transact within their own community. 
 
 ### 2.7 Apportioning of Requirements
 
@@ -321,22 +321,24 @@ Requirements that may be delayed until future versions of the system:
 ## 3. Requirements
 
 #### 3.1.1 User interfaces
-The user interface for the ingenuity incubator project has been designed in the early-stage prototype by the client. The application shall inherit its functionality, allowing users to trade products and services using community currency. The user interface shall be simple and focus on usability. The user interface shall be compatible with any browser by which users can access the product.
+The user interface for the ingenuity incubator project has been designed in the early-stage prototype by the client. The application shall inherit its functionality, allowing users to trade products and services using community currency. The user interface shall be simple and focus on usability. The user interface shall be compatible with any browser by which users can access the application.
 The application should have the following user interfaces:
 * Home page should include the navigation bar, sidebar, search bar, and lists of product/service/knowledge.
-* Registration page for new users. The screen should require users to type in their preferred username, password, email and address.
+* Registration page for new users. The screen should require users to type in their preferred username, password, email, and address. Unregistered users cannot go to the transaction step.
 * Login page for authenticating users. The screen should accept a login user name and password. 
 * User main page should include personal information, such as username, email, and address.
-* Product page for all users should include information on product/service/knowledge, such as title, seller name and price.
+* Product page for all users should include information on product/service/knowledge, such as title, seller name, and price.
 * Pages for adding/editing/deleting products should include the title, price, basic description of product/service/knowledge.
 * A page for user currency account will include username, currency balance.
-* A page for transaction record will include names of both sellers and buyers, title and price of product/service/knowledge.
+* A page for transaction record will include names of both sellers and buyers, title, and price of product/service/knowledge.
 * A page for user currency record will include the amount of each currency transaction.
 * The page for buyers' shopping cart will include the title and price of product/service/knowledge.
-* The page for shipping information will include name, address, email of buyers, estimated delivery time and delivery provider's name.
+* The page for shipping information will include name, address, email of buyers, estimated delivery time, and delivery provider's name.
 * The payment page for buyers will include the title and price of product/service/knowledge.
-* After finishing buying, the buyers are expected to access the order page including title and price of product/service/knowledge, seller's name and shipping information.
-* Admin page will include the username and currency amount to be assigned, and the view of requests from users for authorization.  
+* After finishing buying, the buyers are expected to access the order page including title and price of product/service/knowledge, seller's name, and shipping information.
+* Admin page will include the username and currency amount to be assigned, and the administrator can view requests from users for authorization.  
+
+
 
 #### 3.1.2 Hardware interfaces
 The Ingenuity Incubator application is web-based and has no direct hardware interface. The webpage application runs on a web server hosted on enterprise hardware. 
@@ -454,7 +456,7 @@ Further Discussion needed for this section
 
 
 ## 4. Verification
-The verification activities shall be performed upon the various requirements stated in Section 3, and the verification methods are depended on the properties of the requirements. For user interface requirements, the analysis method shall be designed to verify the elements and the layout of the UI. For functional requirements, Unit tests shall be designed, implemented and executed to test each individual component composing the software, and integration tests shall be designed, implemented and executed to mainly verify the interfaces between the frontend and backend. For the quality requirements, System testing shall be designed, implemented and executed to validate the whole software. 
+The verification activities shall be performed upon the various requirements stated in Section 3, and the verification methods are depended on the properties of the requirements. For user interface requirements, the analysis method shall be designed to verify the elements and the layout of the UI. For functional requirements, Unit tests shall be designed, implemented, and executed to test each individual component composing the software, and integration tests shall be designed, implemented, and executed to mainly verify the interfaces between the frontend and backend. For the quality requirements, System testing shall be designed, implemented, and executed to validate the whole software. 
 
 The specific verification methods planned to verify the functional requirements are shown in the following table:
 
