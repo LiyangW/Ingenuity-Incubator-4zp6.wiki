@@ -483,7 +483,11 @@ The specific verification methods planned to verify the functional requirements 
 
 ## 5. Appendixes
 No appendix is needed since all the requirements are included in the content of this document.  
+
 ## References
 [1] jam01/SRS-Template. Retrieved Oct. 18, 2020, from https://github.com/jam01/SRS-Template.
+
 [2] Software Requirements Specification (SRS). Retrieved Oct. 18, 2020, from https://www.c-sharpcorner.com/article/software-requirements-specification/.
+
 [3] NathanCoit/4GP6Capstone  Retrieved Oct. 18, 2020, from https://github.com/NathanCoit/4GP6Capstone/wiki/Requirements-Document
+
