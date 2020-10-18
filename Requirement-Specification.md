@@ -1,7 +1,7 @@
 # Software Requirements Specification
 ## For Reframery Community Currency
 
-Version 0.1<br> 
+Version 1.0<br> 
 Prepared by Team Aquafina <br>
 Weijie Liang - 400180358<br>
 Kexin Liu - 400138024<br>
@@ -213,7 +213,7 @@ The following table shows the reference documents that are used in this document
 | Title | Links   |
 | ---- | ------- | 
 |  Reframery   |    https://www.reframery.org/     |
-|  jam01/SRS-Template   |    https://github.com/jam01/SRS-Template     |
+
 
 ### 1.6 Document Overview
 The outline of this document is based on IEEE 830, and ISO/IEC/IEEE 29148, and the rest of the document contains the detailed specification for the e-commerce software. It is organized as follows: 
@@ -483,3 +483,7 @@ The specific verification methods planned to verify the functional requirements 
 
 ## 5. Appendixes
 No appendix is needed since all the requirements are included in the content of this document.  
+## References
+[1] jam01/SRS-Template. Retrieved Oct. 18, 2020, from https://github.com/jam01/SRS-Template.
+[2] Software Requirements Specification (SRS). Retrieved Oct. 18, 2020, from https://www.c-sharpcorner.com/article/software-requirements-specification/.
+[3] NathanCoit/4GP6Capstone  Retrieved Oct. 18, 2020, from https://github.com/NathanCoit/4GP6Capstone/wiki/Requirements-Document
