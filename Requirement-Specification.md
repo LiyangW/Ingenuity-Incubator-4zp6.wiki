@@ -236,12 +236,12 @@ No appendix is provided in this document.
 ## 2. Product Overview
 
 ### 2.1 Product Perspective
-The Ingenuity Incubator is an electronic commerce software supporting product, service, and knowledge trade using the Reframery currency within a community. This system is expected to support a number of functions for both users(buyers and sellers) and the system administrator, and implement the client-server model.
+The Ingenuity Incubator is an electronic commerce software supporting product, service, and knowledge trade using the Reframery currency within a community. This system is expected to support several functions for both users(buyers and sellers) and the system administrator, and implement the client-server model.
 
 The software must be available to users in targetted communities and it must work correctly in different operating systems, including Windows, Mac OS, Android, IOS, and Linux systems. 
 
 ### 2.2 Product Functions
-The Ingenuity Incubator will provide a number of functions:
+The Ingenuity Incubator will provide several functions:
 
 a. users:
 * Users are identified as buyers or sellers.
@@ -300,12 +300,12 @@ Users will have the RC dollars in their personal accounts, and the RC dollars ca
 
 ### 2.5 User Characteristics
 There are three kinds of users of The Ingenuity Incubator.
-* Users(sellers): These users will access the system most frequently since they need to monitor any requests for products/service/knowledge. They are supposed to provide information on their sales as detailed as possible. Since the majority of sellers have the minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They also need notifications from the software when there are requests for their selling goods.
-* Users(buyers): These users will access the system when they seek for products/service/knowledge to satisfy their needs. Since the majority of buyers have the minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They may require the function of searching using keywords to fastly identify related products/services/knowledge for sales. They may also require a filter to sort the lists of goods.
+* Users(sellers): These users will access the system most frequently since they need to monitor any requests for products/service/knowledge. They are supposed to provide information on their sales as detailed as possible. Since the majority of sellers have minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They also need notifications from the software when there are requests for their selling goods.
+* Users(buyers): These users will access the system when they seek for products/service/knowledge to satisfy their needs. Since the majority of buyers have minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They may require the function of searching using keywords to fastly identify related products/services/knowledge for sales. They may also require a filter to sort the lists of goods.
 * Administrator: They are responsible for maintaining the system of The Ingenuity Incubator and will participate in software fixes, deployment, and regular maintenance.
 
 ### 2.6 Assumptions and Dependencies
-* Users: We have assumed all users have access to their mobile phones and they are capable of operating basic functions of Windows, Mac OS, Android, IOS, and Linux systems. For example, they are able to install the app from the app store or the Internet and open it using their phones or laptops. After that, they are able to register a new account and then login with usernames and passwords.
+* Users: We have assumed all users have access to their mobile phones and they are capable of operating basic functions of Windows, Mac OS, Android, IOS, and Linux systems. For example, they can install the app from the app store or the Internet and open it using their phones or laptops. After that, they can register a new account and then login with usernames and passwords.
 * Providers: We assumed that the app store of Windows, Mac OS, Android, IOS, and Linux systems will allow our app to be installed by users.
 * Scope of transaction: We assumed each user should only transact within their own community. 
 
@@ -373,7 +373,7 @@ The transaction records and the Reframery records are needed to show in the webp
 | FR15 | purchase confirmation | users (sellers) can confirm purchases made to their selling item and start operation | purchase id | none | none |
 | FR16 | purchase completion | users (buyers) can confirm the purchase is completed | purchase id | none | users (buyers) must have sufficient balance in their wallet | 
 | FR17 | feedbacks submission | users (buyers) can leave a feedback to their completed purchases | purchase id, feedback | none | the purchases must be valid and completed | 
-| FR18 | community selection | upon succesful registration, new users must choose a community from designated selections | community id, user id | none | users must not have the community property setup and are valid users | 
+| FR18 | community selection | upon successful registration, new users must choose a community from designated selections | community id, user id | none | users must not have the community property setup and are valid users | 
 
 
 
@@ -456,7 +456,7 @@ Further Discussion needed for this section
 
 
 ## 4. Verification
-The verification activities shall be performed upon the various requirements stated in Section 3, and the verification methods are depended on the properties of the requirements. For user interface requirements, the analysis method shall be designed to verify the elements and the layout of the UI. For functional requirements, Unit tests shall be designed, implemented, and executed to test each individual component composing the software, and integration tests shall be designed, implemented, and executed to mainly verify the interfaces between the frontend and backend. For the quality requirements, System testing shall be designed, implemented, and executed to validate the whole software. 
+The verification activities shall be performed upon the various requirements stated in Section 3, and the verification methods are depended on the properties of the requirements. For user interface requirements, the analysis method shall be designed to verify the elements and the layout of the UI. For functional requirements, Unit tests shall be designed, implemented, and executed to test each component composing the software, and integration tests shall be designed, implemented, and executed to mainly verify the interfaces between the frontend and backend. For the quality requirements, System testing shall be designed, implemented, and executed to validate the whole software. 
 
 The specific verification methods planned to verify the functional requirements are shown in the following table:
 
