@@ -180,7 +180,7 @@ This webpage application will help diverse individuals and small business to sta
 
 | PUC No.11| Account Balance |
 | ---- | ------- |
-| Description| A user can view the records of purchase, sales, and RC in the user account |
+| Description| A user can view the records of purchase, sales, and RCC in the user account |
 | Preconditions| the user is logged in and has been validated by an administrator  |
 | Procedure| 1. The user goes to the account page <br>  2. The user clicks the Transactions Records button <br> 3. A transactions records will be shown on the account page <br> |
 | Postconditions| none |
@@ -190,8 +190,8 @@ This webpage application will help diverse individuals and small business to sta
 | ---- | ------- |
 | Description| A user can place an order for a product   |
 | Preconditions| the user is logged in and has completed a search for the product to be purchased |
-| Procedure| 1. The user clicks the Add to Cart button beside an item <br>  2. The item is added to the user's cart <br> 3. The user goes to the cart page<br> 4. The user clicks to choose the items that he/she want to buy<br> 5. The user clicks the Buy button<br> 6. The user is directed to a shipping page<br> 7. The user chooses the delivery method(pick up in person or send by post) and filled in the related information<br>  8. The user clicks the Place Order button <br> 9. The backend will check if the user has sufficient RC balance, if yes, the order placement succeed, else, A prompt message is displayed<br> | 
-| Postconditions| The item is sold, and the item information and RC balance is updated in the accounts of the buyer and seller |
+| Procedure| 1. The user clicks the Add to Cart button beside an item <br>  2. The item is added to the user's cart <br> 3. The user goes to the cart page<br> 4. The user clicks to choose the items that he/she want to buy<br> 5. The user clicks the Buy button<br> 6. The user is directed to a shipping page<br> 7. The user chooses the delivery method(pick up in person or send by post) and filled in the related information<br>  8. The user clicks the Place Order button <br> 9. The backend will check if the user has sufficient RCC balance, if yes, the order placement succeed, else, A prompt message is displayed<br> | 
+| Postconditions| The item is sold, and the item information and RCC balance is updated in the accounts of the buyer and seller |
 
 
 ### 1.4 Definitions, Acronyms, and Abbreviations
@@ -204,8 +204,8 @@ The acronyms and abbreviations in this document are listed below:
 |    DBMS  |    Database Management System     |
 |    UI  |    User Interface     |
 | FR | Functional Requirement |
-| RIS | Reframery Information System |
 | PUC | Product Use Case |
+| API | Application Program Interface |
 
 
 ### 1.5 References
@@ -235,12 +235,12 @@ No appendix is provided in this document.
 ## 2. Product Overview
 
 ### 2.1 Product Perspective
-The Ingenuity Incubator is an electronic commerce software supporting product, service, and knowledge trade using the Reframery currency within a community. This system is expected to support several functions for both users(buyers and sellers) and the system administrator, and implement the client-server model.
+The RCC is an electronic commerce software supporting product, service, and knowledge trade using the Reframery currency within a community. This system is expected to support several functions for both users(buyers and sellers) and the system administrator, and implement the client-server model.
 
 The software must be available to users in targetted communities and it must work correctly in different operating systems, including Windows, Mac OS, Android, IOS, and Linux systems. 
 
 ### 2.2 Product Functions
-The Ingenuity Incubator will provide several functions:
+The RCC will provide several functions:
 
 a. users:
 * Users are identified as buyers or sellers.
@@ -259,17 +259,17 @@ c. administrator:
 * Administrator can stop any suspicious transactions.
 * Administrator can view the history of transactions.
 
-d. products/service/knowledge:
-* Products/service/knowledge in the marketplace will be originally listed by alphabetical order.
-* Products/service/knowledge can be searched by related descriptive keywords.
-* Users(sellers) can register, edit and discard their selling products/service/knowledge with detailed descriptions.
-* All users can view the lists for products/service/knowledge using filters.
-* The system will record purchase/selling history of products/service/knowledge.
+d. products/service/competence:
+* Products/service/competence in the marketplace will be originally listed by alphabetical order.
+* Products/service/competence can be searched by related descriptive keywords.
+* Users(sellers) can register, edit and discard their selling products/service/competence with detailed descriptions.
+* All users can view the lists for products/service/competence using filters.
+* The system will record purchase/selling history of products/service/competence.
 
 ### 2.3 Product Constraints
-* Initial release can only allow a limited number of products/services/knowledge in research results owing to restrictions by the database system.
+* Initial release can only allow a limited number of products/services/competence in research results owing to restrictions by the database system.
 * Initial release can only be supported on the Windows, Mac OS, Android, IOS, and Linux systems.
-* The Ingenuity Incubator can not work without Javascript support.
+* The RCC can not work without Javascript support.
 * The Internet connection is also another constraint. Since the app fetches data from the database over the Internet, a reliable internet connection is important to make our app behave functionally.
 
 ### 2.4 Stakeholders
@@ -299,13 +299,13 @@ The target users can be divided into three groups of people: small business owne
 
 * **Hackers**
 
-Users will have the RC dollars in their personal accounts, and the RC dollars can be used to trade valuable products and services in the transaction software. There may be some hackers accessing users' accounts, and making fraudulent transactions.
+Users will have the RCC dollars in their personal accounts, and the RCC dollars can be used to trade valuable products and services in the transaction software. There may be some hackers accessing users' accounts, and making fraudulent transactions.
 
 ### 2.5 User Characteristics
-There are three kinds of users of The Ingenuity Incubator.
-* Users(sellers): These users will access the system most frequently since they need to monitor any requests for products/service/knowledge. They are supposed to provide information on their sales as detailed as possible. Since the majority of sellers have minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They also need notifications from the software when there are requests for their selling goods.
-* Users(buyers): These users will access the system when they seek for products/service/knowledge to satisfy their needs. Since the majority of buyers have minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They may require the function of searching using keywords to fastly identify related products/services/knowledge for sales. They may also require a filter to sort the lists of goods.
-* Administrator: They are responsible for maintaining the system of The Ingenuity Incubator and will participate in software fixes, deployment, and regular maintenance.
+There are three kinds of users of The RCC.
+* Users(sellers): These users will access the system most frequently since they need to monitor any requests for products/service/competence. They are supposed to provide information on their sales as detailed as possible. Since the majority of sellers have minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They also need notifications from the software when there are requests for their selling goods.
+* Users(buyers): These users will access the system when they seek for products/service/competence to satisfy their needs. Since the majority of buyers have minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They may require the function of searching using keywords to fastly identify related products/services/competence for sales. They may also require a filter to sort the lists of goods.
+* Administrator: They are responsible for maintaining the system of The RCC and will participate in software fixes, deployment, and regular maintenance.
 
 ### 2.6 Assumptions and Dependencies
 * Users: We have assumed all users have access to their mobile phones and they are capable of operating basic functions of Windows, Mac OS, Android, IOS, and Linux systems. For example, they can install the app from the app store or the Internet and open it using their phones or laptops. After that, they can register a new account and then login with usernames and passwords.
@@ -322,27 +322,27 @@ Requirements that may be delayed until future versions of the system:
 ## 3. Requirements
 ### 3.1 External Interfaces
 #### 3.1.1 User interfaces
-The user interface for the ingenuity incubator project has been designed in the early-stage prototype by the client. The application shall inherit its functionality, allowing users to trade products and services using community currency. The user interface shall be simple and focus on usability. The user interface shall be compatible with any browser by which users can access the application.
+The user interface for the RCC project has been designed in the early-stage prototype by the client. The application shall inherit its functionality, allowing users to trade products and services using community currency. The user interface shall be simple and focus on usability. The user interface shall be compatible with any browser by which users can access the application.
 The application should have the following user interfaces:
-* Home page should include the navigation bar, sidebar, search bar, and lists of product/service/knowledge.
+* Home page should include the navigation bar, sidebar, search bar, and lists of product/service/competence.
 * Registration page for new users. The screen should require users to type in their preferred username, password, email, and address. Unregistered users cannot go to the transaction step.
 * Login page for authenticating users. The screen should accept a login user name and password. 
 * User main page should include personal information, such as username, email, and address.
-* Product page for all users should include information on product/service/knowledge, such as title, seller name, and price.
-* Pages for adding/editing/deleting products should include the title, price, basic description of product/service/knowledge.
+* Product page for all users should include information on product/service/competence, such as title, seller name, and price.
+* Pages for adding/editing/deleting products should include the title, price, basic description of product/service/competence.
 * A page for user currency account will include username, currency balance.
-* A page for transaction record will include names of both sellers and buyers, title, and price of product/service/knowledge.
+* A page for transaction record will include names of both sellers and buyers, title, and price of product/service/competence.
 * A page for user currency record will include the amount of each currency transaction.
-* The page for buyers' shopping cart will include the title and price of product/service/knowledge.
+* The page for buyers' shopping cart will include the title and price of product/service/competence.
 * The page for shipping information will include name, address, email of buyers, estimated delivery time, and delivery provider's name.
-* The payment page for buyers will include the title and price of product/service/knowledge.
-* After finishing buying, the buyers are expected to access the order page including title and price of product/service/knowledge, seller's name, and shipping information.
+* The payment page for buyers will include the title and price of product/service/competence.
+* After finishing buying, the buyers are expected to access the order page including title and price of product/service/competence, seller's name, and shipping information.
 * Admin page will include the username and currency amount to be assigned, and the administrator can view requests from users for authorization.  
 
 
 
 #### 3.1.2 Hardware interfaces
-The Ingenuity Incubator application is web-based and has no direct hardware interface. The webpage application runs on a web server hosted on enterprise hardware. 
+The RCC application is web-based and has no direct hardware interface. The webpage application runs on a web server hosted on enterprise hardware. 
 
 #### 3.1.3 Software interfaces
 * The application shall communicate with the internet.
