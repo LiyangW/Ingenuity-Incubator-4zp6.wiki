@@ -62,13 +62,13 @@ Table of Contents
 
 ## 1. Introduction
 ### 1.1 Document Purpose
-This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description of a new webpage application that acts as a community currency wallet and a marketplace for the client of the project - the team Reframery. It will mainly explain the purpose of this web application, the user interfaces, and the specific functions of the web application. It also explains the constraints of this application and the expected software quality. This document is intended for the developers, testers, the stakeholders of the application, and the detailed stakeholders are described in section 2. 
+This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description of a new webpage application that acts as a community currency wallet and a marketplace for the client of the project - the team Reframery. It will mainly explain the purpose of this web application, the user interfaces, and the specific functions of the web application. It also explains the constraints of this application and the expected software quality. This document is intended for the designers, developers and testers in team Aquafina and team BlockchainBoyz. It is also for the stakeholders of the application, and the detailed stakeholders are described in section 2. 
 
 ### 1.2 Work Scope 
 
 **The Current Situation**
 
-The client plans to create a community currency based on blockchain technology and its corresponding marketplace to help individuals and to improve the local economy. The team Aquafina is responsible to develop a new webpage application with a wallet to manage the community currency and a marketplace where people can trade the items using the community currency in their wallet. Team Aquafina will work on the frontend of the community currency(wallet), and the backend of the community currency based on blockchain technology will be developed by another team from the course 4ZP6. For the marketplace part, both the frontend and backend will be developed by the team Aquafina. The two teams need to work closely to design the APIs for the webpage application to manage the community currency.     
+The client plans to create a community currency based on blockchain technology and its corresponding marketplace to help individuals and to improve the local economy. The team Aquafina is responsible to develop a new webpage application with a wallet to manage the community currency and a marketplace where people can trade the items using the community currency in their wallet. Team Aquafina will work on the frontend of the community currency(wallet), and the backend of the community currency based on blockchain technology will be developed by team BlockchainBoyz from the course 4ZP6. For the marketplace part, both the frontend and backend will be developed by the team Aquafina. The two teams need to work closely to design the blockchain backend APIs for the webpage application to manage the community currency.     
 
 **The Context of the Work**
 
@@ -78,9 +78,9 @@ The client plans to create a community currency based on blockchain technology a
 
 ### 1.3 Product Scope
 
-The Reframery Community Currency(RCC) is a webpage application where people can trade their items including products, service, and competence using virtual community currency. Users can create their items in the three different categories, and update the detail items information in different categories. Users also can search the items that they need to purchase and make the transactions. The system will record the transaction history for each user and keep track of the balance of their currency. The administrator of the webpage application can take currencies from the pool, and send it to a validated RCC user. The RCC system aims to integrate the virtual currency based on blockchain technology and the marketplace application. Thus, the integration of the webpage application with the blockchain backend system is also considered in the scope of this product.  
+The Reframery Community Currency(RCC) is a webpage application where people can trade their items including products, service, and competence using virtual community currency. Users can add their items in three different categories, and update the detailed items information in different categories. Users also can search the items that they need to purchase and make the transactions. The system will record the transactions history for each user and keep track of the balance of their currency. The administrator of the webpage application can take currencies from the pool from blockchain backend, and send it to a validated RCC user. The RCC system aims to integrate the virtual currency based on blockchain technology and the marketplace application. Thus, the integration of the webpage application with the blockchain backend system is also considered in the scope of this product.  
 
-This webpage application will help diverse individuals to start their commercial activities in their social network and improve their personal life. People who are creative and have competence will engage in the community well and make their potential contribution to local economies. Thus, it will also play a positive impact on the community economies during the global economic stagnation. Moreover, the web application can also help the Reframery team to fulfill their mission, and they can improve their consulting and training service for their client based on the data in the marketplace system. 
+This webpage application will help diverse individuals and small business to start and improve their commercial activities in their social network and improve their personal life. People who already have or are intended to have their own small business will engage in the community well and make their potential contribution to local economy. Thus, it will also play a positive impact on the community economy during the global economic stagnation. Moreover, the web application can also help the Reframery team to fulfill their mission, and they can improve their consulting and training service for their client based on the data in the marketplace system. 
 
 
 **Use Case Diagram**
@@ -108,7 +108,7 @@ This webpage application will help diverse individuals to start their commercial
 | ---- | ------- |
 | Description| A user/administrator can view a list of items on the home page. This information is stored in a database |
 | Preconditions| a list of items exists in the database |
-| Procedure| 1. The user/administrator visits the home page and views the items on the home page<br> 2. the user/administrator can search items by entering keywords <br>  |
+| Procedure| 1. The user/administrator visits the home page and views the items on the home page<br> 2. the user/administrator can search items by entering keywords <br> 3. the user/administrator is directed to the search page <br> |
 | Postconditions| none |
 
 
@@ -116,7 +116,7 @@ This webpage application will help diverse individuals to start their commercial
 | ---- | ------- |
 | Description| To buy and sell items in the application, a user needs to create an account.  |
 | Preconditions|  none|
-| Procedure| 1. The user requests to create a new account <br> 2. The user enters in the e-mail address, username, and password, and then submits the form<br>  3. the backend stores the information in the database and redirects the user to the login page<br>  |
+| Procedure| 1. The user requests to create a new account <br> 2. The user enters in the e-mail address, username, and password, and choose community, then submits the form<br>  3. the server stores the information in the database and redirects the user to the login page<br>  |
 | Postconditions| A new user account has been created |
 
 | PUC No.3| Login |
@@ -232,7 +232,6 @@ It provides the plan for verification approaches to qualify the software.
 * Section 5: Appendixes <br>
 No appendix is provided in this document. 
 
-
 ## 2. Product Overview
 
 ### 2.1 Product Perspective
@@ -284,15 +283,19 @@ Ethan and Brendan are the teaching assistant for this course, and they will assi
 
 * **The Client**
 
-The team led by Dr. Benson Honig is the client of this project, and they found Reframery which provides entrepreneurship consulting and coaching services for diverse individuals to start new economic activities. Dr. Benson Honig is a professor of Degroote School of Business at McMaster University and the co-founder of Reframery and he will focus on how the product will achieve their team mission - supporting diverse individuals and communities. Dr. Ana Cristina Siqueira is also the co-founder of Reframery, and she will focus on the expected product interfaces and functions. Dr. Sandra Moraes and two students in their team did some research about community currency and they will focus on the technical solutions in this project.
+The team led by Dr. Benson Honig is the client of this project, and they found Reframery which provides entrepreneurship consulting and coaching services for diverse individuals to start new economic activities. Dr. Benson Honig is a professor of Degroote School of Business at McMaster University and the co-founder of Reframery and he will focus on how the product will achieve their team mission - supporting diverse individuals and communities. Dr. Ana Cristina Siqueira is also the co-founder of Reframery, and she will focus on the expected product interfaces and functions. Dr. Sandra Moraes and two students in their team did some research about community currency and they will focus on the technical solutions in this project. The client team will act as the administrator of the application and provide training for users to use the application.
 
 * **The Aquafina**
 
 The Aquafina is composed of five students enrolled in the Computer Science Capstone Project. They are Weijie Liang, Kexin Liu, Shanghong Shen, Liyang Wang, and Fang Ye. The team will be responsible for managing the project effectively and distributing tasks amongst the team members, including requirement gathering, documentation, designing, developing, and testing.
 
+* **The BlockchainBoyz**
+
+The BlockchainBoyz is composed of four students enrolled in the Computer Science Capstone Project, and they will be responsible for developing the blockchain backend. The BlcokchainBoyz need to design and implement the APIs for the wallet in RCC system.  
+
 * **Users**
 
-The target users are diverse adult individuals who hope to commercialize their products, services, and knowledge in the community network, and most of the users may be at the bottom of the pyramid. The web application will be used in Canada, the USA, and Brazil in the first stage. Thus, most users will have basic experiences using online transaction software. 
+The target users can be divided into three groups of people: small business owners, diverse adult individuals who hope to commercialize their products, services, and competence in their community network, and consumers who hope to engage in the RCC community. They can be buyers, sellers or both. The web application will be used in Canada, the USA, and Brazil in the first stage. Thus, most users are expected to have basic experiences using online transactions platforms. 
 
 * **Hackers**
 
@@ -485,9 +488,9 @@ The specific verification methods planned to verify the functional requirements 
 No appendix is needed since all the requirements are included in the content of this document.  
 
 ## References
-[1] jam01/SRS-Template. Retrieved Oct. 18, 2020, from https://github.com/jam01/SRS-Template.
+[1] jam01/SRS-Template. Retrieved Oct. 18, 2020, from https://github.com/jam01/SRS-Template.<br>
 
-[2] Software Requirements Specification (SRS). Retrieved Oct. 18, 2020, from https://www.c-sharpcorner.com/article/software-requirements-specification/.
+[2] Software Requirements Specification (SRS). Retrieved Oct. 18, 2020, from https://www.c-sharpcorner.com/article/software-requirements-specification/.<br>
 
-[3] NathanCoit/4GP6Capstone  Retrieved Oct. 18, 2020, from https://github.com/NathanCoit/4GP6Capstone/wiki/Requirements-Document
+[3] NathanCoit/4GP6Capstone  Retrieved Oct. 18, 2020, from https://github.com/NathanCoit/4GP6Capstone/wiki/Requirements-Document. <br>
 
