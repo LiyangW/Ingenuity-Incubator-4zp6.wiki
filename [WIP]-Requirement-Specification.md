@@ -56,11 +56,9 @@ Table of Contents
 * 5 [Appendixes](#5-appendixes)
 
 ## Revision History
-| Name | Date    | Reason For Changes  | Version   |
-| ---- | ------- | ------------------- | --------- |
-|      |         |                     |           |
-|      |         |                     |           |
-|      |         |                     |           |
+| Version | Date    | Reason For Changes  | 
+| ---- | ------- | ------------------- | 
+|1.0    | Oct 19, 2020 | Initial Requirement Documentation Completion|
 
 ## 1. Introduction
 ### 1.1 Document Purpose
