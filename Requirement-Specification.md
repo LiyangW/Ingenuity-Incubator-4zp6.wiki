@@ -85,7 +85,7 @@ This webpage application will help diverse individuals and small business to sta
 
 **Use Case Diagram**
 
-![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/Images/use_case_diagram.png)
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/use_case_diagram.png)
 
 **Product Use Case(PUC) Table**
 | PUC | PUC Name |Actors |
