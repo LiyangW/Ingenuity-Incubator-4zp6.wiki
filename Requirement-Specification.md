@@ -88,27 +88,27 @@ This webpage application will help diverse individuals and small business to sta
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/Images/use_case_diagram.png)
 
 **Product Use Case(PUC) Table**
-| PUC | PUC Name |Actors | preconditions | 
-| ---- | ------- |------- |------- |
-| 1 | View Items |User, Administrator | a list of items exists in the database | 
-| 2 | Registration| User, Administrator | none | 
-| 3 | Login | User, Administrator | the user/administrator is registered | 
-| 4 | User Information Update | User, Administrator | the user/administrator is registered |
-| 5 | User Management | Administrator | the administrator is logged in | 
-| 6 | Add Category |User | the user is logged in | 
-| 7 | Delete Category | User | after the category is added  |
-| 8 | Add Item |User | the user is logged in  | 
-| 9 | Delete Item | User | after the item is added  | 
-| 10 | Update Item | User | after the item is added  | 
-| 11 | Query Item/Currency| User| a list of the user's items exists in the database | 
-| 12 | Make Purchase | User | the user is logged in and is validated by administrator | 
+| PUC | PUC Name |Actors |
+| ---- | ------- |------- |
+| 1 | View Items |User, Administrator |
+| 2 | Registration| User, Administrator |
+| 3 | Login | User, Administrator | 
+| 4 | User Information Update | User, Administrator |
+| 5 | User Management | Administrator |
+| 6 | Add Category |User |
+| 7 | Delete Category | User |
+| 8 | Add Item |User | 
+| 9 | Delete Item | User | 
+| 10 | Update Item | User |
+| 11 | Query Item/Currency| User|
+| 12 | Make Purchase | User |  
 
 **Individual Product Use Cases(PUCs)**
 | PUC No.1| View Items |
 | ---- | ------- |
 | Description| A user/administrator can view a list of items on the home page. This information is stored in a database |
-| Preconditions| a list of items exists in the database |
-| Procedure| 1. The user/administrator visits the home page and views the items on the home page<br> 2. the user/administrator can search items by entering keywords <br> 3. the user/administrator is directed to the search page <br> |
+| Preconditions| A list of items exists in the database |
+| Procedure| 1. The user/administrator visits the home page and views the items on the home page<br> 2. The user/administrator can search items by entering keywords <br> 3. The user/administrator is directed to the search page <br> |
 | Postconditions| none |
 
 
@@ -116,7 +116,7 @@ This webpage application will help diverse individuals and small business to sta
 | ---- | ------- |
 | Description| To buy and sell items in the application, a user needs to create an account.  |
 | Preconditions|  none|
-| Procedure| 1. The user requests to create a new account <br> 2. The user enters in the e-mail address, username, and password, and choose community, then submits the form<br>  3. the server stores the information in the database and redirects the user to the login page<br>  |
+| Procedure| 1. The user requests to create a new account <br> 2. The user enters in the e-mail address, username, and password, and choose community, then submits the form<br>  3. The server stores the information in the database and redirects the user to the login page<br>  |
 | Postconditions| A new user account has been created |
 
 | PUC No.3| Login |
@@ -124,12 +124,12 @@ This webpage application will help diverse individuals and small business to sta
 | Description| A user/administrator can log in with the user id and password to become an authorized user/administrator   |
 | Preconditions|  The user/administrator is registered|
 | Procedure|1. A user/administrator visits the home page and goes to the login page<br> 2. The user/administrator enters in a username and password, and chooses if he/she is an administrator, then submits the form<br> 3. The backend checks the user information and verifies the user id <br> 4. The user becomes an authorized user, and goes to the user-only page or administrator-only page |
-| Postconditions| the user can perform functions as a User or an Administrator |
+| Postconditions| The user can perform functions as a User or an Administrator |
 
 | PUC No.4| User Information Update |
 | ---- | ------- |
 | Description| A user can update their account details and the update details are stored in the database  |
-| Preconditions|  the user/administrator is registered and has logged in |
+| Preconditions|  The user/administrator is registered and has logged in |
 | Procedure| 1. The user requests the Edit User Account page<br> 2. The backend presents a new page<br> 2. The users change the username, email address and password displayed in the corresponding field<br> 3. The user submits the page back to backed<br> 4. The backed updates the information in the database <br> 5. The user is redirected to the home page<br> |
 | Postconditions| The user information is updated in the database|
 
@@ -144,7 +144,7 @@ This webpage application will help diverse individuals and small business to sta
 | PUC No.6|Add Category| 
 | ---- | ------- |
 | Description| A user can add a category of Product, Service, Competence in the User account|
-| Preconditions|   the user is logged |
+| Preconditions|   The user is logged |
 | Procedure| 1. The user clicks the Add button on the category page<br> 2. A window pops up and asks the user to choose a category type <br> 3. The user chooses a category<br> 4. A new category is added to the category page <br>  5. The user is redirected to the category page<br> |
 | Postconditions| A new category is added to the user account and the database |
 
@@ -157,8 +157,8 @@ This webpage application will help diverse individuals and small business to sta
 
 | PUC No.8|Add Item| 
 | ---- | ------- |
-| Description| The user also can add items in the three different categories respectively|
-| Preconditions|   the user is logged in and the category is added |
+| Description| A user also can add items in the three different categories respectively|
+| Preconditions|   The user is logged in and the category is added |
 | Procedure| 1. The user clicks the Add button on the item page<br> 2. A page with a form is pop up<br> 3. The user enters a product name and a price in the corresponding field<br> 4. The user submits the page back to backend<br> 5. The backed updates the information in the database <br> 6. The user is redirected to the item page<br> |
 | Postconditions| A new item is added to the user account and the database |
 
@@ -173,7 +173,7 @@ This webpage application will help diverse individuals and small business to sta
 | PUC No.10| Update Item |
 | ---- | ------- |
 | Description| A user can update the details of the items on the user account page. The update details are stored in the database  |
-| Preconditions|  after the item is added |
+| Preconditions|  After the item is added |
 | Procedure| 1. The user clicks the Edit button on the item page<br> 2. The backend sends a page with the item<br> 3. The users change the name and price displayed in the corresponding field<br> 4. The user submits the page back to backed<br> 5. The backed updates the information in the database <br> 6. The user is redirected to the item page<br> |
 | Postconditions|  The details of the item is updated in the user account and the database |
 
@@ -181,16 +181,16 @@ This webpage application will help diverse individuals and small business to sta
 | PUC No.11| Account Balance |
 | ---- | ------- |
 | Description| A user can view the records of purchase, sales, and RCC in the user account |
-| Preconditions| the user is logged in and has been validated by an administrator  |
+| Preconditions| The user is logged in and has been validated by an administrator  |
 | Procedure| 1. The user goes to the account page <br>  2. The user clicks the Transactions Records button <br> 3. A transactions records will be shown on the account page <br> |
 | Postconditions| none |
 
 
 | PUC No.12| Make Purchase |
 | ---- | ------- |
-| Description| A user can place an order for a product   |
-| Preconditions| the user is logged in and has completed a search for the product to be purchased |
-| Procedure| 1. The user clicks the Add to Cart button beside an item <br>  2. The item is added to the user's cart <br> 3. The user goes to the cart page<br> 4. The user clicks to choose the items that he/she want to buy<br> 5. The user clicks the Buy button<br> 6. The user is directed to a shipping page<br> 7. The user chooses the delivery method(pick up in person or send by post) and filled in the related information<br>  8. The user clicks the Place Order button <br> 9. The backend will check if the user has sufficient RCC balance, if yes, the order placement succeed, else, A prompt message is displayed<br> | 
+| Description| A user can place an order for an item(product, service, competence)   |
+| Preconditions| The user is logged in and has completed a search for the product to be purchased |
+| Procedure| 1. The user clicks the Add to Cart button beside an item <br>  2. The item is added to the user's cart <br> 3. The user goes to the cart page<br> 4. The user clicks to choose the items that he/she want to buy<br> 5. The user clicks the Buy button<br> 6. The user is redirected to a payment page where will show the overall price and the user's wallet balance  7. If the user have enough balance, then the user can click the Place Order button <br> 8. A confirmation for the order is shown for the user<br> 9. After the user picking up the product or the service is done, he/she can confirm the transaction and the process of transaction is done | 
 | Postconditions| The item is sold, and the item information and RCC balance is updated in the accounts of the buyer and seller |
 
 
@@ -203,6 +203,7 @@ The acronyms and abbreviations in this document are listed below:
 |    \$  |    Currency Symbol for Reframery Currency     |
 |    DBMS  |    Database Management System     |
 |    UI  |    User Interface     |
+|    UX  |    User Experience     |
 | FR | Functional Requirement |
 | PUC | Product Use Case |
 | API | Application Program Interface |
@@ -237,7 +238,7 @@ No appendix is provided in this document.
 ### 2.1 Product Perspective
 The RCC is an electronic commerce software supporting product, service, and knowledge trade using the Reframery currency within a community. This system is expected to support several functions for both users(buyers and sellers) and the system administrator, and implement the client-server model.
 
-The software must be available to users in targetted communities and it must work correctly in different operating systems, including Windows, Mac OS, Android, IOS, and Linux systems. 
+The software must be available to users in target communities and it must work correctly in different operating systems, including Windows, Mac OS, Android, IOS, and Linux systems. 
 
 ### 2.2 Product Functions
 The RCC will provide several functions:
@@ -245,7 +246,7 @@ The RCC will provide several functions:
 a. users:
 * Users are identified as buyers or sellers.
 * Each user has a unique username, a non-restricted password, a non-restricted email address, and a physical address.
-* Any person within a targetted community can sign up for a new user account.
+* Any person within a target community can sign up for a new user account.
 * Users can access the platform and check their balance and transaction history.
 
 b. currency:
@@ -383,8 +384,8 @@ The transaction records and the Reframery records are needed to show in the webp
 #### Admin Facing Functions 
 | Functional Req. No. | Name | Description | Input | Output | Contrains |
 | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
-| FR17 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id|
-| FR18 | user validation | admins can validate new users' registrations | user-id | none | must be unvalidated users | 
+| FR19 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id|
+| FR20 | user validation | admins can validate new users' registrations | user-id | none | must be unvalidated users | 
 
 
 
@@ -459,7 +460,7 @@ Further Discussion needed for this section
 
 
 ## 4. Verification
-The verification activities shall be performed upon the various requirements stated in Section 3, and the verification methods are depended on the properties of the requirements. For user interface requirements, the analysis method shall be designed to verify the elements and the layout of the UI. For functional requirements, Unit tests shall be designed, implemented, and executed to test each component composing the software, and integration tests shall be designed, implemented, and executed to mainly verify the interfaces between the frontend and backend. For the quality requirements, System testing shall be designed, implemented, and executed to validate the whole software. 
+The verification activities should be performed upon the various requirements stated in Section 3, and the verification methods are depended on the properties of the requirements. Testing should be done in three different states: prototype 1.0, prototype 2.0 and final version. Moreover, internal and external testing should be done and a testing report is required for this application. For the prototype 1.0, the user interface requirements should be test using analysis methods. For prototype 2.0, all the functional requirements should be tested through unit testing and integration testing. In the final version, all the requirements for UI, functional and quality should be tested through system testing. 
 
 The specific verification methods planned to verify the functional requirements are shown in the following table:
 
@@ -481,8 +482,10 @@ The specific verification methods planned to verify the functional requirements 
 |     FR14      |    balance query   |         integration testing             |     show the records of purchase, sales, and RC correctly in users account  |
 |     FR15      |    purchase confirmation  |         integration testing             |    show purchase information correctly in users account   |
 |     FR16      |    purchase completion  |         integration testing             |   item information the RC dollars in both seller and buyer accounts are shown correctly, database information is updated    |
-|     FR17      |    balance update  |         integration testing             |   update users' balance in users account and database after operation    |
-|     FR18      |    user validation  |         integration testing             |  only users approved can make transactions and their items can be shown on the home page   |
+|     FR17      |    feedbacks submission  |         integration testing             |   show the feedback for the item in item details page after a buyer leave a feedback   |
+|     FR18      |    community selection  |         integration testing             |   show the correct community in a user's home page after the user sign in    |
+|     FR19      |    balance update  |         integration testing             |  the administrator can take virtual currency from the pool(based on blockchain backend) and send it to a user    |
+|     FR20      |    user validation  |         integration testing             |  the administrator can get the request from a new user and validate the request   |
 
 ## 5. Appendixes
 No appendix is needed since all the requirements are included in the content of this document.  
