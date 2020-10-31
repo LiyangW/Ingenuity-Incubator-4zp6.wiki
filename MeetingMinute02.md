@@ -1,4 +1,4 @@
-# COMPSCI 4ZP6: Capstone Project Meeting Minutes
+# COMPSCI 4ZP6: Capstone Project Meeting Minutes 02
 **Project Name:**       Ingenuity Incubator <br>
 **Time:**               16/10/2020 12:30pm-1:25pm  <br>
 **Attendees :**         Dr. Benson Honig, team Aquafina   <br>
@@ -28,18 +28,16 @@
   * No approval needed when users doing transactions
 
 
-Non-functional Requirements
+* Non-functional Requirements
 * Capacity
-  * Expected number of users use the product simultaneously: Small user group(20-30)
-     * waiting time allowed
-     * will change to fit a larger number of users
+  Expected number of users use the product simultaneously: Small user group(20-30)
+    * waiting time allowed
+    * will change to fit a larger number of users
 * Every user has a community they belong to
    * Different community for sellers and buyers
    * Allow for growing sub-communities
    * Community by country when register: Canada, US, Brazil, may have one more
       * Hard to change the community, may need to create new account
-
-     * Hard to change the community, may need to create new account   
 * Temporary App Name: ReframeryCommunityCurrency
 
 
