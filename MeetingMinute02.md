@@ -29,16 +29,16 @@
 
 
 * Non-functional Requirements
-* Capacity
+  * Capacity
   Expected number of users use the product simultaneously: Small user group(20-30)
     * waiting time allowed
     * will change to fit a larger number of users
-* Every user has a community they belong to
-   * Different community for sellers and buyers
-   * Allow for growing sub-communities
-   * Community by country when register: Canada, US, Brazil, may have one more
+  * Every user has a community they belong to
+    * Different community for sellers and buyers
+    * Allow for growing sub-communities
+    * Community by country when register: Canada, US, Brazil, may have one more
       * Hard to change the community, may need to create new account
-* Temporary App Name: ReframeryCommunityCurrency
+  * Temporary App Name: ReframeryCommunityCurrency
 
 
 ## Next Step Plan: 
