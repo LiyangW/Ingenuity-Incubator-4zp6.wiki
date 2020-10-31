@@ -30,7 +30,7 @@
 
 * Non-functional Requirements
   * Capacity
-  Expected number of users use the product simultaneously: Small user group(20-30)
+    Expected number of users use the product simultaneously: Small user group(20-30)
     * waiting time allowed
     * will change to fit a larger number of users
   * Every user has a community they belong to
