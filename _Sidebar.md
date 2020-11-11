@@ -1,4 +1,4 @@
 * [Meeting Notes](MeetingNotesList)
-* [Design Documentation](Design Document)
+* [Design Documentation](DesignDocument)
 
 
