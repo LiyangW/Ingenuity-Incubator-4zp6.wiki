@@ -44,6 +44,23 @@ Table of Contents
 
 ## 3. Concepts
 
+A list of concepts pertaining to your problem domain, and whether these concepts are design-time entities or run-time entities.
+      For example, if 'sorting' was an important item in your problem domain, then 'permutations' would be an important concept too; however, it is extremely unusual for permutations to exist in code, they are a design-time concept in most sorting algorithms. In the same domain, comparison functions are another concept, but needs to exist at run-time (when sorting proper names or addresses, the comparison functions involved are highly non-trivial if one is to respect usual conventions). There will be overlap between these and points 1-2 above.  (The specification for sorting says:There exits a permutation of the input such that If you apply it, the output is ordered  )
+      
+| No. |  Concept   | Definition  | Run-time/Design time  | Reference Links  | 
+| ---- | ------- | -------------- | ------------------- |------------------- |
+| C1   |  Web Server | |   | https://en.wikipedia.org/wiki/Web_server  |  
+| C2   |  Brower Client | |   |    |  
+| C3   |  SQL | |   |  https://en.wikipedia.org/wiki/SQL  | 
+| C4   |  Keyword Searching Algorithm | |   |    |
+| C5   | Sorting Algorithm | |   |    |
+| C6   | Numeriacal Order | |   |    |
+| C7   | Chronological Order  | |   |    |
+| C8   |  Lexicographic Order   | |   |    |
+| C9   | Authentication  | |  Run-time and Design time |   https://docs.microsoft.com/en-us/aspnet/web-api/overview/security/authentication-and-authorization-in-aspnet-web-api |
+| C10   |   | |   |    |
+
+
 ## 4. Modular Decomposition
 
 ### 4.1 Architecture Overview
