@@ -268,14 +268,12 @@ d. products/service/competence:
 * The system will record purchase/selling history of products/service/competence.
 
 ### 2.3 Product Constraints
-
 * Initial release can only allow a limited number of products/services/competence in research results owing to restrictions by the database system.
 * Initial release can only be supported on the Windows, Mac OS, Android, IOS, and Linux systems.
 * The RCC can not work without Javascript support.
 * The Internet connection is also another constraint. Since the app fetches data from the database over the Internet, a reliable internet connection is important to make our app behave functionally.
 
 ### 2.4 Stakeholders
-
 * **The Instructor for 4ZP6**
 
 Dr. Carette is the instructor for the Computer Science Capstone Project: COMP SCI 4ZP6. Dr. Carette designs the requirements and milestones and will mark all the required documents and project implementation.  
