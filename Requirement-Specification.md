@@ -295,6 +295,7 @@ The Aquafina is composed of five students enrolled in the Computer Science Capst
 The BlockchainBoyz is composed of four students enrolled in the Computer Science Capstone Project, and they will be responsible for developing the blockchain backend. The BlcokchainBoyz need to design and implement the APIs for the wallet in RCC system.  
 
 * **Administrator**
+
 The Client will be the administrator of the Web application. The Administrator is responsible for the operation of the web application and users' management. Currently, the main functionality for administrator is to place currency for new users. However, more roles will be expected in future, such as granting admin permissions to different individuals. 
 
 
@@ -336,19 +337,21 @@ Requirements that may be delayed until future versions of the system:
 The user interface for the RCC project has been designed in the early-stage prototype by the client. The application shall inherit its functionality, allowing users to trade products and services using community currency. The user interface shall be simple and focus on usability. The user interface shall be compatible with any browser by which users can access the application.
 The application should have the following user interfaces:
 * Home page should include the navigation bar, sidebar, search bar, and lists of product/service/competence.
-* Registration page for new users. The screen should require users to type in their preferred username, password, email, and address. Unregistered users cannot go to the transaction step.
-* Login page for authenticating users. The screen should accept a login user name and password. 
-* User main page should include personal information, such as username, email, and address.
-* Product page for all users should include information on product/service/competence, such as title, seller name, and price.
-* Pages for adding/editing/deleting products should include the title, price, basic description of product/service/competence.
+* A Product page for all users should include the detail information for a item , such as item name, price, address, description.
+* Registration page for new users. The screen should require users to type in their preferred username, password, email, and choose their community and if they registered as administrators. Unregistered users cannot go to the transaction step.
+* A Login page for authenticating users. The screen should accept a user email address and password. 
 * A page for user currency account will include username, currency balance.
-* A page for transaction record will include names of both sellers and buyers, title, and price of product/service/competence.
 * A page for user currency record will include the amount of each currency transaction.
-* The page for buyers' shopping cart will include the title and price of product/service/competence.
-* The page for shipping information will include name, address, email of buyers, estimated delivery time, and delivery provider's name.
-* The payment page for buyers will include the title and price of product/service/competence.
+* A page for user to view the category and the list of items he/she create in the account in different categories, buttons for creating and deleting a category, buttons for create, edit and delete items are required.
+* Pages for creating items and editing items should include category, item name, image, price, inventory, description.
+* User Profile page should display user personal information, such as username, email.The user also can add phone number and address, update the  information, delete the account.
+* A page for transaction records will include a list of purchase records and a list of sale records, they include order number, item details, price names, seller information.
+* A page for a purchase details include order overview information, seller information and item details.
+* A page for a sale details include order overview information, buyer information and item details.
+* A page for buyers' shopping cart will include item name and price of product/service/competence.
+* A payment page for buyers will include the title and price of product/service/competence.
 * After finishing buying, the buyers are expected to access the order page including title and price of product/service/competence, seller's name, and shipping information.
-* Admin page will include the username and currency amount to be assigned, and the administrator can view requests from users for authorization.  
+* Admin pages will include the username and currency amount to be assigned, and the administrator can view requests from users for authorization.  
 
 
 
