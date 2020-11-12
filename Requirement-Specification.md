@@ -313,9 +313,15 @@ There are three kinds of users of The RCC.
 * Administrator: They are responsible for maintaining the system of The RCC and will participate in software fixes, deployment, and regular maintenance.
 
 ### 2.6 Assumptions and Dependencies
+**Assumptions**
 * Users: We have assumed all users have access to their mobile phones and they are capable of operating basic functions of Windows, Mac OS, Android, IOS, and Linux systems. For example, they can install the app from the app store or the Internet and open it using their phones or laptops. After that, they can register a new account and then login with usernames and passwords.
 * Providers: We assumed that the app store of Windows, Mac OS, Android, IOS, and Linux systems will allow our app to be installed by users.
 * Scope of transaction: We assumed each user should only transact within their own community. 
+
+**Dependencies**
+* Framework: React and Phoenix will be used as the front-end and community back-end framework respectively.
+* Database: A relational database such as PostgreSQL or MySQL will be used to store user information, product information, transaction information.
+* Blockchain backend: The Web application will link to the blockchain program which is developed by the team BlockchainBoyz via the APIs to handle the currency fransfering. 
 
 ### 2.7 Apportioning of Requirements
 
