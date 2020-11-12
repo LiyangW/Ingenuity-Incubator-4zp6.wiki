@@ -93,14 +93,14 @@ This webpage application will help diverse individuals and small business to sta
 | 1 | View Items |User, Administrator |
 | 2 | Registration| User, Administrator |
 | 3 | Login | User, Administrator | 
-| 4 | User Information Update | User, Administrator |
+| 4 | User Profile Update | User, Administrator |
 | 5 | User Management | Administrator |
 | 6 | Add Category |User |
 | 7 | Delete Category | User |
 | 8 | Add Item |User | 
 | 9 | Delete Item | User | 
 | 10 | Update Item | User |
-| 11 | Query Item/Currency| User|
+| 11 | Query Item/Currency Balance /Transaction History| User|
 | 12 | Make Purchase | User |  
 
 **Individual Product Use Cases(PUCs)**
@@ -126,7 +126,7 @@ This webpage application will help diverse individuals and small business to sta
 | Procedure|1. A user/administrator visits the home page and goes to the login page<br> 2. The user/administrator enters in a username and password, and chooses if he/she is an administrator, then submits the form<br> 3. The backend checks the user information and verifies the user id <br> 4. The user becomes an authorized user, and goes to the user-only page or administrator-only page |
 | Postconditions| The user can perform functions as a User or an Administrator |
 
-| PUC No.4| User Information Update |
+| PUC No.4| User Profile Update |
 | ---- | ------- |
 | Description| A user can update their account details and the update details are stored in the database  |
 | Preconditions|  The user/administrator is registered and has logged in |
@@ -135,10 +135,10 @@ This webpage application will help diverse individuals and small business to sta
 
 | PUC No.5| User Management|
 | ---- | ------- |
-| Description| A administrator can validate the user's request for getting the initial currency from the pool|
+| Description| A administrator can view all users in the system, validate the user's request for getting the initial currency from the pool, activate/deactivate users |
 | Preconditions| The administrator is logged in  |
-| Procedure|  1. The administrator is on the administrator page <br> 2. The administrator clicks the verify button in the list of User requests<br>  3. The User receives a confirmation about the validation and a 25 community currency dollars ($25) is saved in the user's wallet <br>|
-| Postconditions| The User can make a purchase using the currency in the user's wallet |
+| Procedure|  1. The administrator is on the admin page <br> 2. The administrator views the users information in different groups by choose the corresponding menus <br> 3. The administrator clicks the validate button in the awaiting validation list(User requests) or clicks active/deactive button in the validated users list <br>    4. The User receives a confirmation about the validation and a 25 community currency dollars (RCC $25) is saved in the user's wallet  after the administrator validate the request or the user's account is unlocked /locked after the administrator clicking the  active/deactive button  5. The user's information is updated in database and the view in the admin pages is also update after the administrator refresh the pages |
+| Postconditions| The User can make a purchase using the currency in the user's wallet after the administrator validate the request; or the account is locked/unlocked after the administrator active/deactive the user|
 
 
 | PUC No.6|Add Category| 
@@ -178,11 +178,11 @@ This webpage application will help diverse individuals and small business to sta
 | Postconditions|  The details of the item is updated in the user account and the database |
 
 
-| PUC No.11| Account Balance |
+| PUC No.11| Query Item / Currency Balance / Transaction History |
 | ---- | ------- |
-| Description| A user can view the records of purchase, sales, and RCC in the user account |
+| Description| A user can view the currency balance, created items, and records of purchase, sales in the user account |
 | Preconditions| The user is logged in and has been validated by an administrator  |
-| Procedure| 1. The user goes to the account page <br>  2. The user clicks the Transactions Records button <br> 3. A transactions records will be shown on the account page <br> |
+| Procedure| 1. The user goes to the home page <br>  2. The user clicks the My Wallet or My Items or My History in the side bar <br> 3. The currency balance or items or transactions' records will be shown in corresponding page <br> |
 | Postconditions| none |
 
 
