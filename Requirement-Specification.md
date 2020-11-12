@@ -137,8 +137,8 @@ This webpage application will help diverse individuals and small business to sta
 | ---- | ------- |
 | Description| A administrator can view all users in the system, validate the user's request for getting the initial currency from the pool, activate/deactivate users |
 | Preconditions| The administrator is logged in  |
-| Procedure|  1. The administrator is on the admin page <br> 2. The administrator views the users information in different groups by choose the corresponding menus <br> 3. The administrator clicks the validate button in the awaiting validation list(User requests) or clicks active/deactive button in the validated users list <br>    4. The User receives a confirmation about the validation and a 25 community currency dollars (RCC $25) is saved in the user's wallet  after the administrator validate the request or the user's account is unlocked /locked after the administrator clicking the  active/deactive button <br>  5. The user's information is updated in database and the view in the admin pages is also update after the administrator refresh the pages |
-| Postconditions| The User can make a purchase using the currency in the user's wallet after the administrator validate the request; or the account is locked/unlocked after the administrator active/deactive the user|
+| Procedure|  1. The administrator is on the admin page <br> 2. The administrator views the users information in different groups by choose the corresponding menus <br> 3. The administrator clicks the validate button in the awaiting validation list(User requests) or clicks activate/deactivate button in the validated users list <br>    4. The User receives a confirmation about the validation and a 25 community currency dollars (RCC $25) is saved in the user's wallet  after the administrator validate the request or the user's account is unlocked /locked after the administrator clicking the  activate/deactivate  button <br>  5. The user's information is updated in database and the view in the admin pages is also updated after the administrator refresh the pages |
+| Postconditions| The User can make a purchase using the currency in the user's wallet after the administrator validate the request; or the account is locked/unlocked after the administrator activate/deactivate  the user|
 
 
 | PUC No.6|Add Category| 
@@ -293,6 +293,10 @@ The Aquafina is composed of five students enrolled in the Computer Science Capst
 * **The BlockchainBoyz**
 
 The BlockchainBoyz is composed of four students enrolled in the Computer Science Capstone Project, and they will be responsible for developing the blockchain backend. The BlcokchainBoyz need to design and implement the APIs for the wallet in RCC system.  
+
+* **Administrator**
+The Client will be the administrator of the Web application. The Administrator is responsible for the operation of the web application and users' management. Currently, the main functionality for administrator is to place currency for new users. However, more roles will be expected in future, such as granting admin permissions to different individuals. 
+
 
 * **Users**
 
