@@ -73,7 +73,27 @@ A list of concepts pertaining to your problem domain, and whether these concepts
 ## 5. Module Interface Specification
 
 ## 6. SRS changes
+A list of changes that you made to your SRS, because you learned of mistakes, or simply needed improvements, because of doing the above.
 
+change No.1 to 9 : the feedback from SRS  
+
+| No. |  Changes   | Reasons  | Links  | 
+| ---- | ------- | -------------- | ------------------- |
+| 1   | update the use case diagram |  correct the mistakes |  https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope (Use Case Diagram)  | 
+| 2   |  add more functionality for administrator | | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope (PUC No. 5)  | 
+| 3   |  add the administrator as the a stakeholder |  |  https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#24-stakeholders | 
+| 4   |  add software design dependencies |  |  https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#26-assumptions-and-dependencies | 
+| 5   |? 3.3.1 What are these performance metrics based on? Would love references here.    |  | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#331-performance  | 
+| 6   | ? what is the availability based on? Is this realistic? |  | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#334-availability  | 
+| 7   | ? how specifically will your product fit these compliance metrics? Also references, please.  |  |   | 
+| 8   | ? I would love some more design details on how this is coming together. What kind of software specifics you might need. I know SRS isn't supposed to talk much about the solution space (you'll get into that in the project) but some speculation goes a long way. Where is this cost coming from? State what you're assumptions are even if they're bad ones for now. |  |   | 
+| 9   | Add sources of funding  |  | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#356-cost  |
+| 10   |  |  |  |
+| 11   |  |  |  |
+| 12   |  |  |  |
+| 13   |  |  |  |
+| 14   |  |  |  |
+| 15   |  |  |  |
 ## 7. Dependency Diagram
 
 ## 8. Significant Design
