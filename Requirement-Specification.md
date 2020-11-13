@@ -375,7 +375,7 @@ The transaction records and the Reframery records are needed to show in the webp
 
 #### User Facing Functions
 
-| Functional Req. No. | Name | Description | Input | Output | Contraints |
+| Functional Req. No. | Name | Description | Input | Output | Constraints |
 | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
 | FR1 | user registration | new users submit a registration to admins  | username, email address, password | none | no duplicate username/email existing in the database, must be validated by admins |
 | FR2 | user Login | users can log in with existing email/username and password | username/Email, password | user information | Matching user must exist in the database |
@@ -399,7 +399,7 @@ The transaction records and the Reframery records are needed to show in the webp
 
 
 #### Admin Facing Functions 
-| Functional Req. No. | Name | Description | Input | Output | Contrains |
+| Functional Req. No. | Name | Description | Input | Output | Constrains |
 | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
 | FR19 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id|
 | FR20 | user validation | admins can validate new users' registrations | user-id | none | must be unvalidated users | 
@@ -408,31 +408,48 @@ The transaction records and the Reframery records are needed to show in the webp
 
 ### 3.3 Quality of Service
 #### 3.3.1 Performance
-* The system should be able to support 1000 simultaneous users.
-* The mean time to view a web page over a 56Kbps modem connection shall not exceed 3 seconds.
-* The mean time to download and view and whitepaper in PDF format for a 56Kbps modem shall not exceed 3 seconds.
+| Quality Req. No. |  Description |
+| -------------- | -------------- |
+| QR1 | The system should be able to support 1000 simultaneous users. | 
+| QR2 | The mean time to view a web page over a 56Kbps modem connection shall not exceed 3 seconds. | 
+| QR3 | The mean time to download and view and whitepaper in PDF format for a 56Kbps modem shall not exceed 3 seconds. | 
+ 
 
 #### 3.3.2 Security
-* Login operation should be performed using transport layer security (HTTPS) to protect the private information of users.
-* All user ID and password information should be encrypted using one-way hash algorithms in the database.
-* Registration process should use CAPTCHA to prevent machine/robot brute force attacks.
-* All input fields should be validated for SQL injection scenarios and HTML reserved word scenarios. Input should be sanitized before sending them to the upstream systems.
-* There should be a well-defined password policy covering password change frequency, invalid attempts allowed, etc.
-* Email authentication needed for user registration.
+| Quality Req. No. |  Description |
+| -------------- | -------------- |
+| QR4 | Login operation should be performed using transport layer security (HTTPS) to protect the private information of users. | 
+| QR5 | All user ID and password information should be encrypted using one-way hash algorithms in the database. | 
+| QR6 | Registration process should use CAPTCHA to prevent machine/robot brute force attacks. | 
+| QR7 | All input fields should be validated for SQL injection scenarios and HTML reserved word scenarios. Input should be sanitized before sending them to the upstream systems. | 
+| QR8 | There should be a well-defined password policy covering password change frequency, invalid attempts allowed, etc. |
+| QR9 | Email authentication needed for user registration. |  
+
 
 #### 3.3.3 Reliability 
-* The probability of failure on demand (POFOD) of the application shall be 0.0001.
+
+| Quality Req. No. |  Description |
+| -------------- | -------------- |
+| QR10 | The probability of failure on demand (POFOD) of the application shall be 0.0001.| 
+
+
 
 #### 3.3.4 Availability 
-* The application should be available 99.999% of the times throughout the targeted region specified in **Distribution**. 
-* All software upgrades, patches, and fixes should be done without shutting down the application. * There should be a disaster recovery environment to handle natural disasters.
+
+| Quality Req. No. |  Description |
+| -------------- | -------------- |
+| QR11 | The application should be available 99.999% of the times throughout the targeted region specified in **Distribution**. | 
+| QR12 | All software upgrades, patches, and fixes should be done without shutting down the application. * There should be a disaster recovery environment to handle natural disasters.| 
 
 
 ### 3.4 Compliance 
-* The layout should be developed according to **User Experience (UX) best practices** that seek to improve the user experience and optimize conversions, to stimulate the emotional connection.
-* The layout should follow the standards suggested by **cartilha de Usabilidade do Projeto
-Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standards Project).
-* The requirement documentation should follow the IEEE standards **iso-iec-ieee-29148-2011**.
+
+| Quality Req. No. |  Description |
+| -------------- | -------------- |
+| QR13 |The layout should be developed according to **User Experience (UX) best practices** that seek to improve the user experience and optimize conversions, to stimulate the emotional connection. | 
+| QR14 |The layout should follow the standards suggested by **cartilha de Usabilidade do Projeto
+Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standards Project). | 
+| QR15 | The requirement documentation should follow the IEEE standards **iso-iec-ieee-29148-2011**.| 
 
 ### 3.5 Design and Implementation
 
@@ -465,8 +482,8 @@ Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standa
 * When switching to a device with a different operating system, the user should be able to use the application seamlessly on the new operating system with all previous data preserved.
 
 #### 3.5.6 Cost
-* 500 Canadian dollars for renting a server to host the web application is expected.
-* Labour cost will be covered as the courseload of COMPSCI 4ZP6 at McMaster University.
+* 500 Canadian dollars for renting a server to host the web application is expected, and the client will have budget for the financial cost. 
+* Labour cost will be covered as the course load of COMPSCI 4ZP6 at McMaster University.
 
 
 #### 3.5.7 Deadline
