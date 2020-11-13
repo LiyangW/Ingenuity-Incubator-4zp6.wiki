@@ -461,7 +461,7 @@ The transaction records and the Reframery records are needed to show in the webp
 * The application should be able to fit the user needs from other regions, including some developing countries in Africa.
 
 #### 3.5.3 Maintainability 
-* The application will be developed and maintained using the development tool React.
+* The application will be developed and maintained by using the development tool React.
 * The application should adopt standards-based integration for extensibility and scalability.
 * Layers of code should be created, .css and .js code containers should be imported, and comments should be minimalist to keep the code clean and readable for future edit.
 * All code artifacts should have proper documentation.
