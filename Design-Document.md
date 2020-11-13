@@ -75,21 +75,20 @@ A list of concepts pertaining to your problem domain, and whether these concepts
 ## 6. SRS changes
  A list of changes have been made based on the feedback for requirements and the above design details in this document. 
 
-| SRS Changes No. |  Changes   | Reasons  | Links  | 
+| No. |  Changes   | Reasons  | Links  | 
 | ---- | ------- | -------------- | ------------------- |
-| 1   | update the use case diagram |  adding more functionalities for adminitrators and users  |  https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope (Use Case Diagram)  | 
-| 2   |  update Use Case - User Management    | add more functionality for administrators | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope (PUC No. 5)  | 
-| 3   |  update Use Case  - Query Item/Currency Balance /Transaction History | add more functionality for users| https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope (PUC No. 11)  | 
-| 4   |  add the administrator as a stakeholder |  |  https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#24-stakeholders | 
-| 5   |  add software design dependencies |  |  https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#26-assumptions-and-dependencies | 
-| 6   | update user interface  | add more details for UI |  https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#311-user-interfaces|
-| 7   | update functional requirement?  |  |  |
-| 8   | update functional requirement ? |  |  |
-| 9   | number the quality requirements | for traceability | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#33-quality-of-service |
+| 1   | Update Use Case Diagram |  Adding more functionalities for adminitrators and users  |  https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope (Use Case Diagram)  | 
+| 2   |  Update Use Case - User Management    | Adding more functionality for administrators | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope (PUC No. 5)  | 
+| 3   |  Update Use Case  - Query Item/Currency Balance /Transaction History | Adding more functionality for users| https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope (PUC No. 11)  | 
+| 4   |  Update Stakeholders | Adding the administrator as a stakeholder |  https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#24-stakeholders | 
+| 5   |  Update Assumptions and Dependencies | Adding software design dependencies |  https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#26-assumptions-and-dependencies | 
+| 6   | Update User Interface  | Adding more details for UI |  https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#311-user-interfaces|
+| 7   | ? Update  Functional Requirement?  | improvement  |  |
+| 9   | Number the quality requirements | For traceability | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#33-quality-of-service |
 | 10   |?TA feedback: 3.3.1 What are these performance metrics based on? Would love references here.    |  | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#331-performance  | 
 | 11  | ? TA feedback:what is the availability based on? Is this realistic? |  | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#334-availability  | 
-| 12   | ?TA feedback: how specifically will your product fit these compliance metrics? Also references, please.  |  |   | 
-| 13   | ? TA feedback: I would love some more design details on how this is coming together. What kind of software specifics you might need. I know SRS isn't supposed to talk much about the solution space (you'll get into that in the project) but some speculation goes a long way. Where is this cost coming from? State what you're assumptions are even if they're bad ones for now. |  |   | 
+| 12   | ?TA feedback: how specifically will your product fit these compliance metrics? Also references, please.  |  |  https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#34-compliance | 
+| 13   | ? TA feedback: I would love some more design details on how this is coming together. What kind of software specifics you might need. I know SRS isn't supposed to talk much about the solution space (you'll get into that in the project) but some speculation goes a long way. Where is this cost coming from? State what you're assumptions are even if they're bad ones for now. |  | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#35-design-and-implementation  | 
 | 14  | Add sources of funding  |  | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#356-cost  |
 
 ## 7. Dependency Diagram
