@@ -88,7 +88,7 @@ This webpage application will help diverse individuals and small business to sta
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/use_case_diagram.png)
 
 **Product Use Case(PUC) Table**
-| PUC | PUC Name |Actors |
+| PUC No.| PUC Name |Actors |
 | ---- | ------- |------- |
 | 1 | View Items |User, Administrator |
 | 2 | Registration| User, Administrator |
@@ -447,8 +447,7 @@ The transaction records and the Reframery records are needed to show in the webp
 | Quality Req. No. |  Description |
 | -------------- | -------------- |
 | QR13 |The layout should be developed according to **User Experience (UX) best practices** that seek to improve the user experience and optimize conversions, to stimulate the emotional connection. | 
-| QR14 |The layout should follow the standards suggested by **cartilha de Usabilidade do Projeto
-Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standards Project). | 
+| QR14 |The layout should follow the standards suggested by **cartilha de Usabilidade do Projeto Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standards Project). | 
 | QR15 | The requirement documentation should follow the IEEE standards **iso-iec-ieee-29148-2011**.| 
 
 ### 3.5 Design and Implementation
