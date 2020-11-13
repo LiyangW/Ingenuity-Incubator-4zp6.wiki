@@ -37,4 +37,4 @@
    * Briefing from team Aquafina(12.10pm-12.15pm)
    * Free discussion between Dr. Benson Honig and team Aquafina(12.15pm-12.30pm)
    * Joint discussion among Dr. Benson Honig, team Aquafina and the blockchain team(12.30pm-1.00pm)
-   * check-out(1.00pm)
+   * Check-out(1.00pm)
