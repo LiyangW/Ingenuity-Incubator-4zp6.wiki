@@ -66,7 +66,8 @@ A list of concepts pertaining to your problem domain, and whether these concepts
 ### 4.1 Architecture Overview
 
 ### 4.2 User Interface Components
-
+The UI component tree of the web application are shown in the following diagram. The detail wireframe of each UI will provided in section 9.
+![avatar](https://github.com/yef2019/src/blob/master/img/UI_Component_Tree_Diagram.jpg)
 
 ### 4.3 Modules
 
