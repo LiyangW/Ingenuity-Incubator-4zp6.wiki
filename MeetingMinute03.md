@@ -4,7 +4,7 @@
 **Attendees :**         <br>
 * Client: Dr. Benson Honig, Dr. Ana Cristina Siqueira, Javid Nafari, 
 * Team Aquafina: Liyang Wang, Shanghong Shen, Kexin Liu, Weijie Liang, Fang Ye
-* Team BlockchainBoyz 
+* Team BlockchainBoyz <br>
 **Meeting Objective:**  Prototype and project IP issue discussion <br>
 
 ## Meeting Agenda
