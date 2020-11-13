@@ -53,10 +53,15 @@ A list of unlikely changes (and rationale).
 | AC5 | Project Scope | This application is initially designed for communities in Canada, US and Brasil, and is expected to be enlarged for more regions all over the world in the future. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#352-distribution |
 | AC6 | Performance | As the change of user number, we may modify the capacity of this application and use some advanced algorithms with higher efficiency to enhance system performance. These changes are based on the number of users and further software optimization. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#331-performance |
 | AC7 | Cost | The current cost plan is roughly estimated. The amount of required funds is expected to change with different factors, such as possible price raise on renting a server to host the application.  | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#356-cost |
+| AC8 | Verification Methods | As the functional requirement changes, we need to update our verification methods as well. We may also need to replace some current methods with more efficient ones. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#4-verification | 
 
 ### 2.2 Unlikely Changes 
 | ID |  Changes   | Rationale  | Links to SRS  |
 | ---- | ------- | -------------- | ------------------- |
+| UC1 | Developing Tools | We have decided to use React as our developing tool for this project. It is a perfect fit for our front-end design. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#353-maintainability |
+| UC2 | Cost | The cost for this project should be reasonable and less than a thousand dollars, due to tight budget on our client. We need to understand the unchanged maximum boundary of the cost. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#356-cost|
+| UC3 | Software Developers | Our team members are fixed and no more developers is expected to join in this moment. | none |
+| UC4 | Definition of Category | The categories are clearly defined as product/service/competence in this problem set. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope (PUC No.6) |
 ## 3. Concepts
 
 A list of concepts pertaining to your problem domain, and whether these concepts are design-time entities or run-time entities.
