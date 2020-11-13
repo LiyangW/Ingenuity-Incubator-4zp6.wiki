@@ -38,10 +38,20 @@ Table of Contents
 ## 1. Introduction
 
 ## 2. Anticipated and Unlikely Changes
+ A list of anticipated changes (and its rationale).
+      These are the things that might change in the future, either during your implementation, or in some potential future life for your project. Common items here are a) data representation, b) behaviour, c) hardware specifics, d) configuration, e) security requirements. There are, of course, many more categories, the above are just for illustration. The rationale should trace back to the SRS (hopefully with explicit links).
+A list of unlikely changes (and rationale).
+      These are the things that are basically imposed on you externally. They can be in all the same categories as the anticipated changes but, for one reason or another (that you should document), will not change. These are things that you can rely on. The rationale should trace back to the SRS (hopefully with explicit links).
+
 ### 2.1 Anticipated Changes
+| ID |  Changes   | Rationale  | Links to SRS  |
+| ---- | ------- | -------------- | ------------------- |
+| AC1 |  Representation of data | The representation form of relative data on user information, categories, items, purchase history and wallet is expected to change for optimizing the layout of front-end design. For example, it is possible to change the representation of each items for the principle of user experience best practice. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#34-compliance |   
+
 
 ### 2.2 Unlikely Changes
-
+| ID |  Changes   | Rationale  | Links to SRS  |
+| ---- | ------- | -------------- | ------------------- |
 ## 3. Concepts
 
 A list of concepts pertaining to your problem domain, and whether these concepts are design-time entities or run-time entities.
