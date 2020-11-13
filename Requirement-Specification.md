@@ -444,11 +444,9 @@ The transaction records and the Reframery records are needed to show in the webp
 
 ### 3.4 Compliance 
 
-| Quality Req. No. |  Description |
-| -------------- | -------------- |
-| QR13 |The layout should be developed according to **User Experience (UX) best practices** that seek to improve the user experience and optimize conversions, to stimulate the emotional connection. | 
-| QR14 |The layout should follow the standards suggested by **cartilha de Usabilidade do Projeto Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standards Project). | 
-| QR15 | The requirement documentation should follow the IEEE standards **iso-iec-ieee-29148-2011**.| 
+* The layout should be developed according to **User Experience (UX) best practices** that seek to improve the user experience and optimize conversions, to stimulate the emotional connection. | 
+* The layout should follow the standards suggested by **cartilha de Usabilidade do Projeto Padrões Brasil e-Gov (2019)** (the Usability Booklet of the Brasil e-Gov Standards Project). | 
+* The requirement documentation should follow the IEEE standards **iso-iec-ieee-29148-2011**.| 
 
 ### 3.5 Design and Implementation
 
