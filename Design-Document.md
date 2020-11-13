@@ -52,6 +52,8 @@ A list of unlikely changes (and rationale).
 | AC4 | Security Requirements | It is possible for software developers to keep optimizing safety requirements for the application. We may enhance the level of software safety by utilizing more advanced algorithms or principles. For instance, we may introduce the method of using uppercase letters, lowercase letters, special symbols and numbers for strengthening the privacy of actors passwords. The level of security depends on the ongoing changes of client needs. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#332-security |
 | AC5 | Project Scope | This application is initially designed for communities in Canada, US and Brasil, and is expected to be enlarged for more regions all over the world in the future. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#352-distribution |
 | AC6 | Performance | As the change of user number, we may modify the capacity of this application and use some advanced algorithms with higher efficiency to enhance system performance. These changes are based on the number of users and further software optimization. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#331-performance |
+| AC7 | Cost | The current cost plan is roughly estimated. The amount of required funds is expected to change with different factors, such as possible price raise on renting a server to host the application.  | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#356-cost |
+
 ### 2.2 Unlikely Changes 
 | ID |  Changes   | Rationale  | Links to SRS  |
 | ---- | ------- | -------------- | ------------------- |
