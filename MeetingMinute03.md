@@ -1,10 +1,10 @@
 # COMPSCI 4ZP6: Capstone Project Meeting Minutes 03
 **Project Name:**       Ingenuity Incubator <br>
 **Time:**               13/11/2020 12:00pm-1:00pm  <br>
-**Attendees :**         <br>
-* Client: Dr. Benson Honig, Dr. Ana Cristina Siqueira, Javid Nafari, 
-* Team Aquafina: Liyang Wang, Shanghong Shen, Kexin Liu, Weijie Liang, Fang Ye
-* Team BlockchainBoyz <br>
+**Attendees :**         
+ * Client: Dr. Benson Honig, Dr. Ana Cristina Siqueira, Javid Nafari, 
+ * Team Aquafina: Liyang Wang, Shanghong Shen, Kexin Liu, Weijie Liang, Fang Ye
+ * Team BlockchainBoyz <br>
 **Meeting Objective:**  Prototype and project IP issue discussion <br>
 
 ## Meeting Agenda
