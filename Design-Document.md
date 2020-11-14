@@ -127,14 +127,30 @@ The UI component tree of the web application are shown in the following diagram.
 |   UI13   |   |        |
 |   UI14   |   |        |
 |   UI15   |    |        |
-|   UI6   |        |        |
+
      Table 2: Trace Between User Interface Requirements, UI Component, Wireframes   
 ### 4.3 Modules
 
 
 
  Table 3: Trace Between Functional Requirements and Modules
-
+| Functional Requirement| Modules   |
+| ---- | ------- | 
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
+|   FR1   |         |
 
  Table 4: Trace Between Quality Requirements and Modules
 
