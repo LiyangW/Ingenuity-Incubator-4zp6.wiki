@@ -16,19 +16,21 @@ Table of Contents
 =================
 * [Revision History](#revision-history)
 * 1 [Introduction](#1-introduction)
-* 2 [Anticipated and Unlikely Changes](#2-Anticipated-and-Unlikely-Changes)
-  * 2.1 [Anticipated Changes](#21-Anticipated-Changes)
-  * 2.2 [Unlikely Changes](#22-Unlikely-Changes)  
-* 3 [Concepts](#3-Concepts)
-* 4 [Modular Decomposition](#4-Modular-Decomposition)
-	* 4.1 [Architecture Overview](#41-Architecture-Overview)
-	* 4.2 [User Interface Components](#42-User-Interface-Components)
-	* 4.3 [Modules](#43-Modules)
-* 5 [Module Interface Specification](#5-Module-Interface-Specification)
-* 6 [SRS changes](#6-SRS-changes)
-* 7 [Dependency Diagram](#7-Dependency-Diagram)
-* 8 [Significant Design](#8-Significant-Design)
-* 9 [User Interface Specification](#9-User-Interface-Specification)	
+  * 1.1 [Purpose](#21-purpose)
+  * 1.2 [Objective and Content](#22-objective-and-content)  
+* 2 [Anticipated and Unlikely Changes](#2-anticipated-and-unlikely-changes)
+  * 2.1 [Anticipated Changes](#21-anticipated-changes)
+  * 2.2 [Unlikely Changes](#22-unlikely-changes)  
+* 3 [Concepts](#3-concepts)
+* 4 [Modular Decomposition](#4-modular-decomposition)
+	* 4.1 [Architecture Overview](#41-architecture-overview)
+	* 4.2 [User Interface Components](#42-user-interface-components)
+	* 4.3 [Modules](#43-modules)
+* 5 [Module Interface Specification](#5-module-interface-specification)
+* 6 [SRS changes](#6-srs-changes)
+* 7 [Dependency Diagram](#7-dependency-diagram)
+* 8 [Significant Design](#8-significant-design)
+* 9 [User Interface Specification](#9-user-interface-specification)
 
 ## Revision History
 | Version | Date    | Reason For Changes  | 
@@ -36,6 +38,22 @@ Table of Contents
 |    |  | |
 
 ## 1. Introduction
+
+### 1.1 Purpose
+The object of this document is mainly to define the module decomposition and module interface specification of the Reframery Community Currency web application. This document is intended for the instructor and teaching assistances for course 4ZP6,  the client of the project, the team Aquafina and team BlockchainBoyz.
+### 1.2 Objective and Content
+
+To follow the software engineering principles, the first step to design the web application is to identify the anticipated changes and make some design decision(unlikely changes). Based on the changes, We can decompose the system into individual modules. When decomposing the system, each anticipated change should have a separate module to hold the secret and each module should only have one secret considering the high cohesion. On the other hand, information hiding is also essential for the web application development. Thus, each module should provide essential services as a interface for other modules. Based on the above rules, this document details the module decomposition of the web application, UI design and the secret and services each module should provide. 
+
+This document contains the following sections:
+* Section 2 provides the anticipated changes and unlikely changes
+* Section 3 provides the list of concepts pertaining the problem and solution domain
+* Section 4 provides the overview of the software architecture, a list of modules and their secrets and the traceability matrices for tracking the requirements
+* Section 5 provides the detailed interfaces of each module 
+* Section 6 provides the changes that have been made for SRS after designing the web application in details
+* Section 7 provides the use relationship between all modules
+* Section 8 provides a list of significant design in some modules
+* Section 9 provides the detailed UI/UX design at the level of individual pages
 
 ## 2. Anticipated and Unlikely Changes
  A list of anticipated changes (and its rationale).
