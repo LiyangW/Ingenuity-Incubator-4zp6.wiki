@@ -101,13 +101,45 @@ A list of concepts pertaining to your problem domain, and whether these concepts
 
 ## 4. Modular Decomposition
 
+
 ### 4.1 Architecture Overview
+
+? Table 1: Module Hierarchy
 
 ### 4.2 User Interface Components
 The UI component tree of the web application are shown in the following diagram. The detail wireframe of each UI will provided in section 9.
 ![avatar](https://github.com/yef2019/src/blob/master/img/UI_Component_Tree_Diagram.jpg)
 
+| User Interface Requirement| Component   | Wireframe   |
+| ---- | ------- |  ------- |
+|   UI1   |         |        |
+|   UI2   |     |        |
+|   UI3   |      |        |
+|   UI4   |      |        |
+|   UI5   |      |        |
+|   UI6   |    |        |
+|   UI7   |    |        |
+|   UI8   |      |        |
+|   UI9   |    |        |
+|   UI10   |      |        |
+|   UI11   |     |        |
+|   UI12   |     |        |
+|   UI13   |   |        |
+|   UI14   |   |        |
+|   UI15   |    |        |
+|   UI6   |        |        |
+     Table 2: Trace Between User Interface Requirements, UI Component, Wireframes   
 ### 4.3 Modules
+
+
+
+ Table 3: Trace Between Functional Requirements and Modules
+
+
+ Table 4: Trace Between Quality Requirements and Modules
+
+
+Table 5: Trace Between Anticipated Changes and  and Modules
 
 ## 5. Module Interface Specification
 
