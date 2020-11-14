@@ -343,18 +343,17 @@ The application should have the following user interfaces:
 |   UI2   |    A Product page for all users should include the detail information for a item , such as item name, price, address, description.    |
 |   UI3   |    Registration page for new users. The screen should require users to type in their preferred username, password, email, and choose their community and if they registered as administrators. Unregistered users cannot go to the transaction step.    |
 |   UI4   |    A Login page for authenticating users. The screen should accept a user email address and password.     |
-|   UI5   |    A page for user currency account will include username, currency balance.     |
-|   UI6   |    A page for user currency record will include the amount of each currency transaction.     |
-|   UI7   |    A page for user to view the category and the list of items he/she create in the account in different categories, buttons for creating and deleting a category, buttons for create, edit and delete items are required.     |
-|   UI8   |    Pages for creating items and editing items should include category, item name, image, price, inventory, description.     |
-|   UI9   |    User Profile page should display user personal information, such as username, email.The user also can add phone number and address, update the  information, delete the account.     |
-|   UI10   |    A page for transaction records will include a list of purchase records and a list of sale records, they include order number, item details, price names, seller information.     |
-|   UI11   |     A page for a purchase details include order overview information, seller information and item details.     |
-|   UI12   |    A page for a sale details include order overview information, buyer information and item details.     |
-|   UI13   |     A page for buyers' shopping cart will include item name and price of product/service/competence.    |
-|   UI14   |      A payment page for buyers will include the title and price of product/service/competence.   |
-|   UI15   |    After finishing buying, the buyers are expected to access the order page including title and price of product/service/competence, seller's name, and shipping information.     |
-|   UI6   |     Admin pages will include the username and currency amount to be assigned, and the administrator can view requests from users for authorization.      |
+|   UI5   |    A page for user currency account will include currency balance, and currency transaction records.     |
+|   UI6   |    A page for user to view the category and the list of items he/she create in the account in different categories, buttons for creating and deleting a category, buttons for create, edit and delete items are required.     |
+|   UI7   |    Pages for creating items and editing items should include category, item name, image, price, inventory, description.     |
+|   UI8   |    User Profile page should display user personal information, such as username, email.The user also can add phone number and address, update the  information, delete the account.     |
+|   UI9   |    A page for transaction records will include a list of purchase records and a list of sale records, they include order number, item details, price names, seller information.     |
+|   UI10   |     A page for a purchase details include order overview information, seller information and item details.     |
+|   UI11   |    A page for a sale details include order overview information, buyer information and item details.     |
+|   UI12   |     A page for buyers' shopping cart will include item name and price of product/service/competence.    |
+|   UI13   |      A payment page for buyers will include the title and price of product/service/competence.   |
+|   UI14   |    After finishing buying, the buyers are expected to access the order page including title and price of product/service/competence, seller's name, and shipping information.     |
+|   UI5   |     Admin pages will include the username and currency amount to be assigned, and the administrator can view requests from users for authorization.      |
  
 
 
