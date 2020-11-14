@@ -40,10 +40,10 @@ Table of Contents
 ## 1. Introduction
 
 ### 1.1 Purpose
-The object of this document is mainly to define the module decomposition and module interface specification of the Reframery Community Currency web application. This document is intended for the instructor and teaching assistances for course 4ZP6,  the client of the project, the team Aquafina and team BlockchainBoyz.
+The purpose of this document is mainly to define the module decomposition, UI/UX and module interface specification of the Reframery Community Currency web application. This document is intended for the instructor and teaching assistances for course 4ZP6,  the client of the project, the team Aquafina and team BlockchainBoyz.
 ### 1.2 Objective and Content
 
-To follow the software engineering principles, the first step to design the web application is to identify the anticipated changes and make some design decision(unlikely changes). Based on the changes, We can decompose the system into individual modules. When decomposing the system, each anticipated change should have a separate module to hold the secret and each module should only have one secret considering the high cohesion. On the other hand, information hiding is also essential for the web application development. Thus, each module should provide essential services as a interface for other modules. Based on the above rules, this document details the module decomposition of the web application, UI design and the secret and services each module should provide. 
+To follow the software engineering principles, the first step to design the web application is to identify the anticipated changes and make some design decision(unlikely changes). Based on the changes, We can decompose the system into individual modules. When decomposing the system, each anticipated change should have a separate module to hold the secret and each module should only have one secret considering the high cohesion. On the other hand, information hiding is also essential for the web application development. Thus, each module should provide essential services as a interface for other modules. Based on the above rules, this document details the module decomposition of the web application, UI/UX design and the secret and services each module should provide. 
 
 This document contains the following sections:
 * Section 2 provides the anticipated changes and unlikely changes
