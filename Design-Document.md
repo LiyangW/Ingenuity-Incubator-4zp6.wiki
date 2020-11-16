@@ -87,6 +87,9 @@ A list of concepts pertaining to your problem domain, and whether these concepts
       
 | No. |  Concept   | Definition  | Run-time/Design time  | Reference Links  | 
 | ---- | ------- | -------------- | ------------------- |------------------- |
+| C1   |  Information Hiding | |   |  | 
+| C2   |  High Cohesion | |   |  |
+| C3   |  Low Coupling | |   |  |  
 | C1   |  Web Server | |   | https://en.wikipedia.org/wiki/Web_server  |  
 | C2   |  Brower Client | |   |    |  
 | C3   |  SQL | |   |  https://en.wikipedia.org/wiki/SQL  | 
