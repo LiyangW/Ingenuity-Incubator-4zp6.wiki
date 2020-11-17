@@ -135,13 +135,41 @@ The UI component tree of the web application are shown in the following diagram.
 
      Table 2: Trace Between User Interface Requirements, UI Component, Wireframes
 
-### 4.1 Functional Modules
+### 4.2 Functional Modules
 
-| Module                | ID  | Secret                          | Interface | Anticipated Change |
-| --------------------- | --- | ------------------------------- | --------- | ------------------ |
-| User Information Read | M1  | User Information Representation |           |                    |
-| FR2                   |     |                                 |           |                    |
-| FR3                   |     |                                 |           |                    |
+| Module                   | ID  | Secret                                                 | Interface                                             | Anticipated Change |
+| ------------------------ | --- | ------------------------------------------------------ | ----------------------------------------------------- | ------------------ |
+| User Info Read           | M1  | User Info Format & Backend Interface                   | readUserInfo(username)                                | AC1,AC5            |
+| User Info Update         | M2  | User Info Format & Backend Interface                   | updateUserInfo(username,userInfoObject)               | AC1,AC5            |
+| Category Info Read       | M3  | Categories Info Format & Backend Interface             | getCategory(categoryId)                               | AC2,AC5            |
+| Category Info Update     | M4  | Categories Info Format & Backend Interface             | updateCategory(categoryId,categoryInfoObj)            | AC2,AC5            |
+| Category Delete          | M5  | Categories Info Format & Backend Interface             | deleteCategory(categoryId)                            | AC2,AC5            |
+| Category Add             | M6  | Categories Info Format & Backend Interface             | addCategory(categoryInfoObj)                          | AC2,AC5            |
+| Get Categories           | M7  | Categories Info Format & Backend Interface             | getCategories()                                       | AC2,AC5            |
+| Order Info Read          | M8  | Orders Info Format & Backend Interface                 | getOrder(OrderId)                                     | AC3,AC5            |
+| Order Info Update        | M9  | Orders Info Format & Backend Interface                 | updateOrder(OrderId,OrderInfoObj)                     | AC3,AC5            |
+| Order Delete             | M10 | Orders Info Format & Backend Interface                 | deleteOrder(OrderId)                                  | AC3,AC5            |
+| Order Add                | M11 | Orders Info Format & Backend Interface                 | addOrder(OrderInfoObj)                                | AC3,AC5            |
+| Get Orders               | M12 | Orders Info Format & Backend Interface                 | getOrders()                                           | AC3,AC5            |
+| Item Info Read           | M13 | Items Info Format & Backend Interface                  | getItem(ItemId)                                       | AC4,AC5            |
+| Item Info Update         | M14 | Items Info Format & Backend Interface                  | updateItem(ItemId,ItemInfoObj)                        | AC4,AC5            |
+| Item Delete              | M15 | Items Info Format & Backend Interface                  | deleteItem(ItemId)                                    | AC4,AC5            |
+| Item Add                 | M16 | Items Info Format & Backend Interface                  | addItem(ItemInfoObj)                                  | AC4,AC5            |
+| Get Items                | M17 | Items Info Format & Backend Interface                  | getItems()                                            | AC4,AC5            |
+| LogIn                    | M18 | Login Logic & Backend Interface                        | login(userInfoObj)                                    | AC1,AC7,AC5        |
+| User Balance Info        | M19 | Blockchain Interface & Backend Interface               | getBalanceInfo(userId)                                | AC5,AC6            |
+| User Transaction History | M20 | Blockchain Interface & Backend Interface               | GetTransHistory(userId)                               | AC5,AC6            |
+| Transfer Credit          | M21 | Blockchain Interface & Backend Interface               | transferCreditTo(user1Id,user2Id,creditUnit)          | AC5,AC6            |
+| Register User            | M22 | Register Logic & Backend Interface                     | registerUser(userInfoObj)                             | AC1AC5,AC8         |
+| Buyer Purchase           | M23 | Purchase Logic & Order Info Format & Backend Interface | buyerPurchase(buyerId,sellerId,orderId)               | AC3,AC9,AC5        |
+| Seller Purchase          | M24 | Purchase Logic & Order Info Format & Backend Interface | sellerPurchase(buyerId,sellerId,orderId)              | AC3,AC9,AC5        |
+| Give Feedback to Order   | M25 | Feedbackend Info Format& Backend Interface             | addFeedback(buyerId,orderId,sellerId,feedbackInfoObj) | AC10,AC5           |
+| Edit Feedback to Order   | M26 | Feedbackend Info Format& Backend Interface             | editFeedback(feedbackId,feedbackInfoObj)              | AC10,AC5           |
+| Remove Feedback to Order | M27 | Feedbackend Info Format& Backend Interface             | removeFeedback(feedbackId)                            | AC10,AC5           |
+| read Feedback to Order   | M28 | Feedbackend Info Format& Backend Interface             | readFeedback(feedbackId)                              | AC10,AC5           |
+| Get Feedbacks of Item    | M29 | Feedbackend Info Format& Backend Interface             | getFeedbacksItem(itemId)                              | AC10,AC5           |
+| Get Feedbacks of User    | M29 | Feedbackend Info Format& Backend Interface             | getFeedbacksItem(userId)                              | AC10,AC5           |
+
 
 ## 5. Module Interface Specification
 
