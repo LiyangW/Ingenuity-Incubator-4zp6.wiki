@@ -155,6 +155,41 @@ For example, if 'sorting' was an important item in your problem domain, then 'pe
 | Community Add                         | M41 | Community Info attribute & backend api interface                                       | addCommunity(communityInfoObj)                   | CommunityInfoObject         | AC15,AC5           |
 | Get Community                         | M42 | Community Info attribute & backend api interface                                       | getCommunity()                                   | listOf(communityInfoObj)    | AC15,AC5           |
 
+## 5. Traceability Matrix
+
+| FR ID|  Functional Requirement |Module ID  |Module Name   |
+| ---- | ------- | 	
+| FR1 | user registration | M1, M23 |  |
+| FR2 | user Login |  M18 |  |
+| FR3 | user Deletion |  |  |
+| FR4 | user Information update | M2  |  |
+| FR5 | users information query |   |  |
+| FR6 | category creation |  M3, M6 |  |
+| FR7 | category delete|  M5 |  |
+| FR8 | category query |  M7 |  |
+| FR9 | item creation | M13, M16  |  |
+| FR10 | item querying | M17  |  |
+| FR11 | item update | M14 |  |
+| FR12 | item delete | m15 |  |
+| FR13 | item search | M37 |  |
+| FR14 | item purchase |  M8, M9, M10, M11, M12, M20, M22 |  |
+| FR15 | balance querying | M19, M21   |  |
+| FR16 | purchase confirmation |  M24, M25 |  |
+| FR17 | purchase completion |  M26, M27 |  |
+| FR18 | feedbacks submission |  M28, M29, M30, M31 |  |
+| FR19 | feedbacks query |  M32, M33 |  |
+| FR20 | community selection |  M38, M39, M40, M41, M42 |  |
+| FR21 | balance update |  M36 |  |
+| FR22 | user validation | M34   |  |
+| FR23 | Promote user to be admin | M35  |  |
+
+Table 3: Trace Between Functional Requirements and Modules
+
+| Anticipated Changes| Modules   |	
+| ---- | ------- | 	
+|   AC1   |      ?   |	
+Table 4: Trace Between Anticipated Changes and  and Modules	
+
 ## 5. Module Interface Specification
 
 ## 6. SRS changes
