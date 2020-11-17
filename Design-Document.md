@@ -87,20 +87,17 @@ A list of concepts pertaining to your problem domain, and whether these concepts
       
 | No. |  Concept   | Definition  | Run-time/Design time  | Reference Links  | 
 | ---- | ------- | -------------- | ------------------- |------------------- |
-| C1   |  Information Hiding | |   |  | 
-| C2   |  High Cohesion | |   |  |
-| C3   |  Low Coupling | |   |  |  
-| C1   |  Web Server | |   | https://en.wikipedia.org/wiki/Web_server  |  
-| C2   |  Brower Client | |   |    |  
-| C3   |  SQL | |   |  https://en.wikipedia.org/wiki/SQL  | 
-| C4   |  Keyword Searching Algorithm | |   |    |
-| C5   | Sorting Algorithm | |   |    |
-| C6   | Numeriacal Order | |   |    |
-| C7   | Chronological Order  | |   |    |
-| C8   |  Lexicographic Order   | |   |    |
-| C9   | Authentication  | |  Run-time and Design time |   https://docs.microsoft.com/en-us/aspnet/web-api/overview/security/authentication-and-authorization-in-aspnet-web-api |
-| C10   |   | |   |    |
-
+| C1   |  Information Hiding | Encapsulate changeable design decisions as implementation secrets within module implementations, and implementation secrets are hidden to clients and they can by changed if they do not affect the interface. |  Design time |  https://www.sciencedirect.com/topics/computer-science/information-hiding| 
+| C2   |  High Cohesion |  Each module should only have attributes and methods related to the central job that the module focus on|  Design time | https://www.educative.io/edpresso/definition-high-cohesion |
+| C3   |  Low Coupling | Each modlue does not depend on other modlues strongly. Any change within the module will not impact the other modules if the interfaces between them do not change| Design time   | https://en.wikipedia.org/wiki/Coupling_(computer_programming) | 
+| C4   |  Category | The Category in this web application refers product, service, competence currently. More categories or subcategories in each category might be added in future | Design time   |  NA| 
+| C5   | CRUD operation| CRUD is the acronym for the four functions: create, read, update and delete,  which are considered as the basic functionalities of a persistent storage application.   |  Design time | https://en.wikipedia.org/wiki/Create,_read,_update_and_delete |
+| C6   | Search Filter | Search filter is an attribute that the user can refine the search results by some restricted condition   | Design time  | NA   |
+| C7   | Sorting Algorithm | A series of instructions that takes a sequence of object as an input, outputs a sorted sequence. The common sorting algorithms are Merge Sort, Insertion Sort, Bubble Sort, Quicksort, and Heapsort. We should consider the time complexity and space complexity when choose a sorting algorithm for this project. |  Design Time |  https://brilliant.org/wiki/sorting-algorithms/  |
+| C8   | Numeriacal Order | an permutations of a series of items by numbers in  ascending order or descending order| Design Time  | NA   |
+| C9   | Chronological Order  | an permutations of a series of actions according to the time they happened|  Design Time |  NA  |
+| C10   |  Lexicographic Order   | an permutations of a series of symbols or elements according to the alphabetical order of the dictionaries |  Design Time |  https://en.wikipedia.org/wiki/Lexicographic_order  |
+| C11   | Authentication  | The process to verify the identity of a user|  Run-time and Design time |   https://blog.jscrambler.com/authentication-authorization-in-web-apps/ |
 
 ## 4. Modular Decomposition
 
