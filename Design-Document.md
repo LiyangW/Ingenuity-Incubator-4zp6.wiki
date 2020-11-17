@@ -158,7 +158,7 @@ For example, if 'sorting' was an important item in your problem domain, then 'pe
 ## 5. Traceability Matrix
 
 | FR ID|  Functional Requirement |Module ID  |Module Name   |
-| ---- | ------- |  |  |	
+| ---- | ------- | ------- | ------- |	
 | FR1 | user registration | M1, M23 |  |
 | FR2 | user Login |  M18 |  |
 | FR3 | user Deletion |  |  |
