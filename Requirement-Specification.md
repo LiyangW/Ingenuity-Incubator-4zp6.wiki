@@ -382,26 +382,29 @@ The transaction records and the Reframery records are needed to show in the webp
 | FR4 | user Information update | users' information can be updated | updated user information | updated user information | Matching user must exist in the database |
 | FR5 | users information query | users can query their saved information in database | user-id | user information | must be the valid user-id
 | FR6 | category creation | users can create a custom category for knowledge, service, or product | category name, category type | category id | no existing category with the same name exists under the same type|
-| FR7 | category query | users can query their created categories | user-id | list of category information | must be the valid user-id
-| FR8 | item creation | users can create an item for sell under one of the existing categories | Item title, item details, item price, category id | Item id | no existing item with the same title exists in database |
-| FR9 | item querying | users can query the items under their account | user-id | list of item ids | user id must be valid | 
-| FR10 | item update | user can update their items after creation | Item id, updated item information | updated item information | existing item with the input id must exist| 
-| FR11 | item delete | user can delete their items after creation | Item id | none | existing item with the input id must exist| 
-| FR12 | item search | user can query the database with keywords to get back a list of matching items | Searching keywords | list of item information | none | 
-| FR13 | item purchase | users (buyers) can send purchase requests for items | Item id, item quantity | purchase id | users must have sufficient balance in their account before the purchase| 
-| FR14 | balance querying | users can query the existing balance on their account | user-id | balance amount | none |
-| FR15 | purchase confirmation | users (sellers) can confirm purchases made to their selling item and start operation | purchase id | none | none |
-| FR16 | purchase completion | users (buyers) can confirm the purchase is completed | purchase id | none | users (buyers) must have sufficient balance in their wallet | 
-| FR17 | feedbacks submission | users (buyers) can leave a feedback to their completed purchases | purchase id, feedback | none | the purchases must be valid and completed | 
-| FR18 | community selection | upon successful registration, new users must choose a community from designated selections | community id, user id | none | users must not have the community property setup and are valid users | 
+| FR7 | category delete | users can delete a category after creation | category id | none | existing category with the input id must exist |
+| FR8 | category query | users can query their created categories | user-id | list of category information | must be the valid user-id |
+| FR9 | item creation | users can create an item for sell under one of the existing categories | Item title, item details, item price, category id | Item id | no existing item with the same title exists in database |
+| FR10 | item querying | users can query the items under their account | user-id | list of item ids | user id must be valid | 
+| FR11 | item update | user can update their items after creation | Item id, updated item information | updated item information | existing item with the input id must exist| 
+| FR12 | item delete | user can delete their items after creation | Item id | none | existing item with the input id must exist| 
+| FR13 | item search | user can query the database with keywords to get back a list of matching items | Searching keywords | list of item information | none | 
+| FR14 | item purchase | users (buyers) can send purchase requests for items | Item id, item quantity | purchase id | users must have sufficient balance in their account before the purchase| 
+| FR15 | balance querying | users can query the existing balance on their account | user-id | balance amount | none |
+| FR16 | purchase confirmation | users (sellers) can confirm purchases made to their selling item and start operation | purchase id | none | none |
+| FR17 | purchase completion | users (buyers) can confirm the purchase is completed | purchase id | none | users (buyers) must have sufficient balance in their wallet | 
+| FR18 | feedbacks submission | users (buyers) can leave a feedback to their completed purchases | purchase id, feedback | none | the purchases must be valid and completed | 
+| FR19 | feedbacks query | users can query the feedbacks for a specific item or a user | item id or user-id | a list of feedback | user id and item id must be valid | 
+| FR20 | community selection | upon successful registration, new users must choose a community from designated selections | community id, user id | none | users must not have the community property setup and are valid users | 
 
 
 
 #### Admin Facing Functions 
 | Functional Req. No. | Name | Description | Input | Output | Constrains |
 | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
-| FR19 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id|
-| FR20 | user validation | admins can validate new users' registrations | user-id | none | must be unvalidated users | 
+| FR21 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id|
+| FR22 | user validation | admins can validate new users' registrations | user-id | none | must be unvalidated users | 
+| FR23 |  Promote user to be admin  |admins can give a user the permission to be an administrator | user-id | update user information | must be a valid user |  
 
 
 
