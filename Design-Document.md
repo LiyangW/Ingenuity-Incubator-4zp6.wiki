@@ -139,23 +139,23 @@ The following table shows the meaningful concepts in this document and their def
 
 ## 4. Modular Decomposition
 
-| Module            | ID  | Secret                                                                                      | Interface                                                                                                                                                                                    | Anticipated Change |
-| ----------------- | --- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| User              | M1  | User info attribute implementation & Database Interaction                                   | readUserInfo(username),updateUserInfo(username,userInfoObject),addUser(userInfoObj),deleteUser(userId)                                                                                       | AC1                |
-| Category          | M2  | Category info attribute implementation & Database Interaction                               | getCategory(categoryId),updateCategory(categoryId,categoryInfoObj),deleteCategory(categoryId),addCategory(categoryInfoObj),getCategories()                                                   | AC2                |
-| Order             | M4  | Orders Info attribute implementation & Database Interaction                                 | getOrder(OrderId),updateOrder(OrderId,OrderInfoObj),deleteOrder(OrderId),addOrder(OrderInfoObj),getOrdersOfUser(userId)                                                                      | AC3                |
-| Item              | M5  | Items Info attribute implementation & Database Interaction                                  | getItem(ItemId),updateItem(ItemId,ItemInfoObj),deleteItem(ItemId) ,addItem(ItemInfoObj),getItems()                                                                                           | AC4                |
-| Transaction       | M6  | Transactions Info attribute implementation & Database Interaction                           | getTransaction(TransactionId),addTransaction(TransactionInfoObj),getTransactionsForUser(userId)                                                                                              | AC7                |
-| Wallet            | M7  | Transaction Module Interaction & Blockchain Module Interaction                              | getBalanceInfo(userId),getAccountHistory(userId), transferCreditTo(senderId,receiverId,creditUnit)                                                                                           | AC8                |
-| LogIn             | M8  | Login Authentication Logic & User Module Interaction                                        | login(loginParams)                                                                                                                                                                           | AC9                |
-| User SignUp       | M9  | User SignUp Required Info & Registration Logic & User Module Interaction                    | registerUser(signUpParams)                                                                                                                                                                   | AC10               |
-| Purchase          | M10 | Purchasing Logic & Order Module Interaction & Database Interaction                          | buyerRequireOrder(buyerId,sellerId,itemId),sellerReceiveOrder(sellerId,orderId),sellerCompleteOrder(sellerId,orderId),buyerCompleteOrder(buyerId,orderId)                                    | AC11               |
-| Feedback          | M11 | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction | addFeedback(buyerId,orderId,feedbackInfoObj),editFeedback(feedbackId,feedbackInfoObj),removeFeedback(feedbackId),readFeedback(feedbackId),getFeedbacksItem(itemId), getFeedbacksUser(userId) | AC12               |
-| Admin             | M12 | User Validation and Promotion Logic & User Module Interaction & Wallet Client Interaction   | validateUser(userId),promoteUserToAdmin(userId),adjustUserBalance(numberOfCredit)                                                                                                            | AC13,AC14          |
-| Search            | M13 | Search algorithm and data structure & Database Interaction & Item Module Interaction        | search(keyword)                                                                                                                                                                              | AC15               |
-| Community         | M14 | Community info attribute implementation & Database Interaction                              | getCommunity(communityId),updateCommunity(communityId,communityInfoObj),deleteCommunity(communityId),addCommunity(communityInfoObj), getCommunities()                                        | AC16               |
-| Backend Client    | M15 | Backend API Endpoint & authentication protocol                                              | M1-M14 will have coresponding backend client interface in the both frontend and backend side                                                                                                 | AC5                |
-| Blockchain Client | M16 | Blockchain API Endpoints & Authentication protocols                                         | getUserWalletInfo(userId), creditTransfer(user1Id,user2Id,creditUnit), accountCreditAdjust(userId,creditUnit)                                                                                | AC6                |
+| Module            | ID  | Secret                                                                                      | Interface                                                                                                                                                                                      | Anticipated Change |
+| ----------------- | --- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
+| User              | M1  | User info attribute implementation & Database Interaction                                   | readUserInfo(userID),updateUserInfo(userID,userInfoObject),addUser(userInfoObj),deleteUser(userId)                                                                                             | AC1                |
+| Category          | M2  | Category info attribute implementation & Database Interaction                               | readCategory(categoryId),updateCategory(categoryId,categoryInfoObj),deleteCategory(categoryId),addCategory(categoryInfoObj),readCategories()                                                   | AC2                |
+| Order             | M4  | Orders Info attribute implementation & Database Interaction                                 | readOrder(OrderId),updateOrder(OrderId,OrderInfoObj),deleteOrder(OrderId),addOrder(OrderInfoObj),readOrdersOfUser(userId)                                                                      | AC3                |
+| Item              | M5  | Items Info attribute implementation & Database Interaction                                  | readItem(ItemId),updateItem(ItemId,ItemInfoObj),deleteItem(ItemId) ,addItem(ItemInfoObj),readItems()                                                                                           | AC4                |
+| Transaction       | M6  | Transactions Info attribute implementation & Database Interaction                           | readTransaction(TransactionId),addTransaction(TransactionInfoObj),readTransactionsForUser(userId)                                                                                              | AC7                |
+| Wallet            | M7  | Transaction Module Interaction & Blockchain Module Interaction                              | readBalanceInfo(userId),readAccountHistory(userId), transferCreditTo(senderId,receiverId,creditUnit)                                                                                           | AC8                |
+| LogIn             | M8  | Login Authentication Logic & User Module Interaction                                        | login(loginParams)                                                                                                                                                                             | AC9                |
+| User SignUp       | M9  | User SignUp Required Info & Registration Logic & User Module Interaction                    | registerUser(signUpParams)                                                                                                                                                                     | AC10               |
+| Purchase          | M10 | Purchasing Logic & Order Module Interaction & Database Interaction                          | buyerRequireOrder(buyerId,sellerId,itemId),sellerReceiveOrder(sellerId,orderId),sellerCompleteOrder(sellerId,orderId),buyerCompleteOrder(buyerId,orderId)                                      | AC11               |
+| Feedback          | M11 | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction | addFeedback(buyerId,orderId,feedbackInfoObj),editFeedback(feedbackId,feedbackInfoObj),removeFeedback(feedbackId),readFeedback(feedbackId),readFeedbacksItem(itemId), readFeedbacksUser(userId) | AC12               |
+| Admin             | M12 | User Validation and Promotion Logic & User Module Interaction & Wallet Client Interaction   | validateUser(userId),promoteUserToAdmin(userId),adjustUserBalance(numberOfCredit)                                                                                                              | AC13,AC14          |
+| Search            | M13 | Search algorithm and data structure & Database Interaction & Item Module Interaction        | search(keyword)                                                                                                                                                                                | AC15               |
+| Community         | M14 | Community info attribute implementation & Database Interaction                              | readCommunity(communityId),updateCommunity(communityId,communityInfoObj),deleteCommunity(communityId),addCommunity(communityInfoObj), readCommunities()                                        | AC16               |
+| Backend Client    | M15 | Backend API Endpoint & authentication protocol                                              | M1-M14 will have coresponding backend client interface in the both frontend and backend side                                                                                                   | AC5                |
+| Blockchain Client | M16 | Blockchain API Endpoints & Authentication protocols                                         | readUserWalletInfo(userId), creditTransfer(user1Id,user2Id,creditUnit), accountCreditAdjust(userId,creditUnit)                                                                                 | AC6                |
 
 ## 5. Traceability Matrix
 
@@ -264,6 +264,36 @@ A list of changes have been made based on the feedback for requirements and the 
 ## 7. Dependency Diagram
 
 ## 8. Significant Design
+
+### 8.1 Architectural Design
+
+---
+
+As previously mentioned, this project will consist of multiple applications instead of a single monolithic application. It will have a web-frontend application, web-backend application and a blockchain application. It is designed to adapt Microservice architecture, for the benefits of easier development, increased resilience, improved scalability and rapid deployment. We will be using Docker to containerize our services and docker-compose to orchestrate the containers. The service will be running on the cloud with both the staging and production servers to enable better testing and debugging.
+
+### 8.2 Modules Design
+
+---
+
+#### **Blockchain Module**
+
+These are the core modules of the project. The modules exist in the Backend part of our project. The main functionality for it is to communicate with the Blockchain currency core from BlockchainBoyz. The major invariant consists of authentication tokens used to communicate with the Blockchain via API.
+
+One of the most important parts is the security components that make sure the connections are secured and encrypted. Also, despite the inevitable occasional disrupted internet connections and service crash., we need to design the HTTP client components to be able to keep the credit transactions operations consistent on both the backend side and blockchain side.
+
+For the implementation of the security part, HTTPS/TLS will be utilized at all times. We will also use OAuth to improve authentication ability. Hasing of all the tokens and secrets will take place before initiating any connections. We will append a timestamp on each request and restricted the server so that it will only take requests within valid time.
+
+For data consistency, we will adapt event-driven architecture while designing our blockchain module. Any credit-related operations will be treated as an atomic event to keep the credit data consistent.
+
+#### **Search Module**
+
+The search module is another module that is worth talking about. We need to provide users with a search function for them to search for existing items using keywords. Achieving that from the ground up is itself a major project so we must take the help from other open-source projects. We plan to implement Elastic Search into our backend while utilizing MongoDB for JSON data storage.
+
+#### **Backend Client Module**
+
+We expect that as the number of users increasing, the data interaction between the frontend and the backend is likely to increase at a rapid speed. Improperly designed backend client module in the frontend part and the API endpoints in the backend part are likely to be a performance pit. Thus we will utilize GraphQL as our API protocol for the benefit of reduced unnecessary data transmission and better responding time.
+
+The major invariants in the module will be the access token that authenticates the call, existing in the frontend client.
 
 ## 9. User Interface Specification
 
