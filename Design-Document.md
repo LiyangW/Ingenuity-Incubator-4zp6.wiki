@@ -197,17 +197,17 @@ Table 3: Trace Between Functional Requirements and Modules
 Table 4: Trace Between Anticipated Changes and and Modules
 
 ## 7. Module Interface Specification
-## User Module
-## Module
+### 7.1 MIS for User Module
+#### Module
 User
-## Uses
+#### Uses
 None
-## Syntax
-### Exported Constants
+#### Syntax
+##### Exported Constants
 None
-### Exported Types
+##### Exported Types
 userInfoObj = tuple of (userid: string, user_name: string)
-### Exported Access Programs
+##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
 |readUserInfo|string |userInfoObj|user_not_exist|
@@ -215,12 +215,12 @@ userInfoObj = tuple of (userid: string, user_name: string)
 |updateUserInfo|string, userInfoObj | | user_not_exist |
 |deleteUserInfo|string||user_not_exsit|
 
-## Semantics
-### State Variables
+#### Semantics
+##### State Variables
 S: set of userInfoObject
-### State Invariants
+##### State Invariants
 None
-### Access Routine Semantics
+##### Access Routine Semantics
 readUserInfo(userid):
 - output: out := obj such that (∃obj: S | (obj.userid == userid) )
 - exception: exc := (userid ∉ S => user_not_exist)
@@ -239,21 +239,21 @@ deleteUserInfo(userid)：
 - transition: (userid ∈ S => S = (𝑆-readUserIndo(userid))  
 - output: out := none
 - exception: exc := (userid ∉ S => user_not_exist)
-## Assumptions
+#### Assumptions
 None
 
-## Category Module
-## Module
+### 7.2 MIS for Category Module
+#### Module
 Category
-## Uses
+#### Uses
 None
-## Syntax
-### Exported Constants
+#### Syntax
+##### Exported Constants
 None
-### Exported Types
+##### Exported Types
 categoryInfoObj = tuple of (category_id: string, category_name: string)
 S = set of categoryInfoObj
-### Exported Access Programs
+##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
 |getCategory|string |categoryInfoObj|category_not_exist|
@@ -262,12 +262,12 @@ S = set of categoryInfoObj
 |addCategory|categoryInfoObj||ValueError|
 |getCategories||set of categoryInfoObj||
 
-## Semantics
-### State Variables
+#### Semantics
+##### State Variables
 S: set of categoryInfoObj
-### State Invariants
+##### State Invariants
 None
-### Access Routine Semantics
+##### Access Routine Semantics
 getCategory(categoryId):
 - output: out := obj such that (∃obj: S | (obj.category_id == categoryId) )
 - exception: exc := (categoryId ∉ S => category_not_exist)
@@ -293,22 +293,22 @@ getCategories():
 
 
 
-## Assumptions
+#### Assumptions
 None
 
 
-## Order Module
-## Module
+### 7.3 MIS for Order Module
+#### Module
 Order
-## Uses
-
-## Syntax
-### Exported Constants
+#### Uses
 None
-### Exported Types
-orderInfoObj = tuple of (order_id: string, user_id: string, product_id: string, quantity: ℤ, transaction_time: Date, status: {paid, shipped, delivered, returned, cancelled, refunded})
+#### Syntax
+##### Exported Constants
+None
+##### Exported Types
+orderInfoObj = tuple of (order_id: string, user_id: string, item_id: string, quantity: ℤ, transaction_time: Date, status: {paid, shipped, delivered, returned, cancelled, refunded})
 S = set of orderInfoObj
-### Exported Access Programs
+##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
 |readOrder|string |orderInfoObj|order_not_exist|
@@ -317,12 +317,12 @@ S = set of orderInfoObj
 |addOrder|orderInfoObj||ValueError|
 |readOrdersOfUser(userId)||set of orderInfoObj||
 
-## Semantics
+#### Semantics
 ### State Variables
 S: set of orderInfoObj
-### State Invariants
+##### State Invariants
 None
-### Access Routine Semantics
+##### Access Routine Semantics
 readOrder(orderID):
 - output: out := obj such that (∃obj: S | (obj.order_id == orderID) )
 - exception: exc := (orderID ∉ S => order_not_exist)
@@ -347,8 +347,71 @@ readOrdersOfUser(userId):
 - exception: exc := none
 
 
-## Assumptions
+#### Assumptions
 None
+
+
+### 7.4 MIS for Item Module
+#### Module
+Item
+#### Uses
+None
+#### Syntax
+##### Exported Constants
+None
+##### Exported Types
+itemInfoObj = tuple of (item_id: string, stock_num: ℕ)
+S = set of itemInfoObj
+##### Exported Access Programs
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+|readItem|string |itemInfoObj|item_not_exist|
+|updateItem| string, itemInfoObj| |item_not_exist |
+|deleteItem|string | | item_not_exist |
+|addItem|itemInfoObj||ValueError|
+|readItems()||set of itemInfoObj||
+
+#### Semantics
+##### State Variables
+S: set of orderInfoObj
+##### State Invariants
+None
+##### Access Routine Semantics
+readItem(itemID):
+- output: out := obj such that (∃obj: S | (obj.item_id == itemID) )
+- exception: exc := (itemID ∉ S => item_not_exist)
+
+updateItem(itemID, itemInfoObj)：
+- transition: obj = itemInfoObj where (∃obj: S | (obj.item_id == itemID) )
+- output: out := none
+- exception: exc := (itemID ∉ S => item_not_exist)
+
+deleteItem(itemID)：
+- transition: (itemID ∈ S => S = (𝑆 - readItem(itemID))  
+- output: out := none
+- exception: exc := (itemID ∉ S => item_not_exist)
+
+addItem(itemInfoObj):
+- transition: S = S ∪ {itemInfoObj} 
+- output: out := none
+- exception: exc := invalid format of item object => ValueError
+
+readItems():
+- output: out := S
+- exception: exc := none
+
+
+#### Assumptions
+None
+
+
+
+
+
+
+
+
+
 
 
 
