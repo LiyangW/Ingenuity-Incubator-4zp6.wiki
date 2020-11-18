@@ -194,7 +194,6 @@ Table 3: Trace Between Functional Requirements and Modules
 Table 4: Trace Between Anticipated Changes and and Modules
 
 ## 5. Module Interface Specification
-
 ## User Module
 ## Module
 User
@@ -204,7 +203,7 @@ None
 ### Exported Constants
 None
 ### Exported Types
-userInfoObj: tuple of (userid: string, user_name: string)
+userInfoObj = tuple of (userid: string, user_name: string)
 ### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
@@ -220,7 +219,7 @@ S: set of userInfoObject
 None
 ### Access Routine Semantics
 readUserInfo(userid):
-- output: out := (userid ∈ S => userInfoObj) 
+- output: out := obj such that (∃obj: S | (obj.userid == userid) )
 - exception: exc := (userid ∉ S => user_not_exist)
 
 addUserInfo(userInfoObj):
@@ -229,7 +228,7 @@ addUserInfo(userInfoObj):
 - exception: exc := invalid format of user object => ValueError
 
 updateUserInfo(userid, userInfoObj)：
-- transition: (userid ∈ S => readUserInfo(userid).userid = userInfoObj.userid && readUserInfo(userid).username = userInfoObj.username) 
+- transition: obj =  userInfoObj where (∃obj: S | (obj.userid == userid) )
 - output: out := none
 - exception: exc := (userid ∉ S => user_not_exist)
 
@@ -249,15 +248,15 @@ None
 ### Exported Constants
 None
 ### Exported Types
-categoryInfoObj: tuple of (category_id: string, category_name: string)
-S: set of categoryInfoObj
+categoryInfoObj = tuple of (category_id: string, category_name: string)
+S = set of categoryInfoObj
 ### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
 |getCategory|string |categoryInfoObj|category_not_exist|
 |updateCategory| string, categoryInfoObj| |category_not_exist |
 |deleteCategory|string | | category_not_exist |
-|addCategory|categoryInfoObj|||
+|addCategory|categoryInfoObj||ValueError|
 |getCategories||set of categoryInfoObj||
 
 ## Semantics
@@ -267,11 +266,11 @@ S: set of categoryInfoObj
 None
 ### Access Routine Semantics
 getCategory(categoryId):
-- output: out := (categoryId ∈ S => categoryInfoObj) 
+- output: out := obj such that (∃obj: S | (obj.category_id == categoryId) )
 - exception: exc := (categoryId ∉ S => category_not_exist)
 
 updateCategory(categoryId, categoryInfoObj)：
-- transition: (categoryId ∈ S => getCategory(categoryId).category_id = categoryInfoObj.category_id && getCategory(categoryId).category_name = categoryInfoObj.category_name) 
+- transition: obj = categoryInfoObj where (∃obj: S | (obj.category_id == categoryId) )
 - output: out := none
 - exception: exc := (categoryId ∉ S => category_not_exist)
 
@@ -295,15 +294,69 @@ getCategories():
 None
 
 
+## Order Module
+## Module
+Order
+## Uses
+
+## Syntax
+### Exported Constants
+None
+### Exported Types
+orderInfoObj = tuple of (order_id: string, user_id: string, product_id: string, quantity: ℤ, transaction_time: Date, status: {paid, shipped, delivered, returned, cancelled, refunded})
+S = set of orderInfoObj
+### Exported Access Programs
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+|readOrder|string |orderInfoObj|order_not_exist|
+|updateOrder| string, orderInfoObj| |order_not_exist |
+|deleteOrder|string | | order_not_exist |
+|addOrder|orderInfoObj||ValueError|
+|readOrdersOfUser(userId)||set of orderInfoObj||
+
+## Semantics
+### State Variables
+S: set of orderInfoObj
+### State Invariants
+None
+### Access Routine Semantics
+readOrder(orderID):
+- output: out := obj such that (∃obj: S | (obj.order_id == orderID) )
+- exception: exc := (orderID ∉ S => order_not_exist)
+
+updateOrder(orderID, orderInfoObj)：
+- transition: obj = orderInfoObj where (∃obj: S | (obj.order_id == orderID) )
+- output: out := none
+- exception: exc := (orderID ∉ S => order_not_exist)
+
+deleteOrder(orderID)：
+- transition: (orderID ∈ S => S = (𝑆 - readOrder(orderID))  
+- output: out := none
+- exception: exc := (orderID ∉ S => order_not_exist)
+
+addOrder(orderInfoObj):
+- transition: S = S ∪ {orderInfoObj} 
+- output: out := none
+- exception: exc := invalid format of order object => ValueError
+
+readOrdersOfUser(userId):
+- output: out := S such that (∀obj: S | (obj.user_id == userId) ) 
+- exception: exc := none
+
+
+## Assumptions
+None
+
+
 
 
 ## 6. SRS changes
 
-A list of changes have been made based on the feedback for requirements and the above design details in this document, and the detail changes and the links are shown in the following table.
+A list of changes has been made based on the feedback for requirements and the above design details in this document, and the detail changes and the links are shown in the following table.
 
 | No. | Changes                                                                                                                                                                                                                                                                                                                                                                              | Reasons                                                 | Links to SRS                                                                                                                                           | SRS Commits                                                                                                                                                  |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 1   | Update Use Case Diagram                                                                                                                                                                                                                                                                                                                                                              | Adding more functionalities for adminitrators and users | [1.3 Product Scope: Use Case Diagram](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope)             | [update use case diagram(5552581)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)                              |
+| 1   | Update Use Case Diagram                                                                                                                                                                                                                                                                                                                                                              | Adding more functionalities for administrators and users | [1.3 Product Scope: Use Case Diagram](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope)             | [update use case diagram(5552581)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)                              |
 | 2   | Update Use Case - User Management                                                                                                                                                                                                                                                                                                                                                    | Adding more functionality for administrators            | [1.3 Product Scope: PUC No. 5](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope)                    | [add more functionalities for administrator and users(e3a8ab8)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history) |
 | 3   | Update Use Case - Query Item/Currency Balance /Transaction History                                                                                                                                                                                                                                                                                                                   | Adding more functionality for users                     | [1.3 Product Scope: PUC No. 11](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope)                   | [add more functionalities for administrator and users(e3a8ab8)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history) |
 | 4   | Update Stakeholders                                                                                                                                                                                                                                                                                                                                                                  | Adding the administrator as a stakeholder               | [2.4 Stakeholders](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#24-stakeholders)                                 | [add administrator as a stakeholder(81af0d3)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)                   |
