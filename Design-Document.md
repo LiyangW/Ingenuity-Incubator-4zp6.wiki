@@ -196,72 +196,106 @@ Table 4: Trace Between Anticipated Changes and and Modules
 ## 5. Module Interface Specification
 
 ## User Module
-
 ## Module
-
 User
-
 ## Uses
-
 None
-
 ## Syntax
-
 ### Exported Constants
-
 None
-
 ### Exported Types
-
 userInfoObj: tuple of (userid: string, user_name: string)
-
 ### Exported Access Programs
-
-| Routine Name   | In                  | Out         | Exceptions     |
-| -------------- | ------------------- | ----------- | -------------- |
-| readUserInfo   | string              | userInfoObj | user_not_exist |
-| addUserInfo    | userInfoObj         |             | FileError      |
-| updateUserInfo | string, userInfoObj |             | user_not_exist |
-| deleteUserInfo | string              |             | user_not_exsit |
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+|readUserInfo|string |userInfoObj|user_not_exist|
+|addUserInfo| userInfoObj| |FileError |
+|updateUserInfo|string, userInfoObj | | user_not_exist |
+|deleteUserInfo|string||user_not_exsit|
 
 ## Semantics
-
 ### State Variables
-
 S: set of userInfoObject
-
 ### State Invariants
-
 None
-
 ### Access Routine Semantics
-
 readUserInfo(userid):
-
-- output: out := (userid ∈ S => userInfoObj)
+- output: out := (userid ∈ S => userInfoObj) 
 - exception: exc := (userid ∉ S => user_not_exist)
 
 addUserInfo(userInfoObj):
-
-- transition: S = S ∪ {userInfoObj}
+- transition: S = S ∪ {userInfoObj} 
 - output: out := none
-- exception: exc := json file name error or invalid format of user info => FileError
+- exception: exc := invalid format of user object => ValueError
 
 updateUserInfo(userid, userInfoObj)：
-
-- transition: (userid ∈ S => S.userid = userInfoObj.userid && S.username = userInfoObj.username)
+- transition: (userid ∈ S => readUserInfo(userid).userid = userInfoObj.userid && readUserInfo(userid).username = userInfoObj.username) 
 - output: out := none
 - exception: exc := (userid ∉ S => user_not_exist)
 
 deleteUserInfo(userid)：
-
-- transition: (userid ∈ S => S = (𝑆-readUserIndo(userid))
+- transition: (userid ∈ S => S = (𝑆-readUserIndo(userid))  
 - output: out := none
 - exception: exc := (userid ∉ S => user_not_exist)
+## Assumptions
+None
+
+## Category Module
+## Module
+Category
+## Uses
+None
+## Syntax
+### Exported Constants
+None
+### Exported Types
+categoryInfoObj: tuple of (category_id: string, category_name: string)
+S: set of categoryInfoObj
+### Exported Access Programs
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+|getCategory|string |categoryInfoObj|category_not_exist|
+|updateCategory| string, categoryInfoObj| |category_not_exist |
+|deleteCategory|string | | category_not_exist |
+|addCategory|categoryInfoObj|||
+|getCategories||set of categoryInfoObj||
+
+## Semantics
+### State Variables
+S: set of categoryInfoObj
+### State Invariants
+None
+### Access Routine Semantics
+getCategory(categoryId):
+- output: out := (categoryId ∈ S => categoryInfoObj) 
+- exception: exc := (categoryId ∉ S => category_not_exist)
+
+updateCategory(categoryId, categoryInfoObj)：
+- transition: (categoryId ∈ S => getCategory(categoryId).category_id = categoryInfoObj.category_id && getCategory(categoryId).category_name = categoryInfoObj.category_name) 
+- output: out := none
+- exception: exc := (categoryId ∉ S => category_not_exist)
+
+deleteCategory(categoryId)：
+- transition: (categoryId ∈ S => S = (𝑆-getCategory(categoryId))  
+- output: out := none
+- exception: exc := (categoryId ∉ S => category_not_exist)
+
+addCategory(categoryInfoObj):
+- transition: S = S ∪ {categoryInfoObj} 
+- output: out := none
+- exception: exc := invalid format of category object => ValueError
+
+getCategories():
+- output: out := S
+- exception: exc := none
+
+
 
 ## Assumptions
-
 None
+
+
+
 
 ## 6. SRS changes
 
