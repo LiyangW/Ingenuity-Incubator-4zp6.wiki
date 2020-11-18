@@ -457,7 +457,7 @@ Transaction
 ##### Exported Constants
 None
 ##### Exported Types
-
+None
 
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
@@ -488,6 +488,36 @@ obj.balance = obj.balance - creditUnit  where (∃obj: S | (obj.user_id == sende
 obj.balance = obj.balance + creditUnit  where (∃obj: S | (obj.user_id == receiverId) )
 - exception: exc := ((senderId ∉ S ⋁ receiverId ∉ S) => user_not_found)
 
+
+#### Assumptions
+None
+
+
+### 7.7 MIS for Login Module
+#### Module
+Login
+#### Uses
+None
+#### Syntax
+##### Exported Constants
+None
+##### Exported Types
+None
+
+##### Exported Access Programs
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+|login|TODO ||login_failed|
+
+#### Semantics
+##### State Variables
+
+##### State Invariants
+None
+##### Access Routine Semantics
+login(loginParams):
+- transition:
+- exception: 
 
 #### Assumptions
 None
