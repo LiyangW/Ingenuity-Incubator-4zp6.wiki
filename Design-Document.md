@@ -214,7 +214,7 @@ Table 4: Trace Between Anticipated Changes and  and Modules
 
 A list of changes have been made based on the feedback for requirements and the above design details in this document, and the detail changes and the links are shown in the following table.  
 
-| No. |  Changes   | Reasons  | Links to SRS | commits |
+| No. |  Changes   | Reasons  | Links to SRS | SRS Commits |
 | ---- | ------- | -------------- | ------------------- |------------------- |
 | 1   | Update Use Case Diagram |  Adding more functionalities for adminitrators and users  |  [1.3 Product Scope: Use Case Diagram](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope)  |  [update use case diagram(5552581)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)  |
 | 2   |  Update Use Case - User Management    | Adding more functionality for administrators | [1.3 Product Scope: PUC No. 5](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope) |    [add more functionalities for administrator and users(e3a8ab8)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)  |
