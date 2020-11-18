@@ -85,10 +85,15 @@ This document contains the following sections:
 
 | ID  | Changes                | Rationale                                                                                                                                                                             | Links to SRS                                                                                                   |
 | --- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-| UC1 | Developing Tools       | We have decided to use React as our developing tool for this project. It is a perfect fit for our front-end design.                                                                   | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#353-maintainability         |
+| UC1 | Developing Tools       | We have decided to use React as our developing tool for this project. It is a perfect fit for our front-end design. And we also decided to use DJANGO for our back-end design and Postgresql for database.                                                                   | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#353-maintainability         |
 | UC2 | Cost                   | The cost for this project should be reasonable and less than a thousand dollars, due to tight budget on our client. We need to understand the unchanged maximum boundary of the cost. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#356-cost                    |
 | UC3 | Software Developers    | Our team members are fixed and no more developers is expected to join in this moment.                                                                                                 | none                                                                                                           |
-| UC4 | Definition of Category | The categories are clearly defined as product/service/competence in this problem set.                                                                                                 | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope (PUC No.6) |
+| UC4 | Project Form | We are sure that our software is in the form of web app.                                                                                                | NA |
+| UC5 | Project Goal | The project goal is to introduce blockchain currency for transactions within specific communities in Canada, US and Brazil.
+| https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#12-product-scope |
+| UC6 | Input/Output Device | Input: Keyboard; Output: Screen |
+| NA |
+
 
 ## 3. Concepts
 
