@@ -194,9 +194,10 @@ Table 3: Trace Between Functional Requirements and Modules
 | ------------------- | ------- |
 | AC1                 | ?       |
 
-Table 4: Trace Between Anticipated Changes and and Modules
+Table 4: Trace Between Anticipated Changes and Modules
 
 ## 7. Module Interface Specification
+
 ### 7.1 MIS for User Module
 #### Module
 User
@@ -210,9 +211,9 @@ userInfoObj = tuple of (userid: string, user_name: string)
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-|readUserInfo|string |userInfoObj|user_not_exist|
+|readUserInfo|string |userInfoObj|user_not_found|
 |addUserInfo| userInfoObj| |FileError |
-|updateUserInfo|string, userInfoObj | | user_not_exist |
+|updateUserInfo|string, userInfoObj | | user_not_found |
 |deleteUserInfo|string||user_not_exsit|
 
 #### Semantics
@@ -223,7 +224,7 @@ None
 ##### Access Routine Semantics
 readUserInfo(userid):
 - output: out := obj such that (∃obj: S | (obj.userid == userid) )
-- exception: exc := (userid ∉ S => user_not_exist)
+- exception: exc := (userid ∉ S => user_not_found)
 
 addUserInfo(userInfoObj):
 - transition: S = S ∪ {userInfoObj} 
@@ -233,12 +234,12 @@ addUserInfo(userInfoObj):
 updateUserInfo(userid, userInfoObj)：
 - transition: obj =  userInfoObj where (∃obj: S | (obj.userid == userid) )
 - output: out := none
-- exception: exc := (userid ∉ S => user_not_exist)
+- exception: exc := (userid ∉ S => user_not_found)
 
 deleteUserInfo(userid)：
 - transition: (userid ∈ S => S = (𝑆-readUserIndo(userid))  
 - output: out := none
-- exception: exc := (userid ∉ S => user_not_exist)
+- exception: exc := (userid ∉ S => user_not_found)
 #### Assumptions
 None
 
@@ -256,9 +257,9 @@ S = set of categoryInfoObj
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-|getCategory|string |categoryInfoObj|category_not_exist|
-|updateCategory| string, categoryInfoObj| |category_not_exist |
-|deleteCategory|string | | category_not_exist |
+|getCategory|string |categoryInfoObj|category_not_found|
+|updateCategory| string, categoryInfoObj| |category_not_found |
+|deleteCategory|string | | category_not_found |
 |addCategory|categoryInfoObj||ValueError|
 |getCategories||set of categoryInfoObj||
 
@@ -270,17 +271,17 @@ None
 ##### Access Routine Semantics
 getCategory(categoryId):
 - output: out := obj such that (∃obj: S | (obj.category_id == categoryId) )
-- exception: exc := (categoryId ∉ S => category_not_exist)
+- exception: exc := (categoryId ∉ S => category_not_found)
 
 updateCategory(categoryId, categoryInfoObj)：
 - transition: obj = categoryInfoObj where (∃obj: S | (obj.category_id == categoryId) )
 - output: out := none
-- exception: exc := (categoryId ∉ S => category_not_exist)
+- exception: exc := (categoryId ∉ S => category_not_found)
 
 deleteCategory(categoryId)：
 - transition: (categoryId ∈ S => S = (𝑆-getCategory(categoryId))  
 - output: out := none
-- exception: exc := (categoryId ∉ S => category_not_exist)
+- exception: exc := (categoryId ∉ S => category_not_found)
 
 addCategory(categoryInfoObj):
 - transition: S = S ∪ {categoryInfoObj} 
@@ -311,11 +312,11 @@ S = set of orderInfoObj
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-|readOrder|string |orderInfoObj|order_not_exist|
-|updateOrder| string, orderInfoObj| |order_not_exist |
-|deleteOrder|string | | order_not_exist |
+|readOrder|string |orderInfoObj|order_not_found|
+|updateOrder| string, orderInfoObj| |order_not_found |
+|deleteOrder|string | | order_not_found |
 |addOrder|orderInfoObj||ValueError|
-|readOrdersOfUser(userId)||set of orderInfoObj||
+|readOrdersOfUser(userId)||set of orderInfoObj|user_not_found|
 
 #### Semantics
 ### State Variables
@@ -325,17 +326,17 @@ None
 ##### Access Routine Semantics
 readOrder(orderID):
 - output: out := obj such that (∃obj: S | (obj.order_id == orderID) )
-- exception: exc := (orderID ∉ S => order_not_exist)
+- exception: exc := (orderID ∉ S => order_not_found)
 
 updateOrder(orderID, orderInfoObj)：
 - transition: obj = orderInfoObj where (∃obj: S | (obj.order_id == orderID) )
 - output: out := none
-- exception: exc := (orderID ∉ S => order_not_exist)
+- exception: exc := (orderID ∉ S => order_not_found)
 
 deleteOrder(orderID)：
 - transition: (orderID ∈ S => S = (𝑆 - readOrder(orderID))  
 - output: out := none
-- exception: exc := (orderID ∉ S => order_not_exist)
+- exception: exc := (orderID ∉ S => order_not_found)
 
 addOrder(orderInfoObj):
 - transition: S = S ∪ {orderInfoObj} 
@@ -344,7 +345,7 @@ addOrder(orderInfoObj):
 
 readOrdersOfUser(userId):
 - output: out := S such that (∀obj: S | (obj.user_id == userId) ) 
-- exception: exc := none
+- exception: exc :=  (userId ∉ S => user_not_found)
 
 
 #### Assumptions
@@ -365,9 +366,9 @@ S = set of itemInfoObj
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-|readItem|string |itemInfoObj|item_not_exist|
-|updateItem| string, itemInfoObj| |item_not_exist |
-|deleteItem|string | | item_not_exist |
+|readItem|string |itemInfoObj|item_not_found|
+|updateItem| string, itemInfoObj| |item_not_found |
+|deleteItem|string | | item_not_found |
 |addItem|itemInfoObj||ValueError|
 |readItems()||set of itemInfoObj||
 
@@ -379,17 +380,17 @@ None
 ##### Access Routine Semantics
 readItem(itemID):
 - output: out := obj such that (∃obj: S | (obj.item_id == itemID) )
-- exception: exc := (itemID ∉ S => item_not_exist)
+- exception: exc := (itemID ∉ S => item_not_found)
 
 updateItem(itemID, itemInfoObj)：
 - transition: obj = itemInfoObj where (∃obj: S | (obj.item_id == itemID) )
 - output: out := none
-- exception: exc := (itemID ∉ S => item_not_exist)
+- exception: exc := (itemID ∉ S => item_not_found)
 
 deleteItem(itemID)：
 - transition: (itemID ∈ S => S = (𝑆 - readItem(itemID))  
 - output: out := none
-- exception: exc := (itemID ∉ S => item_not_exist)
+- exception: exc := (itemID ∉ S => item_not_found)
 
 addItem(itemInfoObj):
 - transition: S = S ∪ {itemInfoObj} 
@@ -405,10 +406,47 @@ readItems():
 None
 
 
+### 7.5 MIS for Transaction Module
+#### Module
+Transaction
+#### Uses
+None
+#### Syntax
+##### Exported Constants
+None
+##### Exported Types
+transactionInfoObj = tuple of (transaction_id: string, order_id: string, seller_id: string, buyer_id: string, transaction_date: Date, currency_amount: ℝ)
+S = set of transactionInfoObj
+##### Exported Access Programs
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+|readTransaction|string |transactionInfoObj|transaction_not_found|
+|addTransaction|transactionInfoObj| | transaction_not_found|
+|readTransactionsForUser|string | set of transactionInfoObj | user_not_found |
+
+#### Semantics
+##### State Variables
+S: set of transactionInfoObj
+##### State Invariants
+None
+##### Access Routine Semantics
+readTransaction(transactionID):
+- output: out := obj such that (∃obj: S | (obj.transaction_id == transactionID) )
+- exception: exc := (itemID ∉ S => transaction_not_found)
 
 
+addTransaction(transactionInfoObj):
+- transition: S = S ∪ {transactionInfoObj} 
+- output: out := none
+- exception: exc := invalid format of item object => ValueError
+
+readTransactionsForUser(userId):
+- output: out := S such that (∀obj: S | (obj.seller_id == userId ⋁ obj.buyer_id == userId) ) 
+- exception: exc := (userId ∉ S => user_not_found)
 
 
+#### Assumptions
+None
 
 
 
