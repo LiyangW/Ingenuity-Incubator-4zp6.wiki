@@ -25,7 +25,7 @@ Fang Ye - 400273067<br>
 - 3 [Concepts](#3-concepts)
 - 4 [User Interface Components](#4-user-interface-components)
 - 5 [Modules](#5-Modules)
-- 6 [Traceability Matrix](#6-traceability matrix)
+- 6 [Traceability Matrix](#6-traceability-matrix)
 - 7 [Module Interface Specification](#7-module-interface-specification)
 - 8 [SRS changes](#8-srs-changes)
 - 9 [Dependency Diagram](#7-dependency-diagram)
@@ -52,12 +52,14 @@ This document contains the following sections:
 
 - Section 2 provides the anticipated changes and unlikely changes
 - Section 3 provides the list of concepts pertaining the problem and solution domain
-- Section 4 provides the overview of the software architecture, a list of modules and their secrets and the traceability matrices for tracking the requirements
-- Section 5 provides the detailed interfaces of each module
-- Section 6 provides the changes that have been made for SRS after designing the web application in details
-- Section 7 provides the use relationship between all modules
-- Section 8 provides a list of significant design in some modules
-- Section 9 provides the detailed UI/UX design at the level of individual pages
+- Section 4 provides the components of the user interfaces
+- Section 5 provides a list of modules based on modular decomposition according to the anticipated changes, unlikely changes and concepts.
+- Section 6 provides the traceability matrices for tracking the requirements and anticipated changes
+- Section 7 provides the detailed interfaces of each module 
+- Section 8 provides the changes that have been made for SRS after designing the web application in details
+- Section 9 provides the use relationship between all modules
+- Section 10 provides a list of significant design in some modules
+- Section 11 provides the detailed UI design at the level of individual pages
 
 ## 2. Anticipated and Unlikely Change
 
