@@ -448,6 +448,50 @@ readTransactionsForUser(userId):
 #### Assumptions
 None
 
+### 7.6 MIS for Wallet Module
+#### Module
+Wallet
+#### Uses
+Transaction
+#### Syntax
+##### Exported Constants
+None
+##### Exported Types
+
+
+##### Exported Access Programs
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+|readBalanceInfo|string |walletInfoObj|user_not_found|
+|readAccountHistory|string| | user_not_found|
+|transferCreditTo|string, string, ℤ | | user_not_found |
+
+#### Semantics
+##### State Variables
+walletInfoObj = tuple of (user_id: string, balance: ℝ)
+S: set of walletInfoObj
+##### State Invariants
+None
+##### Access Routine Semantics
+readBalanceInfo(userId):
+- output: out := obj such that (∃obj: S | (obj.user_id == userId) )
+- exception: exc := (userId ∉ S => transaction_not_found)
+
+
+readAccountHistory(userId):
+- output: out := Transaction.readTransactionsForUser(userId)
+- exception: exc := (userId ∉ S => transaction_not_found)
+
+transferCreditTo(senderId, receiverId, creditUnit):
+- transition:  
+obj.balance = obj.balance - creditUnit  where (∃obj: S | (obj.user_id == senderId) )
+obj.balance = obj.balance + creditUnit  where (∃obj: S | (obj.user_id == receiverId) )
+- exception: exc := ((senderId ∉ S ⋁ receiverId ∉ S) => user_not_found)
+
+
+#### Assumptions
+None
+
 
 
 
