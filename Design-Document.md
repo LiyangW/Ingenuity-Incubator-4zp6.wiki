@@ -149,6 +149,7 @@ Table 3. A list of concepts related to the design
 Considering the anticipated changes for UI/UX and the maintainability of the web application, UI components are decomposed in the way showed in the following figure. 
 
 ![avatar](https://github.com/yef2019/src/blob/master/img/UI_Component_Tree_Diagram.jpg)
+
 Figure 2. Front-end Components Tree
 
 ## 5 Modules
@@ -182,7 +183,7 @@ Table 5. Trace Between User Interface Requirements and Components
 | User Interface requirements |UI Components   |	
 | ---- | ------- | 	
 |  UIF1 |  CP1, CP4, CP5, CP13     |	
-|  UIF2 |   CP14   |	
+|  UIF2 |   CP14, CP24  |	
 |  UIF3 |  CP6    |	
 |  UIF4 |   CP7   |	
 |  UIF5 |  CP1, CP2, CP10   |	
