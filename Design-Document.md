@@ -30,6 +30,8 @@ Fang Ye - 400273067<br>
 - 8 [SRS changes](#8-srs-changes)
 - 9 [Dependency Diagram](#7-dependency-diagram)
 - 10 [Significant Design](#8-significant-design)
+  - 10.1 [Architectural Design](#101-architectural-design)
+  - 10.2 [Modules Design](#102-modules-design)
 - 11 [User Interface Wireframe](#9-user-interface-wireframe)
 
 ## Revision History
@@ -588,7 +590,7 @@ None
 
 ## 8. SRS changes
 
-A list of changes has been made based on the feedback for requirements and the above design details in this document, and the detail changes and the links are shown in the following table.
+A list of changes has been made based on the feedback for requirements and the above design details in this document, and the changes can be viewed in the [comparison of version 1.0 and version 2.0](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_compare/dc6cbb30e3313b0491101708ded53eddfc6b6b48...df4532319a283a433aea6c06f348ee44abc0d579). The detail changes and the links are shown in the following table.
 
 Table 8. A list of changes in the version 2 of SRS
 
@@ -611,15 +613,18 @@ Table 8. A list of changes in the version 2 of SRS
 
 ## 9. Dependency Diagram
 
+![avatar](https://github.com/yef2019/src/blob/master/img/dependencydiagram.jpg)
+Figure 2. Dependency Diagram of the Modules
+
 ## 10. Significant Design
 
-### 8.1 Architectural Design
+### 10.1 Architectural Design
 
 ---
 
 As previously mentioned, this project will consist of multiple applications instead of a single monolithic application. It will have a web-frontend application, web-backend application and a blockchain application. It is designed to adapt Microservice architecture, for the benefits of easier development, increased resilience, improved scalability and rapid deployment. We will be using Docker to containerize our services and docker-compose to orchestrate the containers. The service will be running on the cloud with both the staging and production servers to enable better testing and debugging.
 
-### 8.2 Modules Design
+### 10.2 Modules Design
 
 ---
 
