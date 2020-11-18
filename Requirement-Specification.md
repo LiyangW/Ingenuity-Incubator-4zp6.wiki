@@ -1,7 +1,7 @@
 # Software Requirements Specification
 ## For Reframery Community Currency
 
-Version 1.0<br> 
+Version 2.0<br> 
 Prepared by Team Aquafina <br>
 Weijie Liang - 400180358<br>
 Kexin Liu - 400138024<br>
@@ -10,7 +10,7 @@ Liyang Wang - 001427336<br>
 Fang Ye - 400273067<br>
 **Instructor** : Dr. Jacques Carette <br>
 **Course** : COMPSCI 4ZP6 <br>
-**Date** : 2020-10-08
+**Date** : 2020-11-18
   
 
 Table of Contents
@@ -59,6 +59,7 @@ Table of Contents
 | Version | Date    | Reason For Changes  | 
 | ---- | ------- | ------------------- | 
 |1.0    | Oct 19, 2020 | Initial Requirement Documentation Completion|
+|2.0    | No8 19, 2020 | Improve the requirements after the detail design |
 
 ## 1. Introduction
 ### 1.1 Document Purpose
@@ -353,7 +354,7 @@ The application should have the following user interfaces:
 |   UI12   |     A page for buyers' shopping cart will include item name and price of product/service/competence.    |
 |   UI13   |      A payment page for buyers will include the title and price of product/service/competence.   |
 |   UI14   |    After finishing buying, the buyers are expected to access the order page including title and price of product/service/competence, seller's name, and shipping information.     |
-|   UI5   |     Admin pages will include the username and currency amount to be assigned, and the administrator can view requests from users for authorization.      |
+|   UI15   |     Admin pages will include the username and currency amount to be assigned, and the administrator can view requests from users for authorization.      |
  
 
 
@@ -506,20 +507,23 @@ The specific verification methods planned to verify the functional requirements 
 |     FR4      |    user information Update     |         unit testing            |     user information is updated for the database and login verification     |
 |     FR5      |    user information Query     |         unit testing            |     show users information only when the user id is valid    |
 |     FR6      |    category creation     |         unit testing            |     can view the categories in users pages    |
-|     FR7      |    category query     |         unit testing            |     show the list of category information when the user id is valid    |
-|     FR8      |    item creation    |         unit testing            |     show the item information correctly in users pages and database    |
-|     FR9      |    item query    |         unit testing            |     show the list of item information in users pages    |
-|     FR10      |    item update    |         unit testing            |     update the list of item information in users pages and database   |
-|     FR11      |    item delete    |         unit testing            |     update the list of item information in users pages and database   |
-|     FR12      |    item search   |         unit testing            |     show the list of item information matching the keyword in home pages   |
-|     FR13      |    item purchase   |         integration testing             |     show purchase requests correctly in users account   |
-|     FR14      |    balance query   |         integration testing             |     show the records of purchase, sales, and RC correctly in users account  |
-|     FR15      |    purchase confirmation  |         integration testing             |    show purchase information correctly in users account   |
-|     FR16      |    purchase completion  |         integration testing             |   item information the RC dollars in both seller and buyer accounts are shown correctly, database information is updated    |
-|     FR17      |    feedbacks submission  |         integration testing             |   show the feedback for the item in item details page after a buyer leave a feedback   |
-|     FR18      |    community selection  |         integration testing             |   show the correct community in a user's home page after the user sign in    |
-|     FR19      |    balance update  |         integration testing             |  the administrator can take virtual currency from the pool(based on blockchain backend) and send it to a user    |
-|     FR20      |    user validation  |         integration testing             |  the administrator can get the request from a new user and validate the request   |
+|     FR7      |    category delete     |         unit testing            |     update the list of category information in users pages and database     |
+|     FR8      |    category query     |         unit testing            |     show the list of category information when the user id is valid    |
+|     FR9      |    item creation    |         unit testing            |     show the item information correctly in users pages and database    |
+|     FR10      |    item query    |         unit testing            |     show the list of item information in users pages    |
+|     FR11      |    item update    |         unit testing            |     update the list of item information in users pages and database   |
+|     FR12      |    item delete    |         unit testing            |     update the list of item information in users pages and database   |
+|     FR13      |    item search   |         unit testing            |     show the list of item information matching the keyword in home pages   |
+|     FR14      |    item purchase   |         integration testing             |     show purchase requests correctly in users account   |
+|     FR15      |    balance query   |         integration testing             |     show the records of purchase, sales, and RC correctly in users account  |
+|     FR16      |    purchase confirmation  |         integration testing             |    show purchase information correctly in users account   |
+|     FR17      |    purchase completion  |         integration testing             |   item information the RC dollars in both seller and buyer accounts are shown correctly, database information is updated    |
+|     FR18      |    feedbacks submission  |         integration testing             |   show the feedback for the item in item details page after a buyer leave a feedback   |
+|     FR19      |    feedbacks query  |         integration testing             |  show the list of feedbacks related to the user id  or item id |
+|     FR20      |    community selection  |         integration testing             |   show the correct community in a user's home page after the user sign in    |
+|     FR21      |    balance update  |         integration testing             |  the administrator can take virtual currency from the pool(based on blockchain backend) and send it to a user    |
+|     FR22      |    user validation  |         integration testing             |  the administrator can get the request from a new user and validate the request   |  
+|     FR23      |    Promote user to be admin  |         integration testing             | the user get the permission as an administrator after the usered is promoted to be admin  | 
 
 ## 5. Appendixes
 No appendix is needed since all the requirements are included in the content of this document.  
