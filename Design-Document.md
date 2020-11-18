@@ -137,27 +137,30 @@ The following table shows the meaningful concepts in this document and their def
 | C10 | Lexicographic Order | an permutations of a series of symbols or elements according to the alphabetical order of the dictionaries                                                                                                                                                                                                         | Design Time              | https://en.wikipedia.org/wiki/Lexicographic_order                        |
 | C11 | Authentication      | The process to verify the identity of a user                                                                                                                                                                                                                                                                       | Run-time and Design time | https://blog.jscrambler.com/authentication-authorization-in-web-apps/    |
 
-## 4. Modular Decomposition
+## 4 User Interface Components
+
+
+## 5 Modules
 
 | Module            | ID  | Secret                                                                                      | Interface                                                                                                                                                                                      | Anticipated Change |
 | ----------------- | --- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| User              | M1  | User info attribute implementation & Database Interaction                                   | readUserInfo(userID),updateUserInfo(userID,userInfoObject),addUser(userInfoObj),deleteUser(userId)                                                                                             | AC1                |
-| Category          | M2  | Category info attribute implementation & Database Interaction                               | readCategory(categoryId),updateCategory(categoryId,categoryInfoObj),deleteCategory(categoryId),addCategory(categoryInfoObj),readCategories()                                                   | AC2                |
-| Order             | M4  | Orders Info attribute implementation & Database Interaction                                 | readOrder(OrderId),updateOrder(OrderId,OrderInfoObj),deleteOrder(OrderId),addOrder(OrderInfoObj),readOrdersOfUser(userId)                                                                      | AC3                |
-| Item              | M5  | Items Info attribute implementation & Database Interaction                                  | readItem(ItemId),updateItem(ItemId,ItemInfoObj),deleteItem(ItemId) ,addItem(ItemInfoObj),readItems()                                                                                           | AC4                |
-| Transaction       | M6  | Transactions Info attribute implementation & Database Interaction                           | readTransaction(TransactionId),addTransaction(TransactionInfoObj),readTransactionsForUser(userId)                                                                                              | AC7                |
-| Wallet            | M7  | Transaction Module Interaction & Blockchain Module Interaction                              | readBalanceInfo(userId),readAccountHistory(userId), transferCreditTo(senderId,receiverId,creditUnit)                                                                                           | AC8                |
-| LogIn             | M8  | Login Authentication Logic & User Module Interaction                                        | login(loginParams)                                                                                                                                                                             | AC9                |
-| User SignUp       | M9  | User SignUp Required Info & Registration Logic & User Module Interaction                    | registerUser(signUpParams)                                                                                                                                                                     | AC10               |
-| Purchase          | M10 | Purchasing Logic & Order Module Interaction & Database Interaction                          | buyerRequireOrder(buyerId,sellerId,itemId),sellerReceiveOrder(sellerId,orderId),sellerCompleteOrder(sellerId,orderId),buyerCompleteOrder(buyerId,orderId)                                      | AC11               |
-| Feedback          | M11 | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction | addFeedback(buyerId,orderId,feedbackInfoObj),editFeedback(feedbackId,feedbackInfoObj),removeFeedback(feedbackId),readFeedback(feedbackId),readFeedbacksItem(itemId), readFeedbacksUser(userId) | AC12               |
-| Admin             | M12 | User Validation and Promotion Logic & User Module Interaction & Wallet Client Interaction   | validateUser(userId),promoteUserToAdmin(userId),adjustUserBalance(numberOfCredit)                                                                                                              | AC13,AC14          |
-| Search            | M13 | Search algorithm and data structure & Database Interaction & Item Module Interaction        | search(keyword)                                                                                                                                                                                | AC15               |
-| Community         | M14 | Community info attribute implementation & Database Interaction                              | readCommunity(communityId),updateCommunity(communityId,communityInfoObj),deleteCommunity(communityId),addCommunity(communityInfoObj), readCommunities()                                        | AC16               |
-| Backend Client    | M15 | Backend API Endpoint & authentication protocol                                              | M1-M14 will have coresponding backend client interface in the both frontend and backend side                                                                                                   | AC5                |
-| Blockchain Client | M16 | Blockchain API Endpoints & Authentication protocols                                         | readUserWalletInfo(userId), creditTransfer(user1Id,user2Id,creditUnit), accountCreditAdjust(userId,creditUnit)                                                                                 | AC6                |
+| User              | M1  | User info attribute implementation & Database Interaction                                   | readUserInfo(userID), updateUserInfo(userID,userInfoObject), addUser(userInfoObj), deleteUser(userId)                                                                                             | AC1                |
+| Category          | M2  | Category info attribute implementation & Database Interaction                               | readCategory(categoryId), updateCategory(categoryId,categoryInfoObj), deleteCategory(categoryId), addCategory(categoryInfoObj), readCategories()                                                   | AC2                |
+| Order             | M3  | Orders Info attribute implementation & Database Interaction                                 | readOrder(OrderId), updateOrder(OrderId,OrderInfoObj), deleteOrder(OrderId), addOrder(OrderInfoObj), readOrdersOfUser(userId)                                                                      | AC3                |
+| Item              | M4  | Items Info attribute implementation & Database Interaction                                  | readItem(ItemId), updateItem(ItemId,ItemInfoObj), deleteItem(ItemId), addItem(ItemInfoObj), readItems()                                                                                           | AC4                |
+| Transaction       | M5  | Transactions Info attribute implementation & Database Interaction                           | readTransaction(TransactionId), addTransaction(TransactionInfoObj), readTransactionsForUser(userId)                                                                                              | AC7                |
+| Wallet            | M6  | Transaction Module Interaction & Blockchain Module Interaction                              | readBalanceInfo(userId), readAccountHistory(userId), transferCreditTo(senderId,receiverId,creditUnit)                                                                                           | AC8                |
+| LogIn             | M7  | Login Authentication Logic & User Module Interaction                                        | login(loginParams)                                                                                                                                                                             | AC9                |
+| User SignUp       | M8  | User SignUp Required Info & Registration Logic & User Module Interaction                    | registerUser(signUpParams)                                                                                                                                                                     | AC10               |
+| Purchase          | M9 | Purchasing Logic & Order Module Interaction & Database Interaction                          | buyerRequireOrder(buyerId,sellerId,itemId), sellerReceiveOrder(sellerId,orderId), sellerCompleteOrder(sellerId,orderId), buyerCompleteOrder(buyerId,orderId)                                      | AC11               |
+| Feedback          | M10 | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction | addFeedback(buyerId,orderId,feedbackInfoObj), editFeedback(feedbackId,feedbackInfoObj), removeFeedback(feedbackId),readFeedback(feedbackId), readFeedbacksItem(itemId),  readFeedbacksUser(userId) | AC12               |
+| Admin             | M11 | User Validation and Promotion Logic & User Module Interaction & Wallet Client Interaction   | validateUser(userId), promoteUserToAdmin(userId), adjustUserBalance(numberOfCredit)                                                                                                              | AC13,AC14          |
+| Search            | M12 | Search algorithm and data structure & Database Interaction & Item Module Interaction        | search(keyword)                                                                                                                                                                                | AC15               |
+| Community         | M13 | Community info attribute implementation & Database Interaction                              | readCommunity(communityId), updateCommunity(communityId,communityInfoObj), deleteCommunity(communityId),addCommunity(communityInfoObj), readCommunities()                                        | AC16               |
+| Backend Client    | M14 | Backend API Endpoint & authentication protocol                                              | M1-M14 will have coresponding backend client interface in the both frontend and backend side                                                                                                   | AC5                |
+| Blockchain Client | M15 | Blockchain API Endpoints & Authentication protocols                                         | readUserWalletInfo(userId), creditTransfer(user1Id,user2Id,creditUnit),  accountCreditAdjust(userId,creditUnit)                                                                                 | AC6                |
 
-## 5. Traceability Matrix
+## 6. Traceability Matrix
 
 | FR ID | Functional Requirement   | Module ID                       | Module Name |
 | ----- | ------------------------ | ------------------------------- | ----------- |
@@ -193,7 +196,7 @@ Table 3: Trace Between Functional Requirements and Modules
 
 Table 4: Trace Between Anticipated Changes and and Modules
 
-## 5. Module Interface Specification
+## 7. Module Interface Specification
 ## User Module
 ## Module
 User
@@ -350,7 +353,7 @@ None
 
 
 
-## 6. SRS changes
+## 8. SRS changes
 
 A list of changes has been made based on the feedback for requirements and the above design details in this document, and the detail changes and the links are shown in the following table.
 
@@ -370,9 +373,9 @@ A list of changes has been made based on the feedback for requirements and the a
 | 13  | ? TA feedback: I would love some more design details on how this is coming together. What kind of software specifics you might need. I know SRS isn't supposed to talk much about the solution space (you'll get into that in the project) but some speculation goes a long way. Where is this cost coming from? State what you're assumptions are even if they're bad ones for now. |                                                         | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#35-design-and-implementation                                        |                                                                                                                                                              |
 | 14  | Add sources of funding                                                                                                                                                                                                                                                                                                                                                               | feedback from SRS                                       | [3.5.6 Cost](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#356-cost)                                              | [number the quality requirement(c3c1f5e)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)                       |
 
-## 7. Dependency Diagram
+## 9. Dependency Diagram
 
-## 8. Significant Design
+## 10. Significant Design
 
 ### 8.1 Architectural Design
 
@@ -404,6 +407,6 @@ We expect that as the number of users increasing, the data interaction between t
 
 The major invariants in the module will be the access token that authenticates the call, existing in the frontend client.
 
-## 9. User Interface Specification
+## 11. User Interface Specification
 
 UI wireframe
