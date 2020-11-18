@@ -193,6 +193,51 @@ Table 3: Trace Between Functional Requirements and Modules
 Table 4: Trace Between Anticipated Changes and and Modules
 
 ## 5. Module Interface Specification
+### User Module
+#### Module
+User
+#### Uses
+None
+#### Syntax
+##### Exported Constants
+None
+##### Exported Types
+None
+##### Exported Access Programs
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+|readUserInfo|string |userInfoObject|user_not_exist|
+|addUserInfo| | |FileError |
+|updateUserInfo|string | | user_not_exist |
+|deleteUserInfo|string||user_not_exsit|
+
+#### Semantics
+##### State Variables
+userInfoObject: tuple of (userid: string, user_name: string)
+S: set of userInfoObject
+##### State Invariants
+None
+##### Access Routine Semantics
+readUserInfo(userid):
+- output: out := (userid ∈ S => userInfoObject) 
+- exception: exc := (userid ∉ S => user_not_exist)
+
+addUserInfo():
+- transition: S = S ∪ {new userInfoObject} 
+- output: out := none
+- exception: exc := json file name error or invalid format of user info => FileError
+
+updateUserInfo(userid)
+- transition: (userid ∈ S => S = (𝑆 - {userInfoObject}) ∪ {new userInfoObject}) 
+- output: out := none
+- exception: exc := (userid ∉ S => user_not_exist)
+
+deleteUserInfo(userid)
+- transition: (userid ∈ S => S = (𝑆 - {userInfoObject})  
+- output: out := none
+- exception: exc := (userid ∉ S => user_not_exist)
+#### Assumptions
+None
 
 ## 6. SRS changes
 
