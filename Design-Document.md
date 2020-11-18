@@ -28,11 +28,11 @@ Fang Ye - 400273067<br>
 - 6 [Traceability Matrix](#6-traceability-matrix)
 - 7 [Module Interface Specification](#7-module-interface-specification)
 - 8 [SRS changes](#8-srs-changes)
-- 9 [Dependency Diagram](#7-dependency-diagram)
-- 10 [Significant Design](#8-significant-design)
+- 9 [Dependency Diagram](#9-dependency-diagram)
+- 10 [Significant Design](#10-significant-design)
   - 10.1 [Architectural Design](#101-architectural-design)
   - 10.2 [Modules Design](#102-modules-design)
-- 11 [User Interface Wireframe](#9-user-interface-wireframe)
+- 11 [User Interface Wireframe](#11-user-interface-wireframe)
 
 ## Revision History
 
