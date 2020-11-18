@@ -32,7 +32,7 @@ Fang Ye - 400273067<br>
 - 10 [Significant Design](#10-significant-design)
   - 10.1 [Architectural Design](#101-architectural-design)
   - 10.2 [Modules Design](#102-modules-design)
-- 11 [User Interface Wireframe](#11-user-interface-wireframe)
+- 11 [User Interface layout](#11-user-interface-layout)
 
 ## Revision History
 
@@ -146,7 +146,7 @@ Table 3. A list of concepts related to the design
 | C16   | Authentication  | The process to verify the identity of a user|  Run-time and Design time |   [definition from a Website](https://blog.jscrambler.com/authentication-authorization-in-web-apps/) | 
 
 ## 4 User Interface Components
-Considering the anticipated changes for UI/UX and the maintainability of the web application, UI components are decomposed in the way showed in the following figure. 
+Considering the anticipated changes for UI/UX and the maintainability of the web application, UI components are decomposed in the way showed in the following figure. The sample layout for some UI are shown in section 11. 
 
 ![avatar](https://github.com/yef2019/src/blob/master/img/UI_Component_Tree_Diagram.jpg)
 
@@ -649,6 +649,17 @@ We expect that as the number of users increasing, the data interaction between t
 
 The major invariants in the module will be the access token that authenticates the call, existing in the frontend client.
 
-## 11. User Interface Specification
+## 11. User Interface Layout
 
-UI wireframe
+![avatar](https://github.com/yef2019/src/blob/master/img/homepage_layout.png)
+
+Figure 3. Home Page Layout
+
+
+![avatar](https://github.com/yef2019/src/blob/master/img/registerpage_layout.png)
+![avatar](https://github.com/yef2019/src/blob/master/img/password_layout.png)
+Figure 4. Registration Page Layout
+
+![avatar](https://github.com/yef2019/src/blob/master/img/wallet_layout.png)
+
+Figure 5. Wallet Page Layout
