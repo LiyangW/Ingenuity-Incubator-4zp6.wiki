@@ -110,37 +110,48 @@ There are three main categories of concepts in this document. The first one is r
 
 - Software Engineering concepts:
 
-The usability, reusability, maintainability will be considered as the most important qualities when design the web application and anticipation of change is the key principle when decompose the system.
+The usability, maintainability will be considered as the most important qualities when design the web application and anticipation of change is the key principle when decompose the system.
 
 - Web Application Architecture Concepts:
 
-The web application consists of a front-end and a back-end. The front-end includes all the user interfaces that the user sees and interacts within the browser, and the back-end stores and manipulates data. The front-end and back-end communicates through the restful API.
+The web application consists of a front-end and a back-end. The front-end includes all the user interfaces that the user sees and interacts within the browser, and the back-end stores and manipulates data. The front-end and back-end communicates through the REST API.
 
 ![avatar](https://github.com/yef2019/src/blob/master/img/webArchitecture.png)
+Figure 1. Web Application Architecture
 
 - Algorithms and Design Details:
   The CRUD operations will be the basic manipulation in the back-end because all the data will store in a database. Except that, searching and sorting will be important items according to the requirement specification.
 
-The following table shows the meaningful concepts in this document and their definition.
-
-| No. | Concept             | Definition                                                                                                                                                                                                                                                                                                         | Run-time/Design time     | Reference Links                                                          |
-| --- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------ | ------------------------------------------------------------------------ |
-| C1  | Information Hiding  | Encapsulate changeable design decisions as implementation secrets within module implementations, and implementation secrets are hidden to clients and they can by changed if they do not affect the interface.                                                                                                     | Design time              | https://www.sciencedirect.com/topics/computer-science/information-hiding |
-| C2  | High Cohesion       | Each module should only have attributes and methods related to the central job that the module focus on                                                                                                                                                                                                            | Design time              | https://www.educative.io/edpresso/definition-high-cohesion               |
-| C3  | Low Coupling        | Each modlue does not depend on other modlues strongly. Any change within the module will not impact the other modules if the interfaces between them do not change                                                                                                                                                 | Design time              | https://en.wikipedia.org/wiki/Coupling_(computer_programming)            |
-| C4  | Category            | The Category in this web application refers product, service, competence currently. More categories or subcategories in each category might be added in future                                                                                                                                                     | Design time              | NA                                                                       |
-| C5  | CRUD operation      | CRUD is the acronym for the four functions: create, read, update and delete, which are considered as the basic functionalities of a persistent storage application.                                                                                                                                                | Design time              | https://en.wikipedia.org/wiki/Create,_read,_update_and_delete            |
-| C6  | Search Filter       | Search filter is an attribute that the user can refine the search results by some restricted condition                                                                                                                                                                                                             | Design time              | NA                                                                       |
-| C7  | Sorting Algorithm   | A series of instructions that takes a sequence of object as an input, outputs a sorted sequence. The common sorting algorithms are Merge Sort, Insertion Sort, Bubble Sort, Quicksort, and Heapsort. We should consider the time complexity and space complexity when choose a sorting algorithm for this project. | Design Time              | https://brilliant.org/wiki/sorting-algorithms/                           |
-| C8  | Numeriacal Order    | an permutations of a series of items by numbers in ascending order or descending order                                                                                                                                                                                                                             | Design Time              | NA                                                                       |
-| C9  | Chronological Order | an permutations of a series of actions according to the time they happened                                                                                                                                                                                                                                         | Design Time              | NA                                                                       |
-| C10 | Lexicographic Order | an permutations of a series of symbols or elements according to the alphabetical order of the dictionaries                                                                                                                                                                                                         | Design Time              | https://en.wikipedia.org/wiki/Lexicographic_order                        |
-| C11 | Authentication      | The process to verify the identity of a user                                                                                                                                                                                                                                                                       | Run-time and Design time | https://blog.jscrambler.com/authentication-authorization-in-web-apps/    |
+Table 3. A list of concepts related to the design 
+      
+| No. |  Concept   | Definition  | Run-time/Design time  | Reference Links  | 
+| ---- | ------- | -------------- | ------------------- |------------------- |
+| C1   |  Usability | The ease that a typical human user can use the web application |  Design time | [Definition from Interaction design foundation](https://www.interaction-design.org/literature/topics/usability#:~:text=Usability%20is%20a%20measure%20of,deliverable%E2%80%94to%20ensure%20maximum%20usability.) |
+| C2   |  Maintainability | The ease to modify the web application after the inital release. To promote the maintainability, modularity and information hiding is very important principles when decompose the system |  Design time | [Wikipedia Definition](https://en.wikipedia.org/wiki/Maintainability) |
+| C3   |  Anticipation of Change | Design for change is the most important technique for module decomposition becuase software requirements might change during the implementation or after the software has released . Anticipating changes can help keep the future costs low. | [Definition from website](https://www.d.umn.edu/~gshute/softeng/principles.html) |
+| C4   |  Information Hiding | Encapsullate changeable design decisions as implementation secrets within module implementions, and implementation secrets are hidden to clients and they can by changed if they do not affect the interface. |  Design time |  [Definition from website](https://www.sciencedirect.com/topics/computer-science/information-hiding)| 
+| C5   |  High Cohesion |  Each module should only have attributes and methods related to the central job that the module focus on|  Design time | [Definition from website](https://www.educative.io/edpresso/definition-high-cohesion) |
+| C6   |  Low Coupling | Each modlue does not depend on other modlues strongly. Any change within the module will not impact the other modlues if the interfaces between them do not change| Design time   | [Wikipedia Definition](https://en.wikipedia.org/wiki/Coupling_(computer_programming))| 
+| C7   |  REST API| The REST stands for REpresentational State Transfer. It defines a set of rules for creating Web Services. In the client-server communication, REST APIs can create an object of the data requested by the client and send the values of the object in repsonse to the user  |  Run time | [definition from RedHat](https://www.redhat.com/en/topics/api/what-is-a-rest-api) |
+| C8   |  Category | The Category in this web application includes product, service, competence currently. More categories or subcategories in each category might be added in future | Design time   |  NA| 
+| C9   |  Community| The Community in this web application include Canada, USA and Brail currently. More communities might be added in future |  Design time | NA |
+| C10  | CRUD operation| CRUD is the acronym for the four functions: create, read, update and delete,  which are considered as the basic functionalities of a persistent storage applicition.   |  Design time | https://en.wikipedia.org/wiki/Create,_read,_update_and_delete |
+| C11   | Sorting Algorithm | A series of instructions that takes a sequence of object as an input, outputs a sorted sequence. The common sorting algorithms are Merge Sort, Insertion Sort, Bubble Sort, Quicksort, and Heapsort. We should consider the time complexity and space complexity when choose a sorting algorithm for this project. |  Design Time |  https://brilliant.org/wiki/sorting-algorithms/  |
+| C12  | Search Filter | Search filter is an attribute that the user can refine the search sesults by some restricted condition   | Design time  | NA   |
+| C13  | Numeriacal Order | an permutations of a series of items by numbers in  ascending order or descending order| Design Time  | NA   |
+| C14   | Chronological Order  | an permutations of a series of actions according to the time they happened|  Design Time |  NA  |
+| C15   |  Lexicographic Order   | an permutations of a series of symbols or elements according to the alphabetical order of the dictionaries |  Design Time |  https://en.wikipedia.org/wiki/Lexicographic_order  |
+| C16   | Authentication  | The process to verify the identity of a user|  Run-time and Design time |   https://blog.jscrambler.com/authentication-authorization-in-web-apps/ | 
 
 ## 4 User Interface Components
+Considering the anticipated changes for UI/UX and the maintainability of the web application, UI components are decomposed in the way showed in the following figure. 
 
+![avatar](https://github.com/yef2019/src/blob/master/img/UI_Component_Tree_Diagram.jpg)
+Figure 2. Front-end Components Tree
 
 ## 5 Modules
+
+Table 4. A list of modules and their secrets
 
 | Module            | ID  | Secret                                                                                      | Interface                                                                                                                                                                                      | Anticipated Change |
 | ----------------- | --- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
@@ -153,48 +164,95 @@ The following table shows the meaningful concepts in this document and their def
 | LogIn             | M7  | Login Authentication Logic & User Module Interaction                                        | login(loginParams)                                                                                                                                                                             | AC9                |
 | User SignUp       | M8  | User SignUp Required Info & Registration Logic & User Module Interaction                    | registerUser(signUpParams)                                                                                                                                                                     | AC10               |
 | Purchase          | M9 | Purchasing Logic & Order Module Interaction & Database Interaction                          | buyerRequireOrder(buyerId,sellerId,itemId), sellerReceiveOrder(sellerId,orderId), sellerCompleteOrder(sellerId,orderId), buyerCompleteOrder(buyerId,orderId)                                      | AC11               |
-| Feedback          | M10 | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction | addFeedback(buyerId,orderId,feedbackInfoObj), editFeedback(feedbackId,feedbackInfoObj), removeFeedback(feedbackId),readFeedback(feedbackId), readFeedbacksItem(itemId),  readFeedbacksUser(userId) | AC12               |
+| Feedback          | M10 | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction | addFeedback(buyerId,orderId,feedbackInfoObj), editFeedback(feedbackId,feedbackInfoObj), removeFeedback(feedbackId), readFeedback(feedbackId),  readFeedbacksItem(itemId),  readFeedbacksUser(userId) | AC12               |
 | Admin             | M11 | User Validation and Promotion Logic & User Module Interaction & Wallet Client Interaction   | validateUser(userId), promoteUserToAdmin(userId), adjustUserBalance(numberOfCredit)                                                                                                              | AC13,AC14          |
 | Search            | M12 | Search algorithm and data structure & Database Interaction & Item Module Interaction        | search(keyword)                                                                                                                                                                                | AC15               |
-| Community         | M13 | Community info attribute implementation & Database Interaction                              | readCommunity(communityId), updateCommunity(communityId,communityInfoObj), deleteCommunity(communityId),addCommunity(communityInfoObj), readCommunities()                                        | AC16               |
+| Community         | M13 | Community info attribute implementation & Database Interaction                              | readCommunity(communityId), updateCommunity(communityId,communityInfoObj), deleteCommunity(communityId), addCommunity(communityInfoObj), readCommunities()                                        | AC16               |
 | Backend Client    | M14 | Backend API Endpoint & authentication protocol                                              | M1-M14 will have coresponding backend client interface in the both frontend and backend side                                                                                                   | AC5                |
 | Blockchain Client | M15 | Blockchain API Endpoints & Authentication protocols                                         | readUserWalletInfo(userId), creditTransfer(user1Id,user2Id,creditUnit),  accountCreditAdjust(userId,creditUnit)                                                                                 | AC6                |
 
 ## 6. Traceability Matrix
 
-| FR ID | Functional Requirement   | Module ID                       | Module Name |
-| ----- | ------------------------ | ------------------------------- | ----------- |
-| FR1   | user registration        | M1, M23                         |             |
-| FR2   | user Login               | M18                             |             |
-| FR3   | user Deletion            |                                 |             |
-| FR4   | user Information update  | M2                              |             |
-| FR5   | users information query  |                                 |             |
-| FR6   | category creation        | M3, M6                          |             |
-| FR7   | category delete          | M5                              |             |
-| FR8   | category query           | M7                              |             |
-| FR9   | item creation            | M13, M16                        |             |
-| FR10  | item querying            | M17                             |             |
-| FR11  | item update              | M14                             |             |
-| FR12  | item delete              | m15                             |             |
-| FR13  | item search              | M37                             |             |
-| FR14  | item purchase            | M8, M9, M10, M11, M12, M20, M22 |             |
-| FR15  | balance querying         | M19, M21                        |             |
-| FR16  | purchase confirmation    | M24, M25                        |             |
-| FR17  | purchase completion      | M26, M27                        |             |
-| FR18  | feedbacks submission     | M28, M29, M30, M31              |             |
-| FR19  | feedbacks query          | M32, M33                        |             |
-| FR20  | community selection      | M38, M39, M40, M41, M42         |             |
-| FR21  | balance update           | M36                             |             |
-| FR22  | user validation          | M34                             |             |
-| FR23  | Promote user to be admin | M35                             |             |
+The traceability matrices between the requirements and the modules / UI components, and the anticipated changes and the modlues are shown in the following tables. 
 
-Table 3: Trace Between Functional Requirements and Modules
+Table 5. Trace Between User Interface Requirements and Components
 
-| Anticipated Changes | Modules |
-| ------------------- | ------- |
-| AC1                 | ?       |
+| User Interface requirements |UI Components   |	
+| ---- | ------- | 	
+|  UIF1 |  CP1, CP4, CP5, CP13     |	
+|  UIF2 |   CP14   |	
+|  UIF3 |  CP6    |	
+|  UIF4 |   CP7   |	
+|  UIF5 |  CP1, CP2, CP10   |	
+|  UIF6 |   CP1, CP2, CP9   |	
+|  UIF7 |   CP9, CP17, CP18, CP19   |	
+|  UIF8 |  CP1, CP2, CP8   |	
+|  UIF9 |    CP1, CP2,  CP1, CP2, CP11  |	
+|  UIF10 |   CP1, CP2, CP20   |	
+|  UIF11|    CP1, CP2, CP21  |	
+|  UIF12|   CP1, CP2, CP15   |	
+|  UIF13|   CP1, CP2, CP16   |	
+|  UIF14|   CP1, CP2, CP11    |	
+|  UIF15|   CP1, CP12, CP22, CP23   |	
 
-Table 4: Trace Between Anticipated Changes and Modules
+
+Table 6. Trace Between Functional Requirements and Modules	
+| Functional Requirement | Module Name   |
+| ---- | ------- |	
+| FR1 |  M8 | 
+| FR2 | M7  | 
+| FR3 | M1 |
+| FR4 | M1  | 
+| FR5 |  M1 | 
+| FR6 |  M2  |
+| FR7 |  M2 | 
+| FR8 |M2 | 
+| FR9 |  M4 | 
+| FR10 |   M4| 
+| FR11 |  M4 | 
+| FR12 |  M4 | 
+| FR13 |  M12 |
+| FR14 |  M5, M3|
+| FR15 |   M6  | 
+| FR16 |  M9 | 
+| FR17 |   M9 |
+| FR18 |  M10 | 
+| FR19 |  M10  | 
+| FR20 |   M13 | 
+| FR21 |   M11,M15 |
+| FR22 |   M11  |
+| FR23 |  M11  | 
+
+
+Table 7. Trace Between Anticipated Changes and Modules	/ UI Components
+
+| Anticipated Changes | Modules /UI Components  |	
+| ---- | ------- | 	
+|   AC1   |  M1      |	
+|   AC2  |    M2     |
+|   AC3   |    M3     |
+|   AC4   |     M4    |
+|   AC5   |     M14    |
+|   AC6   |    M15     |
+|   AC7   |      M5   |
+|   AC8   |     M6    |
+|   AC9   |    M7     |
+|   AC10   |     M8    |
+|   AC11   |     M9    |
+|   AC12   |     M10    |
+|   AC13   |     M11    |
+|   AC14   |     M11    |
+|   AC15   |     M12    |
+|   AC16   |     M13    |
+|   AC17   |     CP13   |
+|   AC18   |     CP5    |
+|   AC19   |     CP14    |
+|   AC20   |     CP24    |
+|   AC21   |     CP6    |
+|   AC22   |      CP7   |
+|   AC23   |   CP20, CP21     |
+|   AC24   |   CP15      |
+|   AC25   |   CP17, CP18     |
 
 ## 7. Module Interface Specification
 
@@ -532,6 +590,8 @@ None
 
 A list of changes has been made based on the feedback for requirements and the above design details in this document, and the detail changes and the links are shown in the following table.
 
+Table 8. A list of changes in the version 2 of SRS
+
 | No. | Changes                                                                                                                                                                                                                                                                                                                                                                              | Reasons                                                 | Links to SRS                                                                                                                                           | SRS Commits                                                                                                                                                  |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | 1   | Update Use Case Diagram                                                                                                                                                                                                                                                                                                                                                              | Adding more functionalities for administrators and users | [1.3 Product Scope: Use Case Diagram](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#13-product-scope)             | [update use case diagram(5552581)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)                              |
@@ -541,12 +601,13 @@ A list of changes has been made based on the feedback for requirements and the a
 | 5   | Update Assumptions and Dependencies                                                                                                                                                                                                                                                                                                                                                  | Adding software design dependencies                     | [2.6 Assumptions and Dependencies](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#26-assumptions-and-dependencies) | [add software design dependencies(b4b3710)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)                     |
 | 6   | Update User Interface                                                                                                                                                                                                                                                                                                                                                                | Adding more details for UI                              | [3.1.1 User interface](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#311-user-interfaces)                         | [update user interfaces(0c99f64)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)                               |
 | 7   | Update Functional Requirement                                                                                                                                                                                                                                                                                                                                                        | Add three more functional requirements                  | [3.2 Functional](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#32-functional)                                     | [add three more functional requirements(7d833de)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)               |
-| 9   | Number the quality requirements                                                                                                                                                                                                                                                                                                                                                      | For traceability                                        | [3.3 Quality of Service](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#33-quality-of-service)                     | [number the quality requirement(c3c1f5e)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)                       |
-| 10  | ?TA feedback: 3.3.1 What are these performance metrics based on? Would love references here.                                                                                                                                                                                                                                                                                         |                                                         | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#331-performance                                                     |                                                                                                                                                              |
-| 11  | ? TA feedback:what is the availability based on? Is this realistic?                                                                                                                                                                                                                                                                                                                  |                                                         | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#334-availability                                                    |                                                                                                                                                              |
-| 12  | ?TA feedback: how specifically will your product fit these compliance metrics? Also references, please.                                                                                                                                                                                                                                                                              |                                                         | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#34-compliance                                                       |                                                                                                                                                              |
-| 13  | ? TA feedback: I would love some more design details on how this is coming together. What kind of software specifics you might need. I know SRS isn't supposed to talk much about the solution space (you'll get into that in the project) but some speculation goes a long way. Where is this cost coming from? State what you're assumptions are even if they're bad ones for now. |                                                         | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#35-design-and-implementation                                        |                                                                                                                                                              |
-| 14  | Add sources of funding                                                                                                                                                                                                                                                                                                                                                               | feedback from SRS                                       | [3.5.6 Cost](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#356-cost)                                              | [number the quality requirement(c3c1f5e)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)                       |
+| 8   | Number the quality requirements                                                                                                                                                                                                                                                                                                                                                      | For traceability                                        | [3.3 Quality of Service](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#33-quality-of-service)                     | [number the quality requirement(c3c1f5e)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)                       |
+| 9  | ?TA feedback: 3.3.1 What are these performance metrics based on? Would love references here.                                                                                                                                                                                                                                                                                         |                                                         | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#331-performance                                                     |                                                                                                                                                              |
+| 10  | ? TA feedback:what is the availability based on? Is this realistic?                                                                                                                                                                                                                                                                                                                  |                                                         | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#334-availability                                                    |                                                                                                                                                              |
+| 11  | ?TA feedback: how specifically will your product fit these compliance metrics? Also references, please.                                                                                                                                                                                                                                                                              |                                                         | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#34-compliance                                                       |                                                                                                                                                              |
+| 12  | ? TA feedback: I would love some more design details on how this is coming together. What kind of software specifics you might need. I know SRS isn't supposed to talk much about the solution space (you'll get into that in the project) but some speculation goes a long way. Where is this cost coming from? State what you're assumptions are even if they're bad ones for now. |                                                         | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#35-design-and-implementation                                        |                                                                                                                                                              |
+| 13  | Add sources of funding                                                                                                                                                                                                                                                                                                                                                               | feedback from SRS                                       | [3.5.6 Cost](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#356-cost)                                              | [number the quality requirement(c3c1f5e)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)                       |
+| 14  | Update Verification  | Due to the functional requirements changes | [4 Verification](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#4-verification)  |  [update verification(1ffe530)](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history)   |
 
 ## 9. Dependency Diagram
 
