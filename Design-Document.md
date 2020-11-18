@@ -23,15 +23,14 @@ Fang Ye - 400273067<br>
   - 2.1 [Anticipated Changes](#21-anticipated-changes)
   - 2.2 [Unlikely Changes](#22-unlikely-changes)
 - 3 [Concepts](#3-concepts)
-- 4 [Modular Decomposition](#4-modular-decomposition)
-  - 4.1 [Architecture Overview](#41-architecture-overview)
-  - 4.2 [User Interface Components](#42-user-interface-components)
-  - 4.3 [Modules](#43-modules)
-- 5 [Module Interface Specification](#5-module-interface-specification)
-- 6 [SRS changes](#6-srs-changes)
-- 7 [Dependency Diagram](#7-dependency-diagram)
-- 8 [Significant Design](#8-significant-design)
-- 9 [User Interface Specification](#9-user-interface-specification)
+- 4 [User Interface Components](#4-user-interface-components)
+- 5 [Modules](#5-Modules)
+- 6 [Traceability Matrix](#6-traceability matrix)
+- 7 [Module Interface Specification](#7-module-interface-specification)
+- 8 [SRS changes](#8-srs-changes)
+- 9 [Dependency Diagram](#7-dependency-diagram)
+- 10 [Significant Design](#8-significant-design)
+- 11 [User Interface Wireframe](#9-user-interface-wireframe)
 
 ## Revision History
 
