@@ -539,7 +539,7 @@ None
 | ------- | --- | --------------------------- | -------------------- |
 |readBalanceInfo|string |walletInfoObj|user_not_found|
 |readAccountHistory|string| | user_not_found|
-|transferCreditTo|string, string, ℤ | | user_not_found |
+|transferCreditTo|string, string, ℝ | | user_not_found |
 
 #### Semantics
 ##### State Variables
@@ -559,7 +559,7 @@ readAccountHistory(userId):
 
 transferCreditTo(senderId, receiverId, creditUnit):
 - transition:  
-obj.balance = obj.balance - creditUnit  where (∃obj: S | (obj.user_id == senderId) )
+obj.balance = obj.balance - creditUnit  where (∃obj: S | (obj.user_id == senderId) )\
 obj.balance = obj.balance + creditUnit  where (∃obj: S | (obj.user_id == receiverId) )
 - exception: exc := ((senderId ∉ S ⋁ receiverId ∉ S) => user_not_found)
 
