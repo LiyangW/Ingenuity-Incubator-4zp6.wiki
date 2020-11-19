@@ -35,7 +35,7 @@ Fang Ye - 400273067<br>
   - 7.6 [MIS for Wallet Module](#76-mis-for-wallet-module)
   - 7.7 [MIS for Login Module](#77-mis-for-login-module)  
   - 7.8 [MIS for User SignUp Module](#78-mis-for-user-signup-module)
-  - 7.9 [MIS for Purchase Module](#79-mis-for-user-purchase-module)
+  - 7.9 [MIS for Purchase Module](#79-mis-for-purchase-module)
   - 7.10 [MIS for Feedback Module](#710-mis-for-feedback-module)  
   - 7.11 [MIS for Admin Module](#711-mis-for-admin-module)
   - 7.12 [MIS for Search Module](#712-mis-for-search-module)
