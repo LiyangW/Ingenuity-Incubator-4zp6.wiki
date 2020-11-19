@@ -336,7 +336,7 @@ S = set of categoryInfoObj
 |updateCategory| string, categoryInfoObj| |category_not_found |
 |deleteCategory|string | | category_not_found |
 |addCategory|categoryInfoObj||ValueError|
-|getCategories||set of categoryInfoObj||
+|getCategories||S||
 
 #### Semantics
 ##### State Variables
@@ -391,7 +391,7 @@ S = set of orderInfoObj
 |updateOrder| string, orderInfoObj| |order_not_found |
 |deleteOrder|string | | order_not_found |
 |addOrder|orderInfoObj||ValueError|
-|readOrdersOfUser(userId)||set of orderInfoObj|user_not_found|
+|readOrdersOfUser(userId)||S|user_not_found|
 
 #### Semantics
 ### State Variables
@@ -445,7 +445,7 @@ S = set of itemInfoObj
 |updateItem| string, itemInfoObj| |item_not_found |
 |deleteItem|string | | item_not_found |
 |addItem|itemInfoObj||ValueError|
-|readItems()||set of itemInfoObj||
+|readItems()||S||
 
 #### Semantics
 ##### State Variables
@@ -497,7 +497,7 @@ S = set of transactionInfoObj
 | ------- | --- | --------------------------- | -------------------- |
 |readTransaction|string |transactionInfoObj|transaction_not_found|
 |addTransaction|transactionInfoObj| | transaction_not_found|
-|readTransactionsForUser|string | set of transactionInfoObj | user_not_found |
+|readTransactionsForUser|string | S | user_not_found |
 
 #### Semantics
 ##### State Variables
