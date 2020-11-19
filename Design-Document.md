@@ -588,7 +588,38 @@ login(loginParams):
 #### Assumptions
 None
 
+### 7.12 MIS for Search module
+#### Module
+Search
+#### Uses
+itemInfoObj
+#### Syntax
+##### Exported Constants
+None
+##### Exported Types
+S = Set of itemInfoObj 
+##### Exported Access Programs
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+| search | string | S | item_not_found |
+| rankResults | S |  | empty_set |
 
+#### Semantics
+##### State Variables
+S: set of orderInfoObj
+##### State Invariants
+None
+##### Access Routine Semantics
+search(string):
+- output: out:= {itemInfoObj: S| name and description of the item partially match the search keyword }
+- exception: exc := (S = ∅ => item_not_found)
+
+rankResults(S):
+- transition: {itemInfoObj: S| items are in order}
+- exception: exc := (S = ∅ => empty_set)
+
+#### Assumptions
+- All items from different categories have certain criteria to be compared so that an algorithm can be designed to rank searching results
 
 
 
