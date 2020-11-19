@@ -611,7 +611,8 @@ UserInfoObj = TODO
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-| registerUser | list of strings | UserInfoObj | TODO |
+| registerUser | list of strings | UserInfoObj |  |　amount_of_info_error, invalid_input_error |
+| validateInput | list of strings, list of strings | Boolean | number_of_items_error, number_of_rules_error |
 
 #### Semantics
 ##### State Variables
@@ -620,11 +621,18 @@ None
 None
 ##### Access Routine Semantics
 registerUser(inputList):
-output: UserInfoObj := TODO
-exception: TODO 
+output: UserInfoObj := userInfoObject
+exception: len(inputList) != 10 => number_of_items_error, validateInput(inputList) == False => invalid_input_error
+
+validateInput(inputList, ruleset):
+output: validation := False if (∃ item ∈ inputList | item violates the corresponding rule in the ruleset)
+exception: len(inputList) != 10 => number_of_items_error, len(ruleset) != 10 => number_of_rules_error
+
 
 #### Assumptions
-TODO
+- Rules in the ruleset has the same order with the inputList for user registration
+- Programs can be developed to determine if an input is valid or not, based on the corresponding rule in the ruleset
+- All input fields are required during the registration process so that the number of items in the inputList equals the number of input fields that appear during the registration process
 
 ### 7.9 MIS for Purchase Module
 #### Module
