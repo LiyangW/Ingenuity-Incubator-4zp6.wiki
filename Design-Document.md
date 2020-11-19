@@ -598,9 +598,9 @@ login(user_name, user_password):
 #### Assumptions
 None
 
-### 7.8 MIS for Sign-up
+### 7.8 MIS for User SignUp Module
 #### Module
-Sign-up
+SignUp
 #### Uses
 None
 #### Syntax
@@ -731,7 +731,7 @@ addFeedback(feedbackID, orderID, feedbackContent):
 #### Assumptions
 None
 
-### 7.11 MIS for Admin module
+### 7.11 MIS for Admin Module
 #### Module
 Admin
 #### Uses
@@ -769,7 +769,7 @@ adjustUserBanalce(numberOfCredit, userID):
 #### Assumptions
 - The only way to change the balance of a certain user is to add the original credit amount to its account
 
-### 7.12 MIS for Search module
+### 7.12 MIS for Search Module
 #### Module
 Search
 #### Uses
@@ -803,7 +803,7 @@ rankResults(S):
 - All items from different categories have certain criteria to be compared so that an algorithm can be designed to rank searching results
 
 
-### 7.13 MIS for Community module
+### 7.13 MIS for Community Module
 #### Module
 Community
 #### Uses
