@@ -507,13 +507,13 @@ None
 ##### Access Routine Semantics
 readTransaction(transactionID):
 - output: out := obj such that (∃obj: S | (obj.transaction_id == transactionID) )
-- exception: exc := (itemID ∉ S => transaction_not_found)
+- exception: exc := (transactionOD ∉ S => transaction_not_found)
 
 
 addTransaction(transactionInfoObj):
 - transition: S = S ∪ {transactionInfoObj} 
 - output: out := none
-- exception: exc := invalid format of item object => ValueError
+- exception: exc := invalid format of transaction object => ValueError
 
 readTransactionsForUser(userId):
 - output: out := S such that (∀obj: S | (obj.seller_id == userId ⋁ obj.buyer_id == userId) ) 
