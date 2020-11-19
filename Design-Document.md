@@ -597,6 +597,34 @@ login(loginParams):
 #### Assumptions
 None
 
+### 7.8 MIS for Sign-up
+#### Module
+Sign-up
+#### Uses
+None
+#### Syntax
+##### Exported Constants
+None
+##### Exported Types
+UserInfoObj = TODO
+##### Exported Access Programs
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+| registerUser | list of strings | UserInfoObj | TODO |
+
+#### Semantics
+##### State Variables
+None
+##### State Invariants
+None
+##### Access Routine Semantics
+registerUser(inputList):
+output: UserInfoObj := TODO
+exception: TODO 
+
+#### Assumptions
+TODO
+
 ### 7.9 MIS for Trading Logic Module
 #### Module
 TradeLogic
