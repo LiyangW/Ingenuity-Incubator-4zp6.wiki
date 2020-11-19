@@ -597,11 +597,11 @@ login(loginParams):
 #### Assumptions
 None
 
-### 7.10 MIS for Community module
+### 7.10 MIS for Feedback module
 #### Module
-Community
+Feedback
 #### Uses
-userAdmin, Item, Order
+Purchase
 #### Syntax
 ##### Exported Constants
 None
@@ -651,11 +651,11 @@ addFeedback(feedbackID, orderID, feedbackContent):
 #### Assumptions
 None
 
-### 7.11 MIS for Community module
+### 7.11 MIS for Admin module
 #### Module
-UserAdmin
+Admin
 #### Uses
-None
+User, Blockchain Client
 #### Syntax
 ##### Exported Constants
 None
