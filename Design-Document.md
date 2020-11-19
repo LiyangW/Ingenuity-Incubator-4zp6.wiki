@@ -327,7 +327,7 @@ None
 ##### Exported Constants
 None
 ##### Exported Types
-categoryInfoObj = tuple of (category_id: string, category_name: string)
+categoryInfoObj = tuple of (category_id: string, category_name: string)\
 S = set of categoryInfoObj
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
@@ -382,7 +382,7 @@ None
 ##### Exported Constants
 None
 ##### Exported Types
-orderInfoObj = tuple of (order_id: string, user_id: string, item_id: string, quantity: ℤ, transaction_time: Date, status: {paid, shipped, delivered, returned, cancelled, refunded})
+orderInfoObj = tuple of (order_id: string, user_id: string, item_id: string, quantity: ℤ, transaction_time: Date, status: {paid, shipped, delivered, returned, cancelled, refunded})\
 S = set of orderInfoObj
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
@@ -436,7 +436,7 @@ None
 ##### Exported Constants
 None
 ##### Exported Types
-itemInfoObj = tuple of (item_id: string, stock_num: ℕ)
+itemInfoObj = tuple of (item_id: string, stock_num: ℕ)\
 S = set of itemInfoObj
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
@@ -490,7 +490,7 @@ None
 ##### Exported Constants
 None
 ##### Exported Types
-transactionInfoObj = tuple of (transaction_id: string, order_id: string, seller_id: string, buyer_id: string, transaction_date: Date, currency_amount: ℝ)
+transactionInfoObj = tuple of (transaction_id: string, order_id: string, seller_id: string, buyer_id: string, transaction_date: Date, currency_amount: ℝ)\
 S = set of transactionInfoObj
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
@@ -543,7 +543,7 @@ None
 
 #### Semantics
 ##### State Variables
-walletInfoObj = tuple of (user_id: string, balance: ℝ)
+walletInfoObj = tuple of (user_id: string, balance: ℝ)\
 S: set of walletInfoObj
 ##### State Invariants
 None
@@ -586,7 +586,7 @@ None
 
 #### Semantics
 ##### State Variables
-user_name: string
+user_name: string\
 user_password: string
 ##### State Invariants
 None
