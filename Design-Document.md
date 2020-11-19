@@ -588,6 +588,44 @@ login(loginParams):
 #### Assumptions
 None
 
+### 7.11 MIS for Community module
+#### Module
+UserAdmin
+#### Uses
+None
+#### Syntax
+##### Exported Constants
+None
+##### Exported Types
+None
+##### Exported Access Programs
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+| validateUser | Int | Boolean | |
+| promoteUserToAdmin | Int | | user_not_found |
+| adjustUserBalance | Int, Int | | user_not_found |
+
+
+#### Semantics
+##### State Variables
+pendingRequestList
+##### State Invariants
+None
+##### Access Routine Semantics
+validateUser(userID):
+- output: result := true if (∃obj: userInfoObj | (obj.userID == userID) )
+
+promoteUserToAdmin(userID):
+- transition: pendingRequestList ∪ {userID}
+- exception: exc := validateUser(userID) == False
+
+adjustUserBanalce(numberOfCredit, userID):
+- transition: obj.balance += numberOfCredit, where (obj.userID == userID)
+- exception: exc:= validateUser(userID) == False
+
+#### Assumptions
+- The only way to change the balance of a certain user is to add the original credit amount to its account
+
 ### 7.12 MIS for Search module
 #### Module
 Search
@@ -622,6 +660,57 @@ rankResults(S):
 - All items from different categories have certain criteria to be compared so that an algorithm can be designed to rank searching results
 
 
+### 7.13 MIS for Community module
+#### Module
+Community
+#### Uses
+None
+#### Syntax
+##### Exported Constants
+None
+##### Exported Types
+communityInfoObj
+##### Exported Access Programs
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+| readCommunity | Int | communityInfoObj | community_not_found |
+| updateCommunity | Int, communityInfoObj | | community_not_found |
+| deleteCommunity | Int | | community_not_found |
+| addCommunity | communityInfoObj | | ValueError |
+| readCommunities | | set of communityInfoObj | |
+
+
+#### Semantics
+##### State Variables
+S: set of communityInfoObj 
+##### State Invariants
+None
+##### Access Routine Semantics
+readCommunity(communityID):
+- output: out := obj such that (∃obj: S | (obj.community_id == communityID) )
+- exception: exc := (communityID ∉ S => community_not_found)
+
+updateCommunity(communityID, communityInfoObj)：
+- transition: obj = communityInfoObj where (∃obj: S | (obj.community_id == communityID) )
+- output: out := none
+- exception: exc := (communityID ∉ S => community_not_found)
+
+deleteCommunity(communityID)：
+- transition: (communityID ∈ S => S = (𝑆 - community(communityID))
+- output: out := none
+- exception: exc := (communityID ∉ S => community_not_found)
+
+addCommunity(communityInfoObj):
+- transition: S = S ∪ communityInfoObj}
+- output: out := none
+- exception: exc := invalid format of community object => ValueError
+
+readCommunities():
+- output: out := S
+- exception: exc := none
+
+#### Assumptions
+None
 
 
 
