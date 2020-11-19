@@ -277,7 +277,7 @@ Table 7. Trace Between Anticipated Changes and Modules	/ UI Components
 #### Module
 User
 #### Uses
-None
+Community
 #### Syntax
 ##### Exported Constants
 None
@@ -431,7 +431,7 @@ None
 #### Module
 Item
 #### Uses
-None
+Category
 #### Syntax
 ##### Exported Constants
 None
@@ -597,11 +597,11 @@ login(loginParams):
 #### Assumptions
 None
 
-### 7.11 MIS for Community module
+### 7.11 MIS for Admin module
 #### Module
-UserAdmin
+Admin
 #### Uses
-None
+User, Blockchain Client
 #### Syntax
 ##### Exported Constants
 None
