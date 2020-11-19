@@ -693,7 +693,7 @@ adjustUserBanalce(numberOfCredit, userID):
 #### Module
 Search
 #### Uses
-itemInfoObj
+Item
 #### Syntax
 ##### Exported Constants
 None
