@@ -282,7 +282,7 @@ None
 ##### Exported Constants
 None
 ##### Exported Types
-userInfoObj = tuple of (userid: string, user_name: string)
+userInfoObj = tuple of (userid: string, user_name: string, admin: 𝔹)
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
