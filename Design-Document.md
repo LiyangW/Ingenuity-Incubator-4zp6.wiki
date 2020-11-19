@@ -647,31 +647,32 @@ None
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-| buyerRequireOrder | int, int, int | TODO | buyer_not_found, seller_not_found, item_not_found |
-| sellerReceiveOrder | int, int | TODO | seller_not_found, order_not_found |
-| sellerCompleteOrder | int, int | TODO | seller_not_found, order_not_found |
-| buyerCompleteOrder | int, int | TODO | buyer_not_found, order_not_found |
+| buyerRequireOrder | int, int, int |  | buyer_not_found, seller_not_found, item_not_found |
+| sellerReceiveOrder | int, int |  | seller_not_found, order_not_found |
+| sellerCompleteOrder | int, int |  | seller_not_found, order_not_found |
+| buyerCompleteOrder | int, int |  | buyer_not_found, order_not_found |
 
 #### Semantics
 ##### State Variables
-None
+orderChecked : Boolean
+orderCompleted : Boolean
 ##### State Invariants
 None
 ##### Access Routine Semantics
 buyerRequireOrder(buyerId,sellerId,itemId):
-- transition: TODO
+- transition: orderChecked:= False
 - exception: validateUser(buyerID) == False => buyer_not_found,  validateSeller(sellerID) == False => seller_not_found, validateItem(itemID) == False => item_not_found
 
 sellerReceiveOrder(sellerId,orderId):
-- transition: TODO
+- transition: orderChecked:= True
 - exception: validateSeller(sellerID) == False => seller_not_found, validateItem(itemID) == False => item_not_found
 
 sellerCompleteOrder(sellerId,orderId):
-- transition: TODO
+- transition: orderCompleted:= False
 - exception: validateSeller(sellerID) == False => seller_not_found, validateItem(itemID) == False => item_not_found
 
 buyerCompleteOrder(buyerId,orderId):
-- transition: TODO
+- transition: orderCompleted:= True
 - exception: validateUser(buyerID) == False => buyer_not_found,  validateItem(itemID) == False => item_not_found
 
 #### Assumptions
