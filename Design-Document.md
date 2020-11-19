@@ -625,7 +625,7 @@ exception: TODO
 #### Assumptions
 TODO
 
-### 7.9 MIS for Trading Logic Module
+### 7.9 MIS for Purchase Module
 #### Module
 TradeLogic
 #### Uses
