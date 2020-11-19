@@ -277,7 +277,7 @@ Table 7. Trace Between Anticipated Changes and Modules	/ UI Components
 #### Module
 User
 #### Uses
-Community
+None
 #### Syntax
 ##### Exported Constants
 None
@@ -431,7 +431,7 @@ None
 #### Module
 Item
 #### Uses
-Category
+None
 #### Syntax
 ##### Exported Constants
 None
@@ -597,11 +597,65 @@ login(loginParams):
 #### Assumptions
 None
 
-### 7.11 MIS for Admin module
+### 7.10 MIS for Community module
 #### Module
-Admin
+Community
 #### Uses
-User, Blockchain Client
+userAdmin, Item, Order
+#### Syntax
+##### Exported Constants
+None
+##### Exported Types
+feedbackInfoObj = tuple of (feedbackID: int, feedbackContent: string, userID: int, itemID: int, orderID: int), S = set of feedbackInfoObj
+##### Exported Access Programs
+| Routine Name |  In  |  Out  | Exceptions |
+| ------- | --- | --------------------------- | -------------------- |
+| readFeedback | Int | feedbackInfoObj | feedback_not_found |
+| readFeedbacksItem | Int | S | item_not_found |
+| readFeedbacksUser | int | S | user_not_found |
+| removeFeedbcak | int | | feedback_not_found |
+| editFeedback | int, feedbackInfoObj | | feedback_not_found |
+| addFeedback | int, int, string | feedbackInfoObj | order_not_found |
+
+
+#### Semantics
+##### State Variables
+S: set of communityInfoObj 
+##### State Invariants
+None
+##### Access Routine Semantics
+readFeedback(feedbackID):
+- output: out := obj such that (∃obj: S | (obj.feedback_id == communityID) )
+- exception: exc := (communityID ∉ S => feedback_not_found)
+
+readFeedbacksItem(itemID):
+- output: S :=  {feedbackInfoObj | (obj.item_id == itemID)}
+- exception: exc := valiadateItem(itemID) == False => item_not_found
+
+readFeedbacksUser(userID):
+- output: S :=  {feedbackInfoObj | (obj.user_id == userID)}
+- exception: exc := valiadateUser(userID) == False => user_not_found
+
+removeFeedback(feedbackID):
+- transition: (feedbackID ∈ S => S = (𝑆 - readFeedback(feedbackID))
+- exception: exc := (feedbackID ∉ S => feedback_not_found)
+
+editFeedback(feedbackID, feedbackInfoObj):
+- transition: obj = feedbackInfoObj where (∃obj: S | (obj.feedback_id == feedbackID) )
+- exception: exc := (feedbackID ∉ S => feedback_not_found)
+
+addFeedback(feedbackID, orderID, feedbackContent):
+- output: new_feedbackInfoObj := feedbackInfoObj(feedbackID, feedbackContent, Order.getUserId(orderID), Order.getItemID(orderID), orderID)
+- exception: exc := validateOrder(orderID) == False => order_not_found
+
+#### Assumptions
+None
+
+### 7.11 MIS for Community module
+#### Module
+UserAdmin
+#### Uses
+None
 #### Syntax
 ##### Exported Constants
 None
