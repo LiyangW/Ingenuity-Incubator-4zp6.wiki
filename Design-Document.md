@@ -582,17 +582,18 @@ None
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-|login|TODO ||login_failed|
+|login|string, string ||login_failed|
 
 #### Semantics
 ##### State Variables
-
+user_name: string
+user_password: string
 ##### State Invariants
 None
 ##### Access Routine Semantics
-login(loginParams):
-- transition:
-- exception: 
+login(user_name, user_password):
+- transition: The backend confirms the user name and password are matching => login succeeds
+- exception: Incorrect password for the corresponding user name => login_failed
 
 #### Assumptions
 None
