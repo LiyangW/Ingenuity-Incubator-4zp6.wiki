@@ -550,12 +550,12 @@ None
 ##### Access Routine Semantics
 readBalanceInfo(userId):
 - output: out := obj such that (∃obj: S | (obj.user_id == userId) )
-- exception: exc := (userId ∉ S => transaction_not_found)
+- exception: exc := (userId ∉ S => user_not_found)
 
 
 readAccountHistory(userId):
 - output: out := Transaction.readTransactionsForUser(userId)
-- exception: exc := (userId ∉ S => transaction_not_found)
+- exception: exc := (userId ∉ S => user_not_found)
 
 transferCreditTo(senderId, receiverId, creditUnit):
 - transition:  
