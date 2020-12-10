@@ -6,13 +6,13 @@
  * Team Aquafina: Liyang Wang, Shanghong Shen, Kexin Liu, Weijie Liang, Fang Ye
  * Team BlockchainBoyz (joined the meeting after 12.30pm)
 
-**Meeting Objective:**  Prototype and project IP issue discussion <br>
+**Meeting Objective:**  Mockup and project IP issue discussion <br>
 
 ## Meeting Agenda
    * Check-in(12.00pm)
    * Discuss the security problems about open-sourcing front-end code with team Aquafina(12.05pm-12.10pm)
-   * Team Aquafina presented initial version of prototype(12.10pm-12.15pm)
-   * Discuss about the prototype between Dr. Benson Honig's team and team Aquafina(12.15pm-12.30pm)
+   * Team Aquafina presented initial version of mockup(12.10pm-12.15pm)
+   * Discuss about the mockup between Dr. Benson Honig's team and team Aquafina(12.15pm-12.30pm)
    * Joint discussion on security concerns for an open source model or a proprietary model among Dr. Benson Honig, team Aquafina and team BlockchainBoyz (12.30pm-1.00pm)
    * Check-out(1.00pm)
 
@@ -27,8 +27,8 @@
    * Dr. Benson Honig would like to obtain a more robust system.
    * Shanghong indicated that blockchain technology actually was not implemented by banks in daily life. 
 
-* Initial prototype discussion with Dr. Benson Honig and his team
-   * Generally, Dr. Benson Honig thought we had done a great layout on our initial prototype. 
+* Initial mockup discussion with Dr. Benson Honig and his team
+   * Generally, Dr. Benson Honig thought we had done a great layout on our initial mockup. 
    * Dr. Benson Honig suggested we could replace the current headings "product", "service and "competence" with "product", "physical service" and "virtual service" to better clarify the categories.
    * Shanghong pointed out the concern on copyrights for used pictures in our websites.
    * Dr. Benson Honig explained that we could use any paid pictures on their website. For other pictures not from their website, we could tell their team the source of pictures and they would pay for them. 
@@ -43,7 +43,7 @@
 
 ## Action items
    * The client will provide more information about Terms and conditions   
-   * Send the materials of UI prototype to Dr. Ana Cristina Siqueira and they will give more feedback on the UI design
+   * Send the materials of UI mockup to Dr. Ana Cristina Siqueira and they will give more feedback on the UI design
    * Arrange the next meeting to discuss the program design(before Nov. 27, 2020)
 
 
