@@ -1,7 +1,7 @@
 # DataStructure
 
 `User`
-```json
+```
 {
     email: string,
     address: string,
@@ -25,7 +25,7 @@
 }
 ```
 `Address`
-```json
+```
 {
     id: string,
     address: string,
@@ -36,14 +36,14 @@
 }
 ```
 `Community`
-```json
+```
 {
     id: string,
     name: string
 }
 ```
 `Item`
-```json
+```
 {
     id: string,
     category: string (one of product, service, expertise),
@@ -58,7 +58,7 @@
 }
 ```
 `SubCategory`
-```json
+```
 {
     id: string,
     name: string,
@@ -66,7 +66,7 @@
 }
 ```
 `Feedback`
-```json
+```
 {
     id: id,
     itemID: string,
@@ -77,7 +77,7 @@
 }
 ```
 `Order`
-```json
+```
 {
     buyerID: string,
     sellerID: string,
@@ -88,7 +88,7 @@
 }
 ```
 `Transaction`
-```json
+```
 {
     id: string,
     senderID: string,
