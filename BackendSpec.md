@@ -62,7 +62,7 @@
 {
     id: string,
     name: string,
-    username: string(foreign key)
+    userId: string(foreign key)
 }
 ```
 `Feedback`
