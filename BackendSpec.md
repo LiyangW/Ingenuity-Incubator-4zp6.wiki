@@ -8,7 +8,7 @@
     password: string(hashed?),
     username: string,
     phoneNumber: string,
-    communityId: string,
+    communityID: string,
     country: string,
     admin: boolean,
     registerTime: DateTime,
@@ -53,8 +53,8 @@
     stock: int,
     description: string,
     discount: float,
-    subCategory: subCategoryID,
-    userId: string (foreign key)
+    subCategoryID: string,
+    userID: string (foreign key)
 }
 ```
 `SubCategory`
@@ -62,7 +62,7 @@
 {
     id: string,
     name: string,
-    userId: string(foreign key)
+    userID: string(foreign key)
 }
 ```
 `Feedback`
