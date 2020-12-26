@@ -54,7 +54,7 @@
     description: string,
     discount: float,
     subCategory: subCategoryID,
-    username: string (foreign key)
+    userId: string (foreign key)
 }
 ```
 `SubCategory`
