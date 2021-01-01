@@ -79,7 +79,7 @@
     country: string,
     postcode: string,
     totalItemPrice: int,
-    taxPrice: int,
+    taxPrice: int（0 for now),
     shipingTrackingNumber: string
 }
 ```
