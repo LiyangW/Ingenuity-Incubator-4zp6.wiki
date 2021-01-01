@@ -18,7 +18,7 @@ Table of Contents
 * [Revision History](#revision-history)
 * 1 [Introduction](#1-introduction)
   * 1.1 [Document Purpose](#11-document-purpose)
-  * 1.2 [Work Scope](#12-product-scope)
+  * 1.2 [Work Scope](#12-work-scope)
   * 1.3 [Product Scope](#13-product-scope)
   * 1.4 [Definitions, Acronyms and Abbreviations](#14-definitions-acronyms-and-abbreviations)
   * 1.5 [References](#15-references)
@@ -26,7 +26,7 @@ Table of Contents
 * 2 [Product Overview](#2-product-overview)
   * 2.1 [Product Perspective](#21-product-perspective)
   * 2.2 [Product Functions](#22-product-functions)
-  * 2.3 [Stakeholders](#23-Stakeholders)
+  * 2.3 [Stakeholders](#23-stakeholders)
   * 2.4 [Product Constraints](#24-product-constraints)
   * 2.5 [User Characteristics](#25-user-characteristics)
   * 2.6 [Assumptions and Dependencies](#26-assumptions-and-dependencies)
@@ -62,7 +62,6 @@ Table of Contents
 |2.0    | No8 19, 2020 | Improve the requirements after the detail design |
 
 ## 1. Introduction
-[test](https://github.com/yef2019/important/blob/master/Design-Document.md#user-interface-components-components-tree)
 ### 1.1 Document Purpose
 This requirement document is for the final year capstone project which is being developed by the team Aquafina. The purpose of this document is to present a detailed description of a new webpage application that acts as a community currency wallet and a marketplace for the client of the project - the team Reframery. It will mainly explain the purpose of this web application, the user interfaces, and the specific functions of the web application. It also explains the constraints of this application and the expected software quality. This document is intended for the designers, developers and testers in team Aquafina and team BlockchainBoyz. It is also for the stakeholders of the application, and the detailed stakeholders are described in section 2. 
 
@@ -87,7 +86,7 @@ This webpage application will help diverse individuals and small business to sta
 
 **Use Case Diagram**
 
-![avatar](https://github.com/yef2019/src/blob/master/img/User_Case_Diagram.jpg)
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/use_case_diagram.jpg)
 
 **Product Use Case(PUC) Table**
 | PUC No.| PUC Name |Actors |
@@ -339,23 +338,24 @@ Requirements that may be delayed until future versions of the system:
 The user interface for the RCC project has been designed in the early-stage prototype by the client. The application shall inherit its functionality, allowing users to trade products and services using community currency. The user interface shall be simple and focus on usability. The user interface shall be compatible with any browser by which users can access the application.
 The application should have the following user interfaces:
 
-| ID | Interface   |
-| ---- | ------- | 
-|   UIF1   |    Home page should include the navigation bar, sidebar, search bar, and lists of product/service/competence.     |
-|   UIF2  |    A Product page for all users should include the detail information for a item , such as item name, price, address, description.    |
-|   UIF3   |    Registration page for new users. The screen should require users to type in their preferred username, password, email, and choose their community and if they registered as administrators. Unregistered users cannot go to the transaction step.    |
-|   UIF4   |    A Login page for authenticating users. The screen should accept a user email address and password.     |
-|   UIF5   |    A page for user currency account will include currency balance, and currency transaction records.     |
-|   UIF6   |    A page for user to view the category and the list of items he/she create in the account in different categories, buttons for creating and deleting a category, buttons for create, edit and delete items are required.     |
-|   UIF7   |    Pages for creating items and editing items should include category, item name, image, price, inventory, description.     |
-|   UIF8   |    User Profile page should display user personal information, such as username, email.The user also can add phone number and address, update the  information, delete the account.     |
-|   UIF9   |    A page for transaction records will include a list of purchase records and a list of sale records, they include order number, item details, price names, seller information.     |
-|   UIF10   |     A page for a purchase details include order overview information, seller information and item details.     |
-|   UIF11   |    A page for a sale details include order overview information, buyer information and item details.     |
-|   UIF12   |     A page for buyers' shopping cart will include item name and price of product/service/competence.    |
-|   UIF13   |      A payment page for buyers will include the title and price of product/service/competence.   |
-|   UIF14   |    After finishing buying, the buyers are expected to access the order page including title and price of product/service/competence, seller's name, and shipping information.     |
-|   UIF15   |     Admin pages will include the username and currency amount to be assigned, and the administrator can view requests from users for authorization.      |
+| ID | Interface   |Links to Design | Links to Code   |
+| ---- | ------- |  ---- | ------- |
+|   UIF1   |    Home page should include the navigation bar, sidebar, search bar, and lists of product/service/competence.     |  [Component Tree](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#4-user-interface-components),[UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#home-page) |    |
+|   UIF2  |    A Product page for all users should include the detail information for a item , such as item name, price, address, description.    | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#item-details-page) |    |
+|   UIF3   |    Registration page for new users. The screen should require users to type in their preferred username, password, email, and choose their community and if they registered as administrators. Unregistered users cannot go to the transaction step.    | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#registration-page) |    |
+|   UIF4   |    A Login page for authenticating users. The screen should accept a user email address and password.     |  |    |
+|   UIF5   |    A page for user currency account will include currency balance, and currency transaction records.     | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#my-wallet-page) |    |
+|   UIF6   |    A page for user to view the category and the list of items he/she create in the account in different categories, buttons for creating and deleting a category, buttons for create, edit and delete items are required.     | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#my-item-page) |    |
+|   UIF7   |    Pages for creating items and editing items should include category, item name, image, price, inventory, description.     |  |    |
+|   UIF8   |    User Profile page should display user personal information, such as username, email.The user also can add phone number and address, update the  information, delete the account.     |[[UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#user-profile-page)  |    |
+|   UIF9   |    A page for purchase and sale records will include a list of purchase records and a list of sale records, they include order number, item details, price names, seller information.     |  |    |
+|   UIF10   |     A page for a purchase details include order overview information, seller information and item details.     |  |    |
+|   UIF11   |    A page for a sale details include order overview information, buyer information and item details.     |  |    |
+|   UIF12   |     A page for buyers' shopping cart will include item name and price of product/service/competence.    | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#shopping-cart-page) |    |
+|   UIF13   |      A checkout page for buyers will include a list of items and the order summary.   | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#checkout-page) |    |
+|   UIF14   |      A payment page for buyers will include the title and price of product/service/competence.   |  |    |
+|   UIF15   |    After finishing buying, the buyers are expected to access the order page including title and price of product/service/competence, seller's name, and shipping information.     |  |    |
+|   UIF16   |     Admin pages will include the username and currency amount to be assigned, and the administrator can view requests from users for authorization.      | |    |
  
 
 
@@ -376,37 +376,37 @@ The transaction records and the Reframery records are needed to show in the webp
 
 #### User Facing Functions
 
-| Functional Req. No. | Name | Description | Input | Output | Constraints |
-| -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
-| FR1 | user registration | new users submit a registration to admins  | username, email address, password | none | no duplicate username/email existing in the database, must be validated by admins |
-| FR2 | user Login | users can log in with existing email/username and password | username/Email, password | user information | Matching user must exist in the database |
-| FR3 | user Deletion | users can be deleted | username/email | none | Matching user must exist in the database |
-| FR4 | user Information update | users' information can be updated | updated user information | updated user information | Matching user must exist in the database |
-| FR5 | users information query | users can query their saved information in database | user-id | user information | must be the valid user-id
-| FR6 | category creation | users can create a custom category for knowledge, service, or product | category name, category type | category id | no existing category with the same name exists under the same type|
-| FR7 | category delete | users can delete a category after creation | category id | none | existing category with the input id must exist |
-| FR8 | category query | users can query their created categories | user-id | list of category information | must be the valid user-id |
-| FR9 | item creation | users can create an item for sell under one of the existing categories | Item title, item details, item price, category id | Item id | no existing item with the same title exists in database |
-| FR10 | item querying | users can query the items under their account | user-id | list of item ids | user id must be valid | 
-| FR11 | item update | user can update their items after creation | Item id, updated item information | updated item information | existing item with the input id must exist| 
-| FR12 | item delete | user can delete their items after creation | Item id | none | existing item with the input id must exist| 
-| FR13 | item search | user can query the database with keywords to get back a list of matching items | Searching keywords | list of item information | none | 
-| FR14 | item purchase | users (buyers) can send purchase requests for items | Item id, item quantity | purchase id | users must have sufficient balance in their account before the purchase| 
-| FR15 | balance querying | users can query the existing balance on their account | user-id | balance amount | none |
-| FR16 | purchase confirmation | users (sellers) can confirm purchases made to their selling item and start operation | purchase id | none | none |
-| FR17 | purchase completion | users (buyers) can confirm the purchase is completed | purchase id | none | users (buyers) must have sufficient balance in their wallet | 
-| FR18 | feedbacks submission | users (buyers) can leave a feedback to their completed purchases | purchase id, feedback | none | the purchases must be valid and completed | 
-| FR19 | feedbacks query | users can query the feedbacks for a specific item or a user | item id or user-id | a list of feedback | user id and item id must be valid | 
-| FR20 | community selection | upon successful registration, new users must choose a community from designated selections | community id, user id | none | users must not have the community property setup and are valid users | 
+| Functional Req. No. | Name | Description | Input | Output | Constraints |  Links to Design| Links to Code|
+| -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |----|----|
+| FR1 | user registration | new users submit a registration to admins  | username, email address, password | none | no duplicate username/email existing in the database, must be validated by admins | Modules:[M8](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m8),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#78-mis-for-user-signup-module) |  |
+| FR2 | user Login | users can log in with existing email/username and password | username/Email, password | user information | Matching user must exist in the database |Modules:[M7](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m7),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#77-mis-for-login-module) |  |
+| FR3 | user Deletion | users can be deleted | username/email | none | Matching user must exist in the database |  Modules:[M1](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m1),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#71-mis-for-user-module) |  |
+| FR4 | user Information update | users' information can be updated | updated user information | updated user information | Matching user must exist in the database |Modules:[M1](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m1),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#71-mis-for-user-module) |  |
+| FR5 | users information query | users can query their saved information in database | user-id | user information | must be the valid user-id |Modules:[M1](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m1),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#71-mis-for-user-module) |  |
+| FR6 | category creation | users can create a custom category for knowledge, service, or product | category name, category type | category id | no existing category with the same name exists under the same type|Modules:[M2](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m2),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#72-mis-for-category-module) |  |
+| FR7 | category delete | users can delete a category after creation | category id | none | existing category with the input id must exist |Modules:[M2](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m2),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#72-mis-for-category-module) |  |
+| FR8 | category query | users can query their created categories | user-id | list of category information | must be the valid user-id |Modules:[M2](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m2),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#72-mis-for-category-module) |  |
+| FR9 | item creation | users can create an item for sell under one of the existing categories | Item title, item details, item price, category id | Item id | no existing item with the same title exists in database |Modules:[M4](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m4),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#74-mis-for-item-module) |  |
+| FR10 | item querying | users can query the items under their account | user-id | list of item ids | user id must be valid | Modules:[M4](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m4),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#74-mis-for-item-module) |  |
+| FR11 | item update | user can update their items after creation | Item id, updated item information | updated item information | existing item with the input id must exist|  Modules:[M4](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m4),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#74-mis-for-item-module) |  |
+| FR12 | item delete | user can delete their items after creation | Item id | none | existing item with the input id must exist| Modules:[M4](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m4),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#74-mis-for-item-module) |  |
+| FR13 | item search | user can query the database with keywords to get back a list of matching items | Searching keywords | list of item information | none |                  Modules:[M12](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m12),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#712-mis-for-search-module) |  |
+| FR14 | item purchase | users (buyers) can send purchase requests for items | Item id, item quantity | purchase id | users must have sufficient balance in their account before the purchase| Modules:[M3](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m3),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#73-mis-for-order-module); [M5](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m5),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#75-mis-for-transaction-module)  |  |
+| FR15 | balance querying | users can query the existing balance on their account | user-id | balance amount | none |Modules:[M6](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m6),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#76-mis-for-wallet-module) |  |
+| FR16 | purchase confirmation | users (sellers) can confirm purchases made to their selling item and start operation | purchase id | none | none |Modules:[M9](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m9),[MIS]() |  |
+| FR17 | purchase completion | users (buyers) can confirm the purchase is completed | purchase id | none | users (buyers) must have sufficient balance in their wallet | Modules:[M9](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m9),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#79-mis-for-purchase-module) |  |
+| FR18 | feedbacks submission | users (buyers) can leave a feedback to their completed purchases | purchase id, feedback | none | the purchases must be valid and completed | Modules:[M10](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m10),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#710-mis-for-feedback-module) |  |
+| FR19 | feedbacks query | users can query the feedbacks for a specific item or a user | item id or user-id | a list of feedback | user id and item id must be valid | Modules:[M10](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m10),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#710-mis-for-feedback-module) |  |
+| FR20 | community selection | upon successful registration, new users must choose a community from designated selections | community id, user id | none | users must not have the community property setup and are valid users | Modules:[M13](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m13),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#713-mis-for-community-module) |  |
 
 
 
 #### Admin Facing Functions 
-| Functional Req. No. | Name | Description | Input | Output | Constrains |
-| -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
-| FR21 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id|
-| FR22 | user validation | admins can validate new users' registrations | user-id | none | must be unvalidated users | 
-| FR23 |  Promote user to be admin  |admins can give a user the permission to be an administrator | user-id | update user information | must be a valid user |  
+| Functional Req. No. | Name | Description | Input | Output | Constrains | Links to Design| Links to Code|
+| -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- | -------------- |
+| FR21 | balance update | admins can adjust any user's balance | user id, balance | none | must be valid user id| Modules:[M11](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m11),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#711-mis-for-admin-module); [M15](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m15) |  |
+| FR22 | user validation | admins can validate new users' registrations | user-id | none | must be unvalidated users |  Modules:[M11](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m11),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#711-mis-for-admin-module)|  |
+| FR23 |  Promote user to be admin  |admins can give a user the permission to be an administrator | user-id | update user information | must be a valid user |   Modules:[M11](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#5-modules-m11),[MIS](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#711-mis-for-admin-module) |  |
 
 
 
