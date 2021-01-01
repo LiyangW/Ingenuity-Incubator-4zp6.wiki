@@ -17,14 +17,14 @@ Fang Ye - 400273067<br>
 
 - [Revision History](#revision-history)
 - 1 [Introduction](#1-introduction)
-  - 1.1 [Purpose](#21-purpose)
-  - 1.2 [Objective and Content](#22-objective-and-content)
+  - 1.1 [Purpose](#11-purpose)
+  - 1.2 [Objective and Content](#12-objective-and-content)
 - 2 [Anticipated and Unlikely Changes](#2-anticipated-and-unlikely-changes)
   - 2.1 [Anticipated Changes](#21-anticipated-changes)
   - 2.2 [Unlikely Changes](#22-unlikely-changes)
 - 3 [Concepts](#3-concepts)
 - 4 [User Interface Components](#4-user-interface-components)
-- 5 [Modules](#5-Modules)
+- 5 [Modules](#5-modules)
 - 6 [Traceability Matrix](#6-traceability-matrix)
 - 7 [Module Interface Specification](#7-module-interface-specification)
   - 7.1 [MIS for User Module](#71-mis-for-user-module)
@@ -121,7 +121,7 @@ This document contains the following sections:
 | UC2 | Cost                | The cost for this project should be reasonable and less than a thousand dollars, due to the tight budget of our client. We need to understand the unchanged maximum boundary of the cost.                      | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#356-cost            |
 | UC3 | Software Developers | Our team members are fixed and no more developers are expected to join in this moment.                                                                                                                      | NA                                                                                                     |
 | UC4 | Project Form        | We are sure that our software is in the form of a web app.                                                                                                                                                   | NA                                                                                                     |
-| UC5 | Project Goal        | The project goal is to introduce blockchain currency for transactions within specific communities in Canada, the US and Brazil.                                                                                | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#12-product-scope    |
+| UC5 | Project Goal        | The project goal is to introduce blockchain currency for transactions within specific communities in Canada, the US and Brazil.                                                                                | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#12-work-scope    |
 | UC6 | Input/Output Device | Input: Keyboard; Output: Screen                                                                                                                                                                            | NA                                                                                                     |
 
 ## 3. Concepts
@@ -136,7 +136,7 @@ Usability, maintainability will be considered as the most important qualities wh
 
 The web application consists of a front-end and a back-end. The front-end includes all the user interfaces that the user sees and interacts with within the browser, and the back-end stores and manipulates data. The front-end and back-end communicate through the REST API.
 
-![avatar](https://github.com/yef2019/src/blob/master/img/webArchitecture.png)
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/webArchitecture.png)
 Figure 1. Web Application Architecture
 
 - Algorithms and Design Details:
@@ -162,7 +162,7 @@ Table 3. A list of concepts related to the design
 ## 4 User Interface Components
 Considering the anticipated changes for UI/UX and the maintainability of the web application, UI components are decomposed in the way shown in the following figure. The sample layout for some UI is shown in section 11. 
 
-![avatar](https://github.com/yef2019/src/blob/master/img/UI_Component_Tree_Diagram.jpg)
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/ui_component_tree_diagram.jpg)
 
 Figure 2. Front-end Components Tree
 
@@ -172,21 +172,21 @@ Table 4. A list of modules and their secrets
 
 | Module            | ID  | Secret                                                                                      | Interface                                                                                                                                                                                      | Anticipated Change |
 | ----------------- | --- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| User              | M1  | User info attribute implementation & Database Interaction                                   | readUserInfo(userID), updateUserInfo(userID,userInfoObject), addUser(userInfoObj), deleteUser(userId)                                                                                             | AC1                |
-| Category          | M2  | Category info attribute implementation & Database Interaction                               | readCategory(categoryId), updateCategory(categoryId,categoryInfoObj), deleteCategory(categoryId), addCategory(categoryInfoObj), readCategories()                                                   | AC2                |
-| Order             | M3  | Orders Info attribute implementation & Database Interaction                                 | readOrder(OrderId), updateOrder(OrderId,OrderInfoObj), deleteOrder(OrderId), addOrder(OrderInfoObj), readOrdersOfUser(userId)                                                                      | AC3                |
-| Item              | M4  | Items Info attribute implementation & Database Interaction                                  | readItem(ItemId), updateItem(ItemId,ItemInfoObj), deleteItem(ItemId), addItem(ItemInfoObj), readItems()                                                                                           | AC4                |
-| Transaction       | M5  | Transactions Info attribute implementation & Database Interaction                           | readTransaction(TransactionId), addTransaction(TransactionInfoObj), readTransactionsForUser(userId)                                                                                              | AC7                |
-| Wallet            | M6  | Transaction Module Interaction & Blockchain Module Interaction                              | readBalanceInfo(userId), readAccountHistory(userId), transferCreditTo(senderId,receiverId,creditUnit)                                                                                           | AC8                |
-| LogIn             | M7  | Login Authentication Logic & User Module Interaction                                        | login(loginParams)                                                                                                                                                                             | AC9                |
-| User SignUp       | M8  | User SignUp Required Info & Registration Logic & User Module Interaction                    | registerUser(signUpParams)                                                                                                                                                                     | AC10               |
-| Purchase          | M9 | Purchasing Logic & Order Module Interaction & Database Interaction                          | buyerRequireOrder(buyerId,sellerId,itemId), sellerReceiveOrder(sellerId,orderId), sellerCompleteOrder(sellerId,orderId), buyerCompleteOrder(buyerId,orderId)                                      | AC11               |
-| Feedback          | M10 | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction | addFeedback(buyerId,orderId,feedbackInfoObj), editFeedback(feedbackId,feedbackInfoObj), removeFeedback(feedbackId), readFeedback(feedbackId),  readFeedbacksItem(itemId),  readFeedbacksUser(userId) | AC12               |
-| Admin             | M11 | User Validation and Promotion Logic & User Module Interaction & Wallet Client Interaction   | validateUser(userId), promoteUserToAdmin(userId), adjustUserBalance(numberOfCredit)                                                                                                              | AC13,AC14          |
-| Search            | M12 | Search algorithm and data structure & Database Interaction & Item Module Interaction        | search(keyword)                                                                                                                                                                                | AC15               |
-| Community         | M13 | Community info attribute implementation & Database Interaction                              | readCommunity(communityId), updateCommunity(communityId,communityInfoObj), deleteCommunity(communityId), addCommunity(communityInfoObj), readCommunities()                                        | AC16               |
-| Backend Client    | M14 | Backend API Endpoint & authentication protocol                                              | M1-M14 will have coresponding backend client interface in the both frontend and backend side                                                                                                   | AC5                |
-| Blockchain Client | M15 | Blockchain API Endpoints & Authentication protocols                                         | readUserWalletInfo(userId), creditTransfer(user1Id,user2Id,creditUnit),  accountCreditAdjust(userId,creditUnit)                                                                                 | AC6                |
+| User              |  <span id="5-modules-m1" >M1</span>   | User info attribute implementation & Database Interaction                                   | readUserInfo(userID), updateUserInfo(userID,userInfoObject), addUser(userInfoObj), deleteUser(userId)                                                                                             | AC1                |
+| Category          | <span id="5-modules-m2" >M2</span>   | Category info attribute implementation & Database Interaction                               | readCategory(categoryId), updateCategory(categoryId,categoryInfoObj), deleteCategory(categoryId), addCategory(categoryInfoObj), readCategories()                                                   | AC2                |
+| Order             |  <span id="5-modules-m3" >M3</span>  | Orders Info attribute implementation & Database Interaction                                 | readOrder(OrderId), updateOrder(OrderId,OrderInfoObj), deleteOrder(OrderId), addOrder(OrderInfoObj), readOrdersOfUser(userId)                                                                      | AC3                |
+| Item              |<span id="5-modules-m4" >M4</span>  | Items Info attribute implementation & Database Interaction                                  | readItem(ItemId), updateItem(ItemId,ItemInfoObj), deleteItem(ItemId), addItem(ItemInfoObj), readItems()                                                                                           | AC4                |
+| Transaction       | <span id="5-modules-m5" >M5</span>  | Transactions Info attribute implementation & Database Interaction                           | readTransaction(TransactionId), addTransaction(TransactionInfoObj), readTransactionsForUser(userId)                                                                                              | AC7                |
+| Wallet            | <span id="5-modules-m6" >M6</span>   | Transaction Module Interaction & Blockchain Module Interaction                              | readBalanceInfo(userId), readAccountHistory(userId), transferCreditTo(senderId,receiverId,creditUnit)                                                                                           | AC8                |
+| LogIn             | <span id="5-modules-m7" >M7</span>  | Login Authentication Logic & User Module Interaction                                        | login(loginParams)                                                                                                                                                                             | AC9                |
+| User SignUp       | <span id="5-modules-m8" >M8</span>   | User SignUp Required Info & Registration Logic & User Module Interaction                    | registerUser(signUpParams)                                                                                                                                                                     | AC10               |
+| Purchase          | <span id="5-modules-m9" >M9</span>  | Purchasing Logic & Order Module Interaction & Database Interaction                          | buyerRequireOrder(buyerId,sellerId,itemId), sellerReceiveOrder(sellerId,orderId), sellerCompleteOrder(sellerId,orderId), buyerCompleteOrder(buyerId,orderId)                                      | AC11               |
+| Feedback          | <span id="5-modules-m10" >M10</span>  | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction | addFeedback(buyerId,orderId,feedbackInfoObj), editFeedback(feedbackId,feedbackInfoObj), removeFeedback(feedbackId), readFeedback(feedbackId),  readFeedbacksItem(itemId),  readFeedbacksUser(userId) | AC12               |
+| Admin             | <span id="5-modules-m11" >M11</span>  | User Validation and Promotion Logic & User Module Interaction & Wallet Client Interaction   | validateUser(userId), promoteUserToAdmin(userId), adjustUserBalance(numberOfCredit)                                                                                                              | AC13,AC14          |
+| Search            | <span id="5-modules-m12" >M12</span>  | Search algorithm and data structure & Database Interaction & Item Module Interaction        | search(keyword)                                                                                                                                                                                | AC15               |
+| Community         | <span id="5-modules-m13" >M13</span>  | Community info attribute implementation & Database Interaction                              | readCommunity(communityId), updateCommunity(communityId,communityInfoObj), deleteCommunity(communityId), addCommunity(communityInfoObj), readCommunities()                                        | AC16               |
+| Backend Client    | <span id="5-modules-m14" >M14</span>  | Backend API Endpoint & authentication protocol                                              | M1-M14 will have coresponding backend client interface in the both frontend and backend side                                                                                                   | AC5                |
+| Blockchain Client | <span id="5-modules-m15" >M15</span>  | Blockchain API Endpoints & Authentication protocols                                         | readUserWalletInfo(userId), creditTransfer(user1Id,user2Id,creditUnit),  accountCreditAdjust(userId,creditUnit)                                                                                 | AC6                |
 
 ## 6. Traceability Matrix
 
@@ -879,7 +879,7 @@ Table 8. A list of changes in version 2 of SRS
 
 ## 9. Dependency Diagram
 
-![avatar](https://github.com/yef2019/src/blob/master/img/dependencydiagram.jpg)
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/dependencydiagram.jpg)
 Figure 2. Dependency Diagram of the Modules
 
 ## 10. Significant Design
@@ -916,15 +916,56 @@ The major invariants in the module will be the access token that authenticates t
 
 ## 11. User Interface Layout
 
-![avatar](https://github.com/yef2019/src/blob/master/img/homepage_layout.png)
+#### Community Page
 
-Figure 3. Home Page Layout
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/layout_community.png)
+
+#### Home Page
+
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/layout_homepage.png)
 
 
-![avatar](https://github.com/yef2019/src/blob/master/img/registerpage_layout.png)
-![avatar](https://github.com/yef2019/src/blob/master/img/password_layout.png)
-Figure 4. Registration Page Layout
 
-![avatar](https://github.com/yef2019/src/blob/master/img/wallet_layout.png)
+#### Registration Page
 
-Figure 5. Wallet Page Layout
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/layout_registerpage.png)
+
+
+#### Item Details Page
+
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/layout_item_details.png)
+
+
+#### My Item Page
+
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/layout_my_item.png)
+
+#### My Wallet Page
+
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/layout_wallet.png)
+
+
+#### User Profile Page
+
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/layout_profile.png)
+
+#### Shopping Cart Page
+
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/layout_shopping_cart.png)
+
+#### Checkout Page
+
+![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/layout_checkout.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
