@@ -69,7 +69,6 @@
 ```
 {
     buyerID: string (email),
-    sellerID: string (email),
     itemID: string,
     quantity: int,
     status: string,
