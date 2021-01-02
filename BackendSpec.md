@@ -162,11 +162,13 @@
 
 ## Feedback
 
-| Function Name      | Argument                     | return value        |
-| ------------------ | ---------------------------- | ------------------- |
-| createFeedback     | all of FeedbackObj except id | FeedbackObj         |
-| getFeedbacksOfItem | `itemID`                     | list of FeedbackObj |
-| getFeedbackOfUser  | `userID`                     | list of FeedbackObj |
+| Function Name          | Argument                     | return value        |
+| ---------------------- | ---------------------------- | ------------------- |
+| createFeedback         | all of FeedbackObj except id | FeedbackObj         |
+| getAverageRatingOfItem | `itemID`                     | int                 |
+| getAverageRatingOfUser | `userID`                     | int                 |
+| getFeedbacksOfItem     | `itemID`                     | list of FeedbackObj |
+| getFeedbackOfUser      | `userID`                     | list of FeedbackObj |
 
 ## Seach
 
