@@ -130,6 +130,7 @@
 | updateOrder      | `id`, any of the intended properties of OrderObj | OrderObj        |
 | getOrder         | `id`                                             | OrderObj        |
 | getOrdersOfBuyer | `buyerID, limit(int), startingFrom(int)`         | listOf OrderObj |
+| getOrdersOfSeller | `sellerID, limit(int), startingFrom(int)`         | listOf OrderObj |
 
 ## Item
 
