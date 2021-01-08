@@ -84,8 +84,7 @@
     postcode: string,
     totalItemPrice: int,
     taxPrice: int（0 for now),
-    shipingTrackingNumber: string,
-    feedbackSubmitted: string
+    shipingTrackingNumber: string
 }
 ```
 
