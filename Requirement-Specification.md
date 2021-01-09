@@ -59,7 +59,8 @@ Table of Contents
 | Version | Date    | Reason For Changes  | 
 | ---- | ------- | ------------------- | 
 |1.0    | Oct 19, 2020 | Initial Requirement Documentation Completion|
-|2.0    | No8 19, 2020 | Improve the requirements after the detail design |
+|2.0    | Nov 19, 2020 | Improve the requirements after the detail design |
+|3.0    | Jan 9, 2021 | Improve the requirements after the implementation for the prototype 2  |
 
 ## 1. Introduction
 ### 1.1 Document Purpose
@@ -79,7 +80,7 @@ The client plans to create a community currency based on blockchain technology a
 
 ### 1.3 Product Scope
 
-The Reframery Community Currency(RCC) is a webpage application where people can trade their items including products, service, and competence using virtual community currency. Users can add their items in three different categories, and update the detailed items information in different categories. Users also can search the items that they need to purchase and make the transactions. The system will record the transactions history for each user and keep track of the balance of their currency. The administrator of the webpage application can take currencies from the pool from blockchain backend, and send it to a validated RCC user. The RCC system aims to integrate the virtual currency based on blockchain technology and the marketplace application. Thus, the integration of the webpage application with the blockchain backend system is also considered in the scope of this product.  
+The Reframery Community Currency(RCC) is a webpage application where people can trade their items including products, service, and expertise using virtual community currency. Users can add their items in three different categories, and update the detailed items information in different categories. Users also can search the items that they need to purchase and make the transactions. The system will record the transactions history for each user and keep track of the balance of their currency. The administrator of the webpage application can take currencies from the pool from blockchain backend, and send it to a validated RCC user. The RCC system aims to integrate the virtual currency based on blockchain technology and the marketplace application. Thus, the integration of the webpage application with the blockchain backend system is also considered in the scope of this product.  
 
 This webpage application will help diverse individuals and small business to start and improve their commercial activities in their social network and improve their personal life. People who already have or are intended to have their own small business will engage in the community well and make their potential contribution to local economy. Thus, it will also play a positive impact on the community economy during the global economic stagnation. Moreover, the web application can also help the Reframery team to fulfill their mission, and they can improve their consulting and training service for their client based on the data in the marketplace system. 
 
@@ -92,16 +93,16 @@ This webpage application will help diverse individuals and small business to sta
 | PUC No.| PUC Name |Actors |
 | ---- | ------- |------- |
 | 1 | View Items |User, Administrator |
-| 2 | Registration| User, Administrator |
+| 2 | Registration| User |
 | 3 | Login | User, Administrator | 
 | 4 | User Profile Update | User, Administrator |
 | 5 | User Management | Administrator |
-| 6 | Add Category |User |
-| 7 | Delete Category | User |
+| 6 | Add Sub-category |User |
+| 7 | Delete Sub-category  | User |
 | 8 | Add Item |User | 
 | 9 | Delete Item | User | 
 | 10 | Update Item | User |
-| 11 | Query Item/Currency Balance /Transaction History| User|
+| 11 | Query Item/Order history / Currency Balance /Transaction History| User|
 | 12 | Make Purchase | User |  
 
 **Individual Product Use Cases(PUCs)**
@@ -117,34 +118,38 @@ This webpage application will help diverse individuals and small business to sta
 | ---- | ------- |
 | Description| To buy and sell items in the application, a user needs to create an account.  |
 | Preconditions|  none|
-| Procedure| 1. The user requests to create a new account <br> 2. The user enters in the e-mail address, username, and password, and choose community, then submits the form<br>  3. The server stores the information in the database and redirects the user to the login page<br>  |
+| Procedure| 1. The user requests to create a new account <br> 2. The user enters in the email address, user name, and password, and choose community, then submits the form<br>  3. The server stores the information in the database and redirects the user to the login page<br>  |
 | Postconditions| A new user account has been created |
 
 | PUC No.3| Login |
 | ---- | ------- |
-| Description| A user/administrator can log in with the user id and password to become an authorized user/administrator   |
+| Description| A user/administrator can log in with the user email and password to become an authorized user/administrator   |
 | Preconditions|  The user/administrator is registered|
-| Procedure|1. A user/administrator visits the home page and goes to the login page<br> 2. The user/administrator enters in a username and password, and chooses if he/she is an administrator, then submits the form<br> 3. The backend checks the user information and verifies the user id <br> 4. The user becomes an authorized user, and goes to the user-only page or administrator-only page |
+| Procedure|1. A user/administrator visits the home page and goes to the login page<br> 2. The user/administrator enters a email address and a password, and chooses if he/she is an administrator, then submits the form<br> 3. The backend checks the user information and verifies the user id <br> 4. The user becomes an authorized user, and goes to the user-only page or administrator-only page |
 | Postconditions| The user can perform functions as a User or an Administrator |
 
 | PUC No.4| User Profile Update |
 | ---- | ------- |
 | Description| A user can update their account details and the update details are stored in the database  |
 | Preconditions|  The user/administrator is registered and has logged in |
-| Procedure| 1. The user requests the Edit User Account page<br> 2. The backend presents a new page<br> 2. The users change the username, email address and password displayed in the corresponding field<br> 3. The user submits the page back to backed<br> 4. The backed updates the information in the database <br> 5. The user is redirected to the home page<br> |
+| Procedure| 1. The user requests the Edit User Account page<br> 2. The backend presents a new page<br> 2. The users change the user information, such as user name, password, address,   displayed in the corresponding field<br> 3. The user submits the page back to backed<br> 4. The backed updates the information in the database <br> 5. The user is redirected to the home page<br> |
 | Postconditions| The user information is updated in the database|
 
 | PUC No.5| User Management|
 | ---- | ------- |
-| Description| A administrator can view all users in the system, validate the user's request for getting the initial currency from the pool, activate/deactivate users |
+| Description| A administrator can view all users in the system, validate the user's request for getting the initial currency from the pool, update a specific user's balance, create a admin user, promote a admin to a manager |
 | Preconditions| The administrator is logged in  |
-| Procedure|  1. The administrator is on the admin page <br> 2. The administrator views the users information in different groups by choose the corresponding menus <br> 3. The administrator clicks the validate button in the awaiting validation list(User requests) or clicks activate/deactivate button in the validated users list <br>    4. The User receives a confirmation about the validation and a 25 community currency dollars (RCC $25) is saved in the user's wallet  after the administrator validate the request or the user's account is unlocked /locked after the administrator clicking the  activate/deactivate  button <br>  5. The user's information is updated in database and the view in the admin pages is also updated after the administrator refresh the pages |
-| Postconditions| The User can make a purchase using the currency in the user's wallet after the administrator validate the request; or the account is locked/unlocked after the administrator activate/deactivate  the user|
+| Procedure|  1. The administrator is on the admin pages <br> 2. The administrator views the users information in different groups by choose the corresponding menus in the sidebar<br> 
+3. The administrator clicks the validate button in the awaiting validation list(User requests) or clicks addBalance/deductBalance button to update the user balance <br>   
+ 4. The User receives a confirmation about the validation and a 25 community currency dollars (RCC $25) is saved in the user's wallet  after the administrator validate the request
+ or the user's balance is updated after the administrator clicking the  addBalance/deductBalance button <br>  5. The user's information is updated in database and the view in the admin pages is also updated after the administrator refresh the pages |
+| Postconditions| The User can make a purchase using the currency in the user's wallet after the administrator validate the request; 
+or the user wallet is updated |
 
 
 | PUC No.6|Add Category| 
 | ---- | ------- |
-| Description| A user can add a category of Product, Service, Competence in the User account|
+| Description| A user can add a category of Product, Service, Expertise in the User account|
 | Preconditions|   The user is logged |
 | Procedure| 1. The user clicks the Add button on the category page<br> 2. A window pops up and asks the user to choose a category type <br> 3. The user chooses a category<br> 4. A new category is added to the category page <br>  5. The user is redirected to the category page<br> |
 | Postconditions| A new category is added to the user account and the database |
@@ -179,7 +184,7 @@ This webpage application will help diverse individuals and small business to sta
 | Postconditions|  The details of the item is updated in the user account and the database |
 
 
-| PUC No.11| Query Item / Currency Balance / Transaction History |
+| PUC No.11| Query Item/Order history / Currency Balance /Transaction History |
 | ---- | ------- |
 | Description| A user can view the currency balance, created items, and records of purchase, sales in the user account |
 | Preconditions| The user is logged in and has been validated by an administrator  |
@@ -189,7 +194,7 @@ This webpage application will help diverse individuals and small business to sta
 
 | PUC No.12| Make Purchase |
 | ---- | ------- |
-| Description| A user can place an order for an item(product, service, competence)   |
+| Description| A user can place an order for an item(product, service, expertise)   |
 | Preconditions| The user is logged in and has completed a search for the product to be purchased |
 | Procedure| 1. The user clicks the Add to Cart button beside an item <br>  2. The item is added to the user's cart <br> 3. The user goes to the cart page<br> 4. The user clicks to choose the items that he/she want to buy<br> 5. The user clicks the Buy button<br> 6. The user is redirected to a payment page where will show the overall price and the user's wallet balance  7. If the user have enough balance, then the user can click the Place Order button <br> 8. A confirmation for the order is shown for the user<br> 9. After the user picking up the product or the service is done, he/she can confirm the transaction and the process of transaction is done | 
 | Postconditions| The item is sold, and the item information and RCC balance is updated in the accounts of the buyer and seller |
@@ -261,15 +266,15 @@ c. administrator:
 * Administrator can stop any suspicious transactions.
 * Administrator can view the history of transactions.
 
-d. products/service/competence:
-* Products/service/competence in the marketplace will be originally listed by alphabetical order.
-* Products/service/competence can be searched by related descriptive keywords.
-* Users(sellers) can register, edit and discard their selling products/service/competence with detailed descriptions.
-* All users can view the lists for products/service/competence using filters.
-* The system will record purchase/selling history of products/service/competence.
+d. products/service/expertise:
+* Products/service/expertise in the marketplace will be originally listed by alphabetical order.
+* Products/service/expertise can be searched by related descriptive keywords.
+* Users(sellers) can register, edit and discard their selling products/service/expertise with detailed descriptions.
+* All users can view the lists for products/service/expertise using filters.
+* The system will record purchase/selling history of products/service/expertise.
 
 ### 2.3 Product Constraints
-* Initial release can only allow a limited number of products/services/competence in research results owing to restrictions by the database system.
+* Initial release can only allow a limited number of products/services/expertise in research results owing to restrictions by the database system.
 * Initial release can only be supported on the Windows, Mac OS, Android, IOS, and Linux systems.
 * The RCC can not work without Javascript support.
 * The Internet connection is also another constraint. Since the app fetches data from the database over the Internet, a reliable internet connection is important to make our app behave functionally.
@@ -302,7 +307,7 @@ The Client will be the administrator of the Web application. The Administrator i
 
 * **Users**
 
-The target users can be divided into three groups of people: small business owners, diverse adult individuals who hope to commercialize their products, services, and competence in their community network, and consumers who hope to engage in the RCC community. They can be buyers, sellers or both. The web application will be used in Canada, the USA, and Brazil in the first stage. Thus, most users are expected to have basic experiences using online transactions platforms. 
+The target users can be divided into three groups of people: small business owners, diverse adult individuals who hope to commercialize their products, services, and expertise in their community network, and consumers who hope to engage in the RCC community. They can be buyers, sellers or both. The web application will be used in Canada, the USA, and Brazil in the first stage. Thus, most users are expected to have basic experiences using online transactions platforms. 
 
 * **Hackers**
 
@@ -310,8 +315,8 @@ Users will have the RCC dollars in their personal accounts, and the RCC dollars 
 
 ### 2.5 User Characteristics
 There are three kinds of users of The RCC.
-* Users(sellers): These users will access the system most frequently since they need to monitor any requests for products/service/competence. They are supposed to provide information on their sales as detailed as possible. Since the majority of sellers have minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They also need notifications from the software when there are requests for their selling goods.
-* Users(buyers): These users will access the system when they seek for products/service/competence to satisfy their needs. Since the majority of buyers have minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They may require the function of searching using keywords to fastly identify related products/services/competence for sales. They may also require a filter to sort the lists of goods.
+* Users(sellers): These users will access the system most frequently since they need to monitor any requests for products/service/expertise. They are supposed to provide information on their sales as detailed as possible. Since the majority of sellers have minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They also need notifications from the software when there are requests for their selling goods.
+* Users(buyers): These users will access the system when they seek for products/service/expertise to satisfy their needs. Since the majority of buyers have minimal technical knowledge, they may need intuitive navigation aids and simple page layouts. They may require the function of searching using keywords to fastly identify related products/services/expertise for sales. They may also require a filter to sort the lists of goods.
 * Administrator: They are responsible for maintaining the system of The RCC and will participate in software fixes, deployment, and regular maintenance.
 
 ### 2.6 Assumptions and Dependencies
@@ -340,22 +345,23 @@ The application should have the following user interfaces:
 
 | ID | Interface   |Links to Design | Links to Code   |
 | ---- | ------- |  ---- | ------- |
-|   UIF1   |    Home page should include the navigation bar, sidebar, search bar, and lists of product/service/competence.     |  [Component Tree](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#4-user-interface-components),[UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#home-page) |    |
-|   UIF2  |    A Product page for all users should include the detail information for a item , such as item name, price, address, description.    | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#item-details-page) |    |
-|   UIF3   |    Registration page for new users. The screen should require users to type in their preferred username, password, email, and choose their community and if they registered as administrators. Unregistered users cannot go to the transaction step.    | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#registration-page) |    |
+|   UIF1   |    Home page should include the navigation bar, sidebar, search bar, and lists of product/service/expertise.     |  [Component Tree](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#4-user-interface-components),[UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#home-page) |    |
+|   UIF2  |    Item details pages for a product/service/expertise, which should include the detail information, such as item name, price, address, description.    | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#item-details-page) |    |
+|   UIF3   |    Registration page for new users. The screen should require users to type in their preferred user name, password, email, and choose their community. Unregistered users cannot view the item details and the further steps.    | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#registration-page) |    |
 |   UIF4   |    A Login page for authenticating users. The screen should accept a user email address and password.     |  |    |
 |   UIF5   |    A page for user currency account will include currency balance, and currency transaction records.     | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#my-wallet-page) |    |
 |   UIF6   |    A page for user to view the category and the list of items he/she create in the account in different categories, buttons for creating and deleting a category, buttons for create, edit and delete items are required.     | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#my-item-page) |    |
 |   UIF7   |    Pages for creating items and editing items should include category, item name, image, price, inventory, description.     |  |    |
-|   UIF8   |    User Profile page should display user personal information, such as username, email.The user also can add phone number and address, update the  information, delete the account.     |[[UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#user-profile-page)  |    |
-|   UIF9   |    A page for purchase and sale records will include a list of purchase records and a list of sale records, they include order number, item details, price names, seller information.     |  |    |
+|   UIF8   |    User Profile page should display user personal information, such as user name, email, phone number address, real name, birthday, register time. The user also can update the personal information and delete the account.     |[UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#user-profile-page)  |    |
+|   UIF9   |    A page for purchase and sale records will include a list of purchase records and a list of sale records, they include order id, item information and order status.     |  |    |
 |   UIF10   |     A page for a purchase details include order overview information, seller information and item details.     |  |    |
 |   UIF11   |    A page for a sale details include order overview information, buyer information and item details.     |  |    |
-|   UIF12   |     A page for buyers' shopping cart will include item name and price of product/service/competence.    | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#shopping-cart-page) |    |
+|   UIF12   |     A page for buyers' shopping cart will include item name and price of product/service/expertise.    | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#shopping-cart-page) |    |
 |   UIF13   |      A checkout page for buyers will include a list of items and the order summary.   | [UI Layout](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document#checkout-page) |    |
-|   UIF14   |      A payment page for buyers will include the title and price of product/service/competence.   |  |    |
-|   UIF15   |    After finishing buying, the buyers are expected to access the order page including title and price of product/service/competence, seller's name, and shipping information.     |  |    |
-|   UIF16   |     Admin pages will include the username and currency amount to be assigned, and the administrator can view requests from users for authorization.      | |    |
+|   UIF14   |      A payment page for buyers will include the buyer's current balance and the total price of the order|  |    |
+|   UIF15   |    After finishing buying, the buyers are expected to access the order detail page.     |  |    |
+|   UIF16   |     A feedback pages that user can enter the rating and description for the given order      | |    |
+|   UIF17   |     Admin pages for administrators and manager user to create new administrator user, validate users and update user balance.      | |    |
  
 
 
@@ -473,8 +479,8 @@ The transaction records and the Reframery records are needed to show in the webp
 
 #### 3.5.4 Reusability 
 * Programming best practices including modular programming and encapsulation should be adopted to reduce redundant coding.
-* The functionality of selling products/services should be reused on selling skills/competence.
-* The functionality of viewing products/services for sale should be reused on viewing skills/competence for sale.
+* The functionality of selling products/services should be reused on selling skills/expertise.
+* The functionality of viewing products/services for sale should be reused on viewing skills/expertise for sale.
 * The functionality of the log-in/registration page for community users should be reused on the log-in/registration page for administrators.
 * The functionality of displaying a drop-down list of competencies should be reused on display items in the virtual market place.
 * Searching, sorting, and filtering algorithms should be reused on the functionalities of the application if applicable.
