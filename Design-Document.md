@@ -263,7 +263,7 @@ Table 7. Trace Between Anticipated Changes and Modules	/ UI Components？
 |   AC27   |   CP10   |
 |   AC28   |   CP27     |
 |   AC29   |   CP25     |
-|   AC230  |   CP24     |
+|   AC30  |   CP24     |
 
 ## 7. Module Interface Specification
 
