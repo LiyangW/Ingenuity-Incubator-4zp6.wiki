@@ -32,14 +32,8 @@ Fang Ye - 400273067<br>
   - 7.3 [MIS for Order Module](#73-mis-for-order-module)
   - 7.4 [MIS for Item Module](#74-mis-for-item-module)
   - 7.5 [MIS for Transaction Module](#75-mis-for-transaction-module)
-  - 7.6 [MIS for Wallet Module](#76-mis-for-wallet-module)
-  - 7.7 [MIS for Login Module](#77-mis-for-login-module)  
-  - 7.8 [MIS for User SignUp Module](#78-mis-for-user-signup-module)
-  - 7.9 [MIS for Purchase Module](#79-mis-for-purchase-module)
-  - 7.10 [MIS for Feedback Module](#710-mis-for-feedback-module)  
-  - 7.11 [MIS for Admin Module](#711-mis-for-admin-module)
-  - 7.12 [MIS for Search Module](#712-mis-for-search-module)
-  - 7.13 [MIS for Community Module](#713-mis-for-community-module)
+  - 7.6 [MIS for Feedback Module](#76-mis-for-feedback-module)  
+  - 7.7 [MIS for Search Module](#77-mis-for-search-module)
 - 8 [SRS changes](#8-srs-changes)
 - 9 [Dependency Diagram](#9-dependency-diagram)
 - 10 [Significant Design](#10-significant-design)
@@ -172,23 +166,17 @@ Table 4. A list of modules and their secrets
 
 | Module            | ID  | Secret                                                                                      | Interface                                                                                                                                                                                      | Anticipated Change |
 | ----------------- | --- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| User              | M1  | User info attribute implementation & Database Interaction                                   | readUserInfo(userID), updateUserInfo(userID,userInfoObject), addUser(userInfoObj), deleteUser(userId)                                                                                             | AC1                |
-| Category          | M2  | Category info attribute implementation & Database Interaction                               | readCategory(categoryId), updateCategory(categoryId,categoryInfoObj), deleteCategory(categoryId), addCategory(categoryInfoObj), readCategories()                                                   | AC2                |
-| Order             | M3  | Orders Info attribute implementation & Database Interaction                                 | readOrder(OrderId), updateOrder(OrderId,OrderInfoObj), deleteOrder(OrderId), addOrder(OrderInfoObj), readOrdersOfUser(userId)                                                                      | AC3                |
-| Item              | M4  | Items Info attribute implementation & Database Interaction                                  | readItem(ItemId), updateItem(ItemId,ItemInfoObj), deleteItem(ItemId), addItem(ItemInfoObj), readItems()                                                                                           | AC4                |
-| Transaction       | M5  | Transactions Info attribute implementation & Database Interaction                           | readTransaction(TransactionId), addTransaction(TransactionInfoObj), readTransactionsForUser(userId)                                                                                              | AC7                |
-| Wallet            | M6  | Transaction Module Interaction & Blockchain Module Interaction                              | readBalanceInfo(userId), readAccountHistory(userId), transferCreditTo(senderId,receiverId,creditUnit)                                                                                           | AC8                |
-| LogIn             | M7  | Login Authentication Logic & User Module Interaction                                        | login(loginParams)                                                                                                                                                                             | AC9                |
-| User SignUp       | M8  | User SignUp Required Info & Registration Logic & User Module Interaction                    | registerUser(signUpParams)                                                                                                                                                                     | AC10               |
-| Purchase          | M9  | Purchasing Logic & Order Module Interaction & Database Interaction                          | buyerRequireOrder(buyerId,sellerId,itemId), sellerReceiveOrder(sellerId,orderId), sellerCompleteOrder(sellerId,orderId), buyerCompleteOrder(buyerId,orderId)                                      | AC11               |
-| Feedback          | M10  | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction | addFeedback(buyerId,orderId,feedbackInfoObj), editFeedback(feedbackId,feedbackInfoObj), removeFeedback(feedbackId), readFeedback(feedbackId),  readFeedbacksItem(itemId),  readFeedbacksUser(userId) | AC12               |
-| Admin             | M11  | User Validation and Promotion Logic & User Module Interaction & Wallet Client Interaction   | validateUser(userId), promoteUserToAdmin(userId), adjustUserBalance(numberOfCredit)                                                                                                              | AC13,AC14          |
-| Search            | M12  | Search algorithm and data structure & Database Interaction & Item Module Interaction        | search(keyword)                                                                                                                                                                                | AC15               |
-| Community         | M13  | Community info attribute implementation & Database Interaction                              | readCommunity(communityId), updateCommunity(communityId,communityInfoObj), deleteCommunity(communityId), addCommunity(communityInfoObj), readCommunities()                                        | AC16               |
-| Backend Client    | M14  | Backend API Endpoint & authentication protocol                                              | M1-M14 will have coresponding backend client interface in the both frontend and backend side                                                                                                   | AC5                |
-| Blockchain Client | M15  | Blockchain API Endpoints & Authentication protocols                                         | readUserWalletInfo(userId), creditTransfer(user1Id,user2Id,creditUnit),  accountCreditAdjust(userId,creditUnit)                                                                                 | AC6                |
+| User              | M1  | User info attribute implementation & Database Interaction                                   | searchAdminUsers(), searchUnvalidatedUsers(), getUser(email), createUser(email, username, password, communityName, phoneNumber, admin, manager, firstName, lastName, birthday, address, city, province, country, postcode), updateUser(email, username, password, communityName, phoneNumber, admin, manager, firstName, lastName, birthday, address, city, province, country, postcode), validateUser(email), uploadUserImage(email, imageBinary), signin(email, password), deleteUser(email)                                                                                             | AC1？                |
+| SubCategory          | M2  | Category info attribute implementation & Database Interaction                               | createSubCategory(name, userID), getSubCategories(userID), deleteSubCategory(subCategory id)                                                   | AC2?                |
+| Order             | M3  | Orders Info attribute implementation & Database Interaction                                 | createOrder(buyerID, sellerID, itemID, quantity, totalItemPrice, status), updateOrder(Order id, quantity, totalItemPrice, status, address, city, province, country, postcode, taxPrice, shipingTrackingNumber), getOrder(Order id), getOrdersOfBuyer(user id, limit,startingFrom, reversed), getOrdersOfSeller(user id, limit,startingFrom, reversed)                                                                    
+| AC3?                |
+| Item              | M4  | Items Info attribute implementation & Database Interaction                                  | createItem(category, name, price, userId, image, stock, description, discount, subCategoryID), updateItem(id, category, name , price, image,  stock, description, discount, subCategoryID), updateItemImage(id, id, imageBinary), deleteItem(id), getItem(id), getNewestItems(limit,startingFrom), getItemsOfCategory(category, limit,startingFrom, reversed), getItemsOfUser(user id, limit,startingFrom, reversed), getItemsOfSubCategory(Subcategory ID, limit, starting from, reversed)                                                                                          | AC4?                |
+| Transaction       | M5  | Transactions Info attribute implementation & Database Interaction                           | createTransaction(senderID, receiverID, creditUnit), getTransacton(id), getTransactonOfUser(user id, limit,startingFrom, reversed), getBalance(user id), deductBalanceToUser(adminID, userID, amount), addBalanceToUser(adminID,userID, amount)                                                                                            | AC7?                |
+| Feedback          | M6  | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction | createFeedback（itemID, userID, rating, description), getFeedbacksOfItem(itemID, limit, startingFrom, reversed), getAveRatingOfItem(itemID), getAveRatingOfUser(userID)
+| AC12？               |
+| Search            | M7  | Search algorithm and data structure & Database Interaction & Item Module Interaction        | searchItem(filter,  limit(int),startingFrom(int), reversed)                                                                                                                                                                                | AC15?               |
 
-## 6. Traceability Matrix
+## 6. Traceability Matrix？
 
 The traceability matrices between the requirements and the modules / UI components, and the anticipated changes and the modules are shown in the following tables. 
 
@@ -241,7 +229,7 @@ Table 6. Trace Between Functional Requirements and Modules
 | FR23 |  M11  | 
 
 
-Table 7. Trace Between Anticipated Changes and Modules	/ UI Components
+Table 7. Trace Between Anticipated Changes and Modules	/ UI Components？
 
 | Anticipated Changes | Modules /UI Components  |	
 | ---- | ------- | 	
@@ -318,7 +306,7 @@ deleteUserInfo(userid)：
 #### Assumptions
 None
 
-### 7.2 MIS for Category Module
+### 7.2 MIS for SubCategory Module
 #### Module
 Category
 #### Uses
@@ -523,162 +511,8 @@ readTransactionsForUser(userId):
 #### Assumptions
 None
 
-### 7.6 MIS for Wallet Module
-#### Module
-Wallet
-#### Uses
-Transaction
-#### Syntax
-##### Exported Constants
-None
-##### Exported Types
-None
 
-##### Exported Access Programs
-| Routine Name |  In  |  Out  | Exceptions |
-| ------- | --- | --------------------------- | -------------------- |
-|readBalanceInfo|string |walletInfoObj|user_not_found|
-|readAccountHistory|string| | user_not_found|
-|transferCreditTo|string, string, ℝ | | user_not_found |
-
-#### Semantics
-##### State Variables
-walletInfoObj = tuple of (user_id: string, balance: ℝ)\
-S: set of walletInfoObj
-##### State Invariants
-None
-##### Access Routine Semantics
-readBalanceInfo(userId):
-- output: out := obj such that (∃obj: S | (obj.user_id == userId) )
-- exception: exc := (userId ∉ S => user_not_found)
-
-
-readAccountHistory(userId):
-- output: out := Transaction.readTransactionsForUser(userId)
-- exception: exc := (userId ∉ S => user_not_found)
-
-transferCreditTo(senderId, receiverId, creditUnit):
-- transition:  
-obj.balance = obj.balance - creditUnit  where (∃obj: S | (obj.user_id == senderId) )\
-obj.balance = obj.balance + creditUnit  where (∃obj: S | (obj.user_id == receiverId) )
-- exception: exc := ((senderId ∉ S ⋁ receiverId ∉ S) => user_not_found)
-
-
-#### Assumptions
-None
-
-
-### 7.7 MIS for Login Module
-#### Module
-Login
-#### Uses
-None
-#### Syntax
-##### Exported Constants
-None
-##### Exported Types
-None
-
-##### Exported Access Programs
-| Routine Name |  In  |  Out  | Exceptions |
-| ------- | --- | --------------------------- | -------------------- |
-|login|string, string ||login_failed|
-
-#### Semantics
-##### State Variables
-user_name: string\
-user_password: string
-##### State Invariants
-None
-##### Access Routine Semantics
-login(user_name, user_password):
-- transition: The backend confirms the user name and password are matching => login succeeds
-- exception: Incorrect password for the corresponding user name => login_failed
-
-#### Assumptions
-None
-
-### 7.8 MIS for User SignUp Module
-#### Module
-SignUp
-#### Uses
-None
-#### Syntax
-##### Exported Constants
-None
-##### Exported Types
-UserInfoObj = TODO
-##### Exported Access Programs
-| Routine Name |  In  |  Out  | Exceptions |
-| ------- | --- | --------------------------- | -------------------- |
-| registerUser | list of strings | UserInfoObj |  |　amount_of_info_error, invalid_input_error |
-| validateInput | list of strings, list of strings | Boolean | number_of_items_error, number_of_rules_error |
-
-#### Semantics
-##### State Variables
-None
-##### State Invariants
-None
-##### Access Routine Semantics
-registerUser(inputList):
-output: UserInfoObj := userInfoObject
-exception: len(inputList) != 10 => number_of_items_error, validateInput(inputList) == False => invalid_input_error
-
-validateInput(inputList, ruleset):
-output: validation := False if (∃ item ∈ inputList | item violates the corresponding rule in the ruleset)
-exception: len(inputList) != 10 => number_of_items_error, len(ruleset) != 10 => number_of_rules_error
-
-
-#### Assumptions
-- Rules in the ruleset has the same order with the input list for user registration
-- Programs can be developed to determine if an input is valid or not, based on the corresponding rule in the ruleset
-- All input fields are required during the registration process so that the number of items in the input list equals the number of input fields that appear during the registration process
-
-### 7.9 MIS for Purchase Module
-#### Module
-TradeLogic
-#### Uses
-Order, User
-#### Syntax
-##### Exported Constants
-None
-##### Exported Types
-None
-##### Exported Access Programs
-| Routine Name |  In  |  Out  | Exceptions |
-| ------- | --- | --------------------------- | -------------------- |
-| buyerRequireOrder | int, int, int |  | buyer_not_found, seller_not_found, item_not_found |
-| sellerReceiveOrder | int, int |  | seller_not_found, order_not_found |
-| sellerCompleteOrder | int, int |  | seller_not_found, order_not_found |
-| buyerCompleteOrder | int, int |  | buyer_not_found, order_not_found |
-
-#### Semantics
-##### State Variables
-orderChecked : Boolean
-orderCompleted : Boolean
-##### State Invariants
-None
-##### Access Routine Semantics
-buyerRequireOrder(buyerId,sellerId,itemId):
-- transition: orderChecked:= False
-- exception: validateUser(buyerID) == False => buyer_not_found,  validateSeller(sellerID) == False => seller_not_found, validateItem(itemID) == False => item_not_found
-
-sellerReceiveOrder(sellerId,orderId):
-- transition: orderChecked:= True
-- exception: validateSeller(sellerID) == False => seller_not_found, validateItem(itemID) == False => item_not_found
-
-sellerCompleteOrder(sellerId,orderId):
-- transition: orderCompleted:= False
-- exception: validateSeller(sellerID) == False => seller_not_found, validateItem(itemID) == False => item_not_found
-
-buyerCompleteOrder(buyerId,orderId):
-- transition: orderCompleted:= True
-- exception: validateUser(buyerID) == False => buyer_not_found,  validateItem(itemID) == False => item_not_found
-
-#### Assumptions
-None
-
-### 7.10 MIS for Feedback module
+### 7.6 MIS for Feedback module
 #### Module
 Feedback
 #### Uses
@@ -732,45 +566,8 @@ addFeedback(feedbackID, orderID, feedbackContent):
 #### Assumptions
 None
 
-### 7.11 MIS for Admin Module
-#### Module
-Admin
-#### Uses
-User, Blockchain Client
-#### Syntax
-##### Exported Constants
-None
-##### Exported Types
-None
-##### Exported Access Programs
-| Routine Name |  In  |  Out  | Exceptions |
-| ------- | --- | --------------------------- | -------------------- |
-| validateUser | Int | Boolean | |
-| promoteUserToAdmin | Int | | user_not_found |
-| adjustUserBalance | Int, Int | | user_not_found |
 
-
-#### Semantics
-##### State Variables
-pendingRequestList
-##### State Invariants
-None
-##### Access Routine Semantics
-validateUser(userID):
-- output: result := true if (∃obj: userInfoObj | (obj.userID == userID) )
-
-promoteUserToAdmin(userID):
-- transition: pendingRequestList ∪ {userID}
-- exception: exc := validateUser(userID) == False
-
-adjustUserBanalce(numberOfCredit, userID):
-- transition: obj.balance += numberOfCredit, where (obj.userID == userID)
-- exception: exc:= validateUser(userID) == False
-
-#### Assumptions
-- The only way to change the balance of a certain user is to add the original credit amount to its account
-
-### 7.12 MIS for Search Module
+### 7.7 MIS for Search Module
 #### Module
 Search
 #### Uses
@@ -803,58 +600,6 @@ rankResults(S):
 #### Assumptions
 - All items from different categories have certain criteria to be compared so that an algorithm can be designed to rank searching results
 
-
-### 7.13 MIS for Community Module
-#### Module
-Community
-#### Uses
-None
-#### Syntax
-##### Exported Constants
-None
-##### Exported Types
-communityInfoObj
-##### Exported Access Programs
-| Routine Name |  In  |  Out  | Exceptions |
-| ------- | --- | --------------------------- | -------------------- |
-| readCommunity | Int | communityInfoObj | community_not_found |
-| updateCommunity | Int, communityInfoObj | | community_not_found |
-| deleteCommunity | Int | | community_not_found |
-| addCommunity | communityInfoObj | | ValueError |
-| readCommunities | | set of communityInfoObj | |
-
-
-#### Semantics
-##### State Variables
-S: set of communityInfoObj 
-##### State Invariants
-None
-##### Access Routine Semantics
-readCommunity(communityID):
-- output: out := obj such that (∃obj: S | (obj.community_id == communityID) )
-- exception: exc := (communityID ∉ S => community_not_found)
-
-updateCommunity(communityID, communityInfoObj)：
-- transition: obj = communityInfoObj where (∃obj: S | (obj.community_id == communityID) )
-- output: out := none
-- exception: exc := (communityID ∉ S => community_not_found)
-
-deleteCommunity(communityID)：
-- transition: (communityID ∈ S => S = (𝑆 - community(communityID))
-- output: out := none
-- exception: exc := (communityID ∉ S => community_not_found)
-
-addCommunity(communityInfoObj):
-- transition: S = S ∪ communityInfoObj}
-- output: out := none
-- exception: exc := invalid format of community object => ValueError
-
-readCommunities():
-- output: out := S
-- exception: exc := none
-
-#### Assumptions
-None
 
 
 
