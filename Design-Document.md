@@ -105,7 +105,7 @@ This document contains the following sections:
 | AC27 | UI for transaction history page | the visual organization of the list of sales and purchase records may subject to changes. Possible changes include adjusting the number of records being displayed, adjusting the amount of related information attached, and the position of visial layers or emphasis. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#311-user-interfaces |
 | AC28 | UI for admin page | The admin page will hold the overview of financial information of normal users, and the functionality of approving or rejecting requests. Potential changes include the visual layout of the overview and user experience (UX) of approving and rejecting requests | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#311-user-interfaces |
 | AC29 | UI for sales details | The visual organization of sales details may subject to changes, including overview information, buyer information and item details. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#311-user-interfaces |
-| AC29 | UI for purchase details | The visual organization of sales details may subject to changes, including overview information, seller information and item details. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#311-user-interfaces |
+| AC30 | UI for purchase details | The visual organization of sales details may subject to changes, including overview information, seller information and item details. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#311-user-interfaces |
 
 ### 2.2 Unlikely Changes
 
@@ -185,27 +185,29 @@ Table 5. Trace Between User Interface Requirements and Components
 | User Interface requirements |UI Components   |	
 | ---- | ------- | 	
 |  UIF1 |  CP1, CP4, CP5, CP13     |	
-|  UIF2 |   CP14, CP24  |	
+|  UIF2 |   CP14  |	
 |  UIF3 |  CP6    |	
 |  UIF4 |   CP7   |	
 |  UIF5 |  CP1, CP2, CP10   |	
-|  UIF6 |   CP1, CP2, CP9   |	
-|  UIF7 |   CP9, CP17, CP18, CP19   |	
+|  UIF6 |   CP1, CP2, CP9, CP19, CP20   |	
+|  UIF7 |   CP9, CP21, CP22, CP23   |	
 |  UIF8 |  CP1, CP2, CP8   |	
-|  UIF9 |    CP1, CP2,  CP1, CP2, CP11  |	
-|  UIF10 |   CP1, CP2, CP20   |	
-|  UIF11|    CP1, CP2, CP21  |	
+|  UIF9 |    CP1, CP2,  CP11  |	
+|  UIF10 |   CP1, CP2, CP24   |	
+|  UIF11|    CP1, CP2, CP25  |	
 |  UIF12|   CP1, CP2, CP15   |	
-|  UIF13|   CP1, CP2, CP16   |	
-|  UIF14|   CP1, CP2, CP11    |	
-|  UIF15|   CP1, CP12, CP22, CP23   |	
+|  UIF13|   CP1, CP2,CP16   |	
+|  UIF14|   CP1, CP2, CP17   |	
+|  UIF15|   CP1, CP2, CP11    |	
+|  UIF16|   CP1, CP2, CP18   |	
+|  UIF17|   CP1, CP12, CP26, CP27, CP28, CP29, CP30, CP31  |	
 
 
 Table 6. Trace Between Functional Requirements and Modules	
 | Functional Requirement | Module Name   |
 | ---- | ------- |	
-| FR1 |  M8 | 
-| FR2 | M7  | 
+| FR1 |  M1 | 
+| FR2 | M1 | 
 | FR3 | M1 |
 | FR4 | M1  | 
 | FR5 |  M1 | 
@@ -216,17 +218,16 @@ Table 6. Trace Between Functional Requirements and Modules
 | FR10 |   M4| 
 | FR11 |  M4 | 
 | FR12 |  M4 | 
-| FR13 |  M12 |
+| FR13 |  M7 |
 | FR14 |  M5, M3|
-| FR15 |   M6  | 
-| FR16 |  M9 | 
-| FR17 |   M9 |
-| FR18 |  M10 | 
-| FR19 |  M10  | 
-| FR20 |   M13 | 
-| FR21 |   M11,M15 |
-| FR22 |   M11  |
-| FR23 |  M11  | 
+| FR15 |   M5  | 
+| FR16 |  M3 | 
+| FR17 |   M3 |
+| FR18 |  M6 | 
+| FR19 |  M6  | 
+| FR20 |   M5 |
+| FR21 |   M1, M5  |
+| FR22 |  M1 | 
 
 
 Table 7. Trace Between Anticipated Changes and Modules	/ UI Components？
@@ -237,27 +238,32 @@ Table 7. Trace Between Anticipated Changes and Modules	/ UI Components？
 |   AC2  |    M2     |
 |   AC3   |    M3     |
 |   AC4   |     M4    |
-|   AC5   |     M14    |
-|   AC6   |    M15     |
+|   AC5   |     M1-M5    |
+|   AC6   |    M1-M5   |
 |   AC7   |      M5   |
-|   AC8   |     M6    |
-|   AC9   |    M7     |
-|   AC10   |     M8    |
-|   AC11   |     M9    |
-|   AC12   |     M10    |
-|   AC13   |     M11    |
-|   AC14   |     M11    |
-|   AC15   |     M12    |
-|   AC16   |     M13    |
+|   AC8   |     M5    |
+|   AC9   |    M1     |
+|   AC10   |     M1    |
+|   AC11   |     M3    |
+|   AC12   |     M6    |
+|   AC13   |     M1, M5    |
+|   AC14   |     M1  |
+|   AC15   |     M7   |
+|   AC16   |     M1    |
 |   AC17   |     CP13   |
 |   AC18   |     CP5    |
 |   AC19   |     CP14    |
 |   AC20   |     CP24    |
 |   AC21   |     CP6    |
 |   AC22   |      CP7   |
-|   AC23   |   CP20, CP21     |
+|   AC23   |   CP10    |
 |   AC24   |   CP15      |
-|   AC25   |   CP17, CP18     |
+|   AC25   |   CP9     |
+|   AC26   |   CP8     |
+|   AC27   |   CP10   |
+|   AC28   |   CP27     |
+|   AC29   |   CP25     |
+|   AC230  |   CP24     |
 
 ## 7. Module Interface Specification
 
