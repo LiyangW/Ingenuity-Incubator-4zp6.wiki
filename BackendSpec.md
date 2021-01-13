@@ -60,6 +60,7 @@
     id: id,
     itemID: string,
     userID: string (email),
+    raterID,
     rating: int (0 to 5),
     createdTime: dateTime,
     description: string
@@ -170,7 +171,8 @@
 | getAverageRatingOfItem | `itemID`                     | int                 |
 | getAverageRatingOfUser | `userID`                     | int                 |
 | getFeedbacksOfItem     | `itemID`                     | list of FeedbackObj |
-| getFeedbackOfUser      | `userID`                     | list of FeedbackObj |
+| getFeedbacksOfUser     | `userID`                    | list of FeedbackObj |
+| getFeedbacksOfRater     | `raterID`                    | list of FeedbackObj |
 
 ## Seach
 
