@@ -27,8 +27,11 @@ We choose SRS-driven and add new links to design and code in SRS: [UI requiremen
 ## 3. SRS and Design Revisions
 SRS Revisions: 
 The git commit logs for SRS Changes after design(starting from December 31, 2021) : https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_history
+
+
  The detail revisions after design: https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_compare/df4532319a283a433aea6c06f348ee44abc0d579...f93c2055811e6a1adadf7d1d4e07ce87cb548b30. 
  
 Design Revisions: 
 The git commit logs for design Changes after design-starting from December 31, 2021: https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design-Document/_history
+
 The detail revisions after design: https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design-Document/_compare/b5d61da0aea28b569ae916ec862576c38b63fa84...46aec37a21e96151dd23ffaff06ba3c4a7366b70.
