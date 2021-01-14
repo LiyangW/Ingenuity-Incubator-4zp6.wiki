@@ -171,8 +171,8 @@
 | getAverageRatingOfItem | `itemID`                     | int                 |
 | getAverageRatingOfUser | `userID`                     | int                 |
 | getFeedbacksOfItem     | `itemID`                     | list of FeedbackObj |
-| getFeedbacksOfUser     | `userID`                    | list of FeedbackObj |
-| getFeedbacksOfRater     | `raterID`                    | list of FeedbackObj |
+| getFeedbacksOfUser     | `userID`                     | list of FeedbackObj |
+| getFeedbacksOfRater    | `raterID`                    | list of FeedbackObj |
 
 ## Seach
 
