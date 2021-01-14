@@ -20,7 +20,7 @@ We choose SRS-driven and add new links to design and code in SRS: [UI requiremen
 
 |Category| Overall Number of Requirements and Modules| finished Number | Percentage|Links |
 | ---- | ---- | ------- |------- |------- |
-| UI Requirements | 17 | 5| 30% |[Code Links for Pages and Components](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement%20Specification#311-user-interfaces) |
+| UI Requirements | 17 | 7| 41% |[Code Links for Pages and Components](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement%20Specification#311-user-interfaces) |
 | Functional Requirements - frontend | 23 | 14 |  60% |[Code Links for backend API and frontend API](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement%20Specification#32-functional) |
 | Functional Requirements - backend | 23| 23 | 100% |[Code Links for backend and frontend modules](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement%20Specification#32-functional) |
 
