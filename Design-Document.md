@@ -276,39 +276,68 @@ None
 ##### Exported Constants
 None
 ##### Exported Types
-userInfoObj = tuple of (userid: string, user_name: string, admin: 𝔹)
+userObj = tuple of (email: string(unique), password: string(hashed), username: string(unique), phoneNumber: string, communityName: string, admin:𝔹, firstName: string, lastName: string, birthday: Date, userImage: string(url to s3 storage), validateStatus: 𝔹, validateTime: DateTime, manager: 𝔹, address: string, city: string, province: string, country: string, postcode: string)
+
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-|readUserInfo|string |userInfoObj|user_not_found|
-|addUserInfo| userInfoObj| |FileError |
-|updateUserInfo|string, userInfoObj | | user_not_found |
-|deleteUserInfo|string||user_not_exsit|
+|searchAdminUsers| |S|admin_not_found|
+|searchUnvalidatedUsers||S|none|
+|getUser|string |userObj|user_not_found|
+|createUser|string, string, string, string, string, boolean, boolean, string, string, Date, address, string, string, string, string|userObj|ValueError|
+|updateUser|string, string, string, string, string, boolean, boolean, string, string, Date, address, string, string, string, string|userObj|user_not_found, ValueError|
+|validateUser|string|userObj|user_not_found|
+|uploadUserImage|string, string|userObj|user_not_found|
+|signin|string, string|string, userObj|user_not_found, invalid_password|
+|deleteUser|string||user_not_found|
 
 #### Semantics
 ##### State Variables
-S: set of userInfoObject
+S: set of userObj
 ##### State Invariants
 None
 ##### Access Routine Semantics
-readUserInfo(userid):
-- output: out := obj such that (∃obj: S | (obj.userid == userid) )
-- exception: exc := (userid ∉ S => user_not_found)
+searchAdminUsers():
+- output: out := S such that (∃obj: S | (obj.admin == true) )
+- exception: exc := ((∀obj: S | (obj.admin == false) => admin_not_found)
 
-addUserInfo(userInfoObj):
-- transition: S = S ∪ {userInfoObj} 
-- output: out := none
+searchUnvalidatedUsers():
+- output: out := S such that (∃obj: S | (obj.validateStatus == false) )
+- exception: exc := none
+
+getUser(email):
+- output: out := obj such that (∃obj: S | (obj.email == email) )
+- exception: exc := (email ∉ S => user_not_found)
+
+createUser(email, username, password, communityName, phoneNumber, admin, manager, firstName, lastName, birthday, address, city, province, country, postcode):
+- transition: S = S ∪ new {userObj} 
+- output: out := userObj
 - exception: exc := invalid format of user object => ValueError
 
-updateUserInfo(userid, userInfoObj)：
-- transition: obj =  userInfoObj where (∃obj: S | (obj.userid == userid) )
-- output: out := none
-- exception: exc := (userid ∉ S => user_not_found)
+updateUser(email, username, password, communityName, phoneNumber, admin, manager, firstName, lastName, birthday, address, city, province, country, postcode):
+- transition: obj =  new userObj where (∃obj: S | (obj.email == email) ) 
+- output: out := userObj
+- exception: exc := (email ∉ S => user_not_found), exc := invalid format of user object => ValueError
 
-deleteUserInfo(userid)：
-- transition: (userid ∈ S => S = (𝑆-readUserIndo(userid))  
+validateUser(email):
+- transition: obj.validateStatus = true where (∃obj: S | (obj.email == email) ) 
+- output: out := userObj
+- exception: exc := (email ∉ S => user_not_found)
+
+uploadUserImage(email, imageURL):
+- transition: obj.userImage = imageURL where (∃obj: S | (obj.email == email) ) 
+- output: out := userObj
+- exception: exc := (email ∉ S => user_not_found)
+
+signin(email, password):
+- output: out := userObj if obj.password == password where  (∃obj: S | (obj.email == email) ) 
+- exception: exc := (email ∉ S => user_not_found)
+
+deleteUser(email)：
+- transition: S = S - {obj} where (∃obj: S | (obj.email == email) ) 
 - output: out := none
-- exception: exc := (userid ∉ S => user_not_found)
+- exception: exc := (email∉ S => user_not_found)
+
 #### Assumptions
 None
 
@@ -326,6 +355,7 @@ S = set of categoryInfoObj
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
+|createSubCategory|name, |||
 |getCategory|string |categoryInfoObj|category_not_found|
 |updateCategory| string, categoryInfoObj| |category_not_found |
 |deleteCategory|string | | category_not_found |
