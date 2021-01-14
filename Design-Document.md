@@ -2,7 +2,7 @@
 
 ## For Reframery Community Currency
 
-Version 1.0<br>
+Version 2.0<br>
 Prepared by Team Aquafina <br>
 Weijie Liang - 400180358<br>
 Kexin Liu - 400138024<br>
@@ -11,7 +11,7 @@ Liyang Wang - 001427336<br>
 Fang Ye - 400273067<br>
 **Instructor** : Dr. Jacques Carette <br>
 **Course** : COMPSCI 4ZP6 <br>
-**Date** : 2020-11-08
+**Date** : 2021-01-13
 
 # Table of Contents
 
@@ -45,7 +45,7 @@ Fang Ye - 400273067<br>
 
 | Version | Date | Reason For Changes |
 | ------- | ---- | ------------------ |
-|         |      |                    |
+|   2.0    |   2021-01-13   |     Fixed and updated to meet SRS               |
 
 ## 1. Introduction
 
@@ -77,7 +77,7 @@ This document contains the following sections:
 | ID   | Changes                                                       | Rationale                                                                                                                                                                                                                                                                                                                                                                                                                                                              | Links to SRS                                                                                                         |
 | ---- | ------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
 | AC1  | User Attribute                                                | Users are expected to provide more additional attribute information for functions to be developed when they register for a new account. For example, users can optionally input their age attribute in their registration step. We can specify each user into an age group, and provide product recommendations based on the characteristics of each age group. This change is expected to occur at the module of adding/querying/deleting/updating user information. | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#32-functional(FR2,FR3,FR4,FR5)    |
-| AC2  | Category Attribute                                            | Users are expected to provide more additional attribute information for functions to be developed when they create a new category.Instead of only filling the category name and type, we can add more attributes to be filled while creating a new category. This can help developers further understand a new category. This change is expected to occur at the module of adding/querying//deleting/updating information for a category.                              | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#32-functional(FR6,FR7,FR8)        |
+| AC2  | Category Attribute                                            | Users are expected to provide more additional attribute information for functions to be developed when they create a new category. Instead of only filling the category name and type, we can add more attributes to be filled while creating a new category. This can help developers further understand a new category. This change is expected to occur at the module of adding/querying//deleting/updating information for a category.                              | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#32-functional(FR6,FR7,FR8)        |
 | AC3  | Order Attribute                                               | We can add more attributes about users on a new order. For instance, we can add the time when users are free at their typed address or when they preferred to receive a call or message for their order information update. It can better enhance the user experience with our client. This change is expected to occur at the module of adding/querying/deleting/updating information for an order.                                                                       | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#32-functional(FR14)               |
 | AC4  | Item Attribute                                                | Users are expected to provide more additional attribute information for functions to be developed when they create a new item. Instead of only providing item title, item details, item price and category id, we can add more attributes to be filled while creating a new item. This can help developers and buyers further understand a new item. This change is expected to occur at the module of adding/querying/deleting/updating information for an item.      | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#32-functional(FR9,FR10,FR11,FR12) |
 | AC5  | Backend Interface Change                                      | Backend interface is expected to change for the change of user attribute, category attribute, order attribute as well as item attribute.                                                                                                                                                                                                                                                                                                                               | https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification#32-functional                     |
@@ -164,17 +164,18 @@ Figure 2. Front-end Components Tree
 
 Table 4. A list of modules and their secrets
 
-| Module            | ID  | Secret                                                                                      | Interface                                                                                                                                                                                      | Anticipated Change |
-| ----------------- | --- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| User              | M1  | User info attribute implementation & Database Interaction                                   | searchAdminUsers(), searchUnvalidatedUsers(), getUser(email), createUser(email, username, password, communityName, phoneNumber, admin, manager, firstName, lastName, birthday, address, city, province, country, postcode), updateUser(email, username, password, communityName, phoneNumber, admin, manager, firstName, lastName, birthday, address, city, province, country, postcode), validateUser(email), uploadUserImage(email, imageBinary), signin(email, password), deleteUser(email)                                                                                             | AC1？                |
-| SubCategory          | M2  | Category info attribute implementation & Database Interaction                               | createSubCategory(name, userID), getSubCategories(userID), deleteSubCategory(subCategory id)                                                   | AC2?                |
-| Order             | M3  | Orders Info attribute implementation & Database Interaction                                 | createOrder(buyerID, sellerID, itemID, quantity, totalItemPrice, status), updateOrder(Order id, quantity, totalItemPrice, status, address, city, province, country, postcode, taxPrice, shipingTrackingNumber), getOrder(Order id), getOrdersOfBuyer(user id, limit,startingFrom, reversed), getOrdersOfSeller(user id, limit,startingFrom, reversed)                                                                    
-| AC3?                |
-| Item              | M4  | Items Info attribute implementation & Database Interaction                                  | createItem(category, name, price, userId, image, stock, description, discount, subCategoryID), updateItem(id, category, name , price, image,  stock, description, discount, subCategoryID), updateItemImage(id, id, imageBinary), deleteItem(id), getItem(id), getNewestItems(limit,startingFrom), getItemsOfCategory(category, limit,startingFrom, reversed), getItemsOfUser(user id, limit,startingFrom, reversed), getItemsOfSubCategory(Subcategory ID, limit, starting from, reversed)                                                                                          | AC4?                |
-| Transaction       | M5  | Transactions Info attribute implementation & Database Interaction                           | createTransaction(senderID, receiverID, creditUnit), getTransacton(id), getTransactonOfUser(user id, limit,startingFrom, reversed), getBalance(user id), deductBalanceToUser(adminID, userID, amount), addBalanceToUser(adminID,userID, amount)                                                                                            | AC7?                |
-| Feedback          | M6  | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction | createFeedback（itemID, userID, rating, description), getFeedbacksOfItem(itemID, limit, startingFrom, reversed), getAveRatingOfItem(itemID), getAveRatingOfUser(userID)
-| AC12？               |
-| Search            | M7  | Search algorithm and data structure & Database Interaction & Item Module Interaction        | searchItem(filter,  limit(int),startingFrom(int), reversed)                                                                                                                                                                                | AC15?               |
+| Module | ID  | Secret | Interface | Anticipated Change |
+| ------ | --- | ------ | -------   | ------------------ |
+| User                 | M1  | User info attribute implementation & Database Interaction                                  | searchAdminUsers(), searchUnvalidatedUsers(), getUser(email), createUser(email, username, password, communityName, phoneNumber, admin, manager, firstName, lastName, birthday, address, city, province, country, postcode), updateUser(email, username, password, communityName, phoneNumber, admin, manager, firstName, lastName, birthday, address, city, province, country, postcode), validateUser(email), uploadUserImage(email, imageURL), signin(email, password), deleteUser(email) 
+| AC1?|
+| SubCategory          | M2  | Category info attribute implementation & Database Interaction                               | createSubCategory(name, userID), getSubCategories(userID), deleteSubCategory(subCategory id)                                                   | AC2? |
+| Order                | M3  | Orders Info attribute implementation & Database Interaction                                 | createOrder(buyerID, sellerID, itemID, quantity, totalItemPrice, status), updateOrder(Order id, quantity, totalItemPrice, status, address, city, province, country, postcode, taxPrice, shipingTrackingNumber), getOrder(Order id), getOrdersOfBuyer(user id, limit,startingFrom, reversed), getOrdersOfSeller(user id, limit,startingFrom, reversed)                                                                    
+| AC3? |
+| Item                 | M4  | Items Info attribute implementation & Database Interaction                                   | createItem(category, name, price, userId, image, stock, description, discount, subCategoryID), updateItem(id, category, name , price, image,  stock, description, discount, subCategoryID), updateItemImage(id, id, imageURL), deleteItem(id), getItem(id), getNewestItems(limit,startingFrom), getItemsOfCategory(category, limit,startingFrom, reversed), getItemsOfUser(user id, limit,startingFrom, reversed), getItemsOfSubCategory(Subcategory ID, limit, starting from, reversed)                                                                                          | AC4? |
+| Transaction          | M5  | Transactions Info attribute implementation & Database Interaction                            | createTransaction(senderID, receiverID, creditUnit), getTransacton(id), getTransactonOfUser(user id, limit,startingFrom, reversed), getBalance(user id), deductBalanceToUser(adminID, userID, amount), addBalanceToUser(adminID,userID, amount)                                                                                            | AC7? |
+| Feedback             | M6  | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction  | createFeedback（itemID, userID, rating, description), getFeedbacksOfItem(itemID, limit, startingFrom, reversed), getAveRatingOfItem(itemID), getAveRatingOfUser(userID)
+| AC12?|
+| Search               | M7  | Search algorithm and data structure & Database Interaction & Item Module Interaction        | searchItem(filter,  limit(int),startingFrom(int), reversed)                                                                                                                                                                                | AC15? |
 
 ## 6. Traceability Matrix？
 
@@ -310,7 +311,7 @@ getUser(email):
 - exception: exc := (email ∉ S => user_not_found)
 
 createUser(email, username, password, communityName, phoneNumber, admin, manager, firstName, lastName, birthday, address, city, province, country, postcode):
-- transition: S = S ∪ new {userObj} 
+- transition: S = S ∪ {userObj⟨email, username, password, communityName, phoneNumber, admin, manager, firstName, lastName, birthday, address, city, province, country, postcode⟩} 
 - output: out := userObj
 - exception: exc := invalid format of user object => ValueError
 
@@ -343,54 +344,42 @@ None
 
 ### 7.2 MIS for SubCategory Module
 #### Module
-Category
+SubCategory
 #### Uses
 None
 #### Syntax
 ##### Exported Constants
 None
 ##### Exported Types
-categoryInfoObj = tuple of (category_id: string, category_name: string)\
-S = set of categoryInfoObj
+subcategoryObj = tuple of (id: string, name: string, email: string)\
+S = set of subcategoryObj
+
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-|createSubCategory|name, |||
-|getCategory|string |categoryInfoObj|category_not_found|
-|updateCategory| string, categoryInfoObj| |category_not_found |
-|deleteCategory|string | | category_not_found |
-|addCategory|categoryInfoObj||ValueError|
-|getCategories||S||
+|createSubCategory|string, string|subcategoryObj|ValueError|
+|getSubCategories|string|S|user_not_found|
+|deleteSubCategory|string | |category_not_found|
 
 #### Semantics
 ##### State Variables
-S: set of categoryInfoObj
+S: set of subcategoryObj
 ##### State Invariants
 None
 ##### Access Routine Semantics
-getCategory(categoryId):
-- output: out := obj such that (∃obj: S | (obj.category_id == categoryId) )
-- exception: exc := (categoryId ∉ S => category_not_found)
+createSubCategory(name, email):
+- transition: S = S ∪ {subcategoryObj⟨name, email⟩} 
+- output: out := subcategoryObj
+- exception: exc := invalid format of subcategory object => ValueError
 
-updateCategory(categoryId, categoryInfoObj)：
-- transition: obj = categoryInfoObj where (∃obj: S | (obj.category_id == categoryId) )
+getSubCategories(email):
+- output: out := (∀obj: S | (obj.email == email)
+- exception: exc := (email ∉ S => user_not_found)
+
+deleteSubCategory(subCategoryID)：
+- transition: S = S - {subcategoryObj⟨subCategory_id⟩} 
 - output: out := none
-- exception: exc := (categoryId ∉ S => category_not_found)
-
-deleteCategory(categoryId)：
-- transition: (categoryId ∈ S => S = (𝑆-getCategory(categoryId))  
-- output: out := none
-- exception: exc := (categoryId ∉ S => category_not_found)
-
-addCategory(categoryInfoObj):
-- transition: S = S ∪ {categoryInfoObj} 
-- output: out := none
-- exception: exc := invalid format of category object => ValueError
-
-getCategories():
-- output: out := S
-- exception: exc := none
-
+- exception: exc := (subCategoryID ∉ S => category_not_found)
 
 
 #### Assumptions
@@ -401,50 +390,52 @@ None
 #### Module
 Order
 #### Uses
-None
+User, Item, Transaction
 #### Syntax
 ##### Exported Constants
 None
+
 ##### Exported Types
-orderInfoObj = tuple of (order_id: string, user_id: string, item_id: string, quantity: ℤ, transaction_time: Date, status: {paid, shipped, delivered, returned, cancelled, refunded})\
-S = set of orderInfoObj
+orderObj = tuple of (id: string, buyerID: string (email), sellerID: string (email), itemID: string, quantity: int, status: string (created, sellerConfirmed, buyerPaid, Shipped, Completed, Closed), transactionID: string, address: string, city: string, province: string, country: string, postcode: string, totalItemPrice: int, taxPrice: int（0 for now), shipingTrackingNumber: string)\
+S = set of orderObj
+
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-|readOrder|string |orderInfoObj|order_not_found|
-|updateOrder| string, orderInfoObj| |order_not_found |
-|deleteOrder|string | | order_not_found |
-|addOrder|orderInfoObj||ValueError|
-|readOrdersOfUser(userId)||S|user_not_found|
+|createOrder|string, string, string, int, int, string||ValueError|
+|updateOrder|string, int, int, string, string, string, string, string, string, int, string||ValueError, order_not_found|
+|getOrder|string|orderObj|order_not_found|
+|getOrdersOfBuyer|string, int, int, 𝔹|S|user_not_found|
+|getOrdersOfSeller|string, int, int, 𝔹|S|user_not_found|
 
 #### Semantics
 ### State Variables
-S: set of orderInfoObj
+S: set of orderObj
 ##### State Invariants
 None
 ##### Access Routine Semantics
-readOrder(orderID):
-- output: out := obj such that (∃obj: S | (obj.order_id == orderID) )
-- exception: exc := (orderID ∉ S => order_not_found)
-
-updateOrder(orderID, orderInfoObj)：
-- transition: obj = orderInfoObj where (∃obj: S | (obj.order_id == orderID) )
-- output: out := none
-- exception: exc := (orderID ∉ S => order_not_found)
-
-deleteOrder(orderID)：
-- transition: (orderID ∈ S => S = (𝑆 - readOrder(orderID))  
-- output: out := none
-- exception: exc := (orderID ∉ S => order_not_found)
-
-addOrder(orderInfoObj):
-- transition: S = S ∪ {orderInfoObj} 
+createOrder(buyerID, sellerID, itemID, quantity, totalItemPrice, status):
+- transition: S = S ∪ {orderObj⟨buyerID, sellerID, itemID, quantity, totalItemPrice, status⟩} 
 - output: out := none
 - exception: exc := invalid format of order object => ValueError
 
-readOrdersOfUser(userId):
-- output: out := S such that (∀obj: S | (obj.user_id == userId) ) 
-- exception: exc :=  (userId ∉ S => user_not_found)
+updateOrder(orderID, quantity, totalItemPrice, status, address, city, province, country, postcode, taxPrice, shipingTrackingNumber):
+- transition: obj = new orderObj where (∃obj: S | (obj.id == orderID) )
+- output: out := none
+- exception: exc := invalid format of order object => ValueError, exc := (orderID ∉ S => order_not_found)
+
+getOrder(orderID):
+- output: out := orderObj such that (∃obj: S | (obj.email == email) )
+- exception: exc := (orderID ∉ S => order_not_found)
+
+getOrdersOfBuyer(userID, limit, startingFrom, reversed):
+- output: out := (∀obj: S | (obj.buyerID == userID))[startingFrom..(startingFrom+limit)] if (reversed == false), (∀obj: S | (obj.buyerID == userID))[::-1][startingFrom..(startingFrom+1)] if (reversed == true)
+- exception: exc := (userID ∉ S => user_not_found)
+
+getOrdersOfSeller(userID, limit, startingFrom, reversed):
+- output: out := (∀obj: S | (obj.sellerID == userID))[startingFrom..(startingFrom+limit)] if (reversed == false), (∀obj: S | (obj.sellerID == userID))[::-1][startingFrom..(startingFrom+1)] if (reversed == true)
+- exception: exc := (userID ∉ S => user_not_found)
+
 
 
 #### Assumptions
@@ -454,51 +445,76 @@ None
 ### 7.4 MIS for Item Module
 #### Module
 Item
+
 #### Uses
-None
+User, SubCategory
+
 #### Syntax
 ##### Exported Constants
 None
+
 ##### Exported Types
-itemInfoObj = tuple of (item_id: string, stock_num: ℕ)\
-S = set of itemInfoObj
+itemObj = tuple of (id: string, category: string(product, service, expertise), name: string, imageURL: string, price: int, stock: int, description: string, discount: float (default is 1), subCategoryID: string, email: string)\
+S = set of itemObj
+
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-|readItem|string |itemInfoObj|item_not_found|
-|updateItem| string, itemInfoObj| |item_not_found |
-|deleteItem|string | | item_not_found |
-|addItem|itemInfoObj||ValueError|
-|readItems()||S||
+|createItem|string, string, int, string, string, int, string, float, string||ValueError|
+|updateItem|string, string, string, int, string, int, string, float, string||ValueError, item_not_found|
+|updateItemImage|string, string||ValueError, item_not_found|
+|deleteItem|string||item_not_found|
+|getItem|string |itemObj|item_not_found|
+|getNewestItems|int, int|S||
+|getItemsOfCategory|string, int, int, 𝔹|S||
+|getItemsOfUser|string, int, int, 𝔹|S|user_not_found|
+|getItemsOfSubCategory|string, int, int, 𝔹|S|subcategory_not_found|
 
 #### Semantics
 ##### State Variables
-S: set of orderInfoObj
+S: set of itemObj
 ##### State Invariants
 None
 ##### Access Routine Semantics
-readItem(itemID):
-- output: out := obj such that (∃obj: S | (obj.item_id == itemID) )
-- exception: exc := (itemID ∉ S => item_not_found)
-
-updateItem(itemID, itemInfoObj)：
-- transition: obj = itemInfoObj where (∃obj: S | (obj.item_id == itemID) )
-- output: out := none
-- exception: exc := (itemID ∉ S => item_not_found)
-
-deleteItem(itemID)：
-- transition: (itemID ∈ S => S = (𝑆 - readItem(itemID))  
-- output: out := none
-- exception: exc := (itemID ∉ S => item_not_found)
-
-addItem(itemInfoObj):
-- transition: S = S ∪ {itemInfoObj} 
+createItem(category, name, price, userId, image, stock, description, discount, subCategoryID):
+- transition: S = S ∪ {itemObj⟨category, name, price, userId, image,  stock, description, discount, subCategoryID⟩} 
 - output: out := none
 - exception: exc := invalid format of item object => ValueError
 
-readItems():
-- output: out := S
-- exception: exc := none
+updateItem(id, category, name , price, image, stock, description, discount, subCategoryID):
+- transition: obj = new orderObj where (∃obj: S | (obj.id == id) )
+- output: out := none
+- exception: exc := invalid format of item object => ValueError, exc := (id ∉ S => item_not_found)
+
+updateItemImage(id, imageURL):
+- transition: obj.imageURL = imageURL where (∃obj: S | (obj.id == id) ) 
+- output: out := none
+- exception: exc := invalid format of item object => ValueError, exc := (id ∉ S => item_not_found) 
+
+deleteItem(id):
+- transition: S = S - {itemObj} where (∃obj: S | (obj.id == id) ) 
+- output: out := none
+- exception: exc := (id ∉ S => item_not_found)
+
+getItem(id):
+- output: out := itemObj such that (∃obj: S | (obj.id == id) )
+- exception: exc := (id ∉ S => item_not_found)
+
+getNewestItems(limit, startingFrom):
+- output: out := S[startingFrom..(startingFrom+limit)]
+- exception: none
+
+getItemsOfCategory(category, limit, startingFrom, reversed):
+- output: out := (∀obj: S | (obj.category == category))[startingFrom..(startingFrom+limit)] if (reversed == false), (∀obj: S | (obj.category == category))[::-1][startingFrom..(startingFrom+limit)] if (reversed == true)
+- exception: none
+
+getItemsOfUser(userID, limit, startingFrom, reversed):
+- output: out := (∀obj: S | (obj.email == userID))[startingFrom..(startingFrom+limit)] if (reversed == false), (∀obj: S | (obj.email == userID))[::-1][startingFrom..(startingFrom+limit)] if (reversed == true)
+- exception: exc := (userID ∉ S => user_not_found)
+
+getItemsOfSubCategory(subcategoryID, limit, startingFrom, reversed):
+- output: out := (∀obj: S | (obj.subCategoryID == subcategoryID))[startingFrom..(startingFrom+limit)] if (reversed == false), (∀obj: S | (obj.subCategoryID == subcategoryID))[::-1][startingFrom..(startingFrom+limit)] if (reversed == true)
+- exception: exc := (subcategoryID ∉ S => subcategory_not_found)
 
 
 #### Assumptions
@@ -509,95 +525,103 @@ None
 #### Module
 Transaction
 #### Uses
-None
+User
 #### Syntax
 ##### Exported Constants
 None
 ##### Exported Types
-transactionInfoObj = tuple of (transaction_id: string, order_id: string, seller_id: string, buyer_id: string, transaction_date: Date, currency_amount: ℝ)\
-S = set of transactionInfoObj
+transactionObj = tuple of (id: string, senderID: string (email), receiverID: string (email), time: dateTime, creditUnit: int)\
+S = set of transactionObj
+
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-|readTransaction|string |transactionInfoObj|transaction_not_found|
-|addTransaction|transactionInfoObj| | transaction_not_found|
-|readTransactionsForUser|string | S | user_not_found |
+|createTransaction|string, string, int||ValueError|
+|getTransacton|string|transactionObj|transaction_not_found|
+|getTransactonsOfUser|string, int, int, 𝔹|S|user_not_found|
+|getBalance|string|int|user_not_found|
+|deductBalanceFromUser|string, string, int||user_not_found|
+|addBalanceToUser|string, string, int||user_not_found|
 
 #### Semantics
 ##### State Variables
-S: set of transactionInfoObj
+S: set of transactionObj
 ##### State Invariants
 None
 ##### Access Routine Semantics
-readTransaction(transactionID):
-- output: out := obj such that (∃obj: S | (obj.transaction_id == transactionID) )
-- exception: exc := (transactionOD ∉ S => transaction_not_found)
-
-
-addTransaction(transactionInfoObj):
-- transition: S = S ∪ {transactionInfoObj} 
+createTransaction(senderID, receiverID, creditUnit):
+- transition: S = S ∪ {transactionObj⟨senderID, receiverID, creditUnit⟩} 
 - output: out := none
 - exception: exc := invalid format of transaction object => ValueError
 
-readTransactionsForUser(userId):
-- output: out := S such that (∀obj: S | (obj.seller_id == userId ⋁ obj.buyer_id == userId) ) 
-- exception: exc := (userId ∉ S => user_not_found)
+getTransacton(id):
+- output: out := transactionObj such that (∃obj: S | (obj.id == id) )
+- exception: exc := (id ∉ S => transaction_not_found)
+
+getTransactonsOfUser(userID, limit, startingFrom, reversed):
+- output: out := (∀obj: S | (obj.senderID == userID) ∨ (obj.receiverID == userID))[startingFrom..(startingFrom+limit)] if (reversed == false), (∀obj: S | (obj.senderID == userID) ∨ (obj.receiverID == userID))[::-1][startingFrom..(startingFrom+1)] if (reversed == true)
+- exception: exc := (userID ∉ S => user_not_found)
+
+getBalance(userID):
+- output: out := ((+obj: transactionObj | obj ∈ fset : obj.creditUnit) where fset = (∀obj: S | (obj.receiverID == userID))) - ((+obj: transactionObj | obj ∈ fset : obj.creditUnit) where fset = (∀obj: S | (obj.senderID == userID)))
+- exception: exc := (userID ∉ S => user_not_found)
+
+deductBalanceFromUser(adminID, userID, amount):
+- transition: createTransaction(userID, adminID, amount)
+- exception: exc := (userID ∉ S => user_not_found)
+
+addBalanceToUser(adminID, userID, amount):
+- transition: createTransaction(adminID, userID, amount)
+- exception: exc := (userID ∉ S => user_not_found)
 
 
 #### Assumptions
-None
+Assume that the amount of user's balance cannot be negative number.
 
 
 ### 7.6 MIS for Feedback module
 #### Module
 Feedback
 #### Uses
-Purchase
+User, Item
 #### Syntax
 ##### Exported Constants
 None
 ##### Exported Types
-feedbackInfoObj = tuple of (feedbackID: int, feedbackContent: string, userID: int, itemID: int, orderID: int), S = set of feedbackInfoObj
+feedbackObj = tuple of (id: id, itemID: string, userID: string (email), raterID, rating: int (0 to 5), createdTime: dateTime, description: string)\
+S = set of feedbackObj
+
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-| readFeedback | Int | feedbackInfoObj | feedback_not_found |
-| readFeedbacksItem | Int | S | item_not_found |
-| readFeedbacksUser | int | S | user_not_found |
-| removeFeedbcak | int | | feedback_not_found |
-| editFeedback | int, feedbackInfoObj | | feedback_not_found |
-| addFeedback | int, int, string | feedbackInfoObj | order_not_found |
-
+|createFeedback|string, string, string, int, string||ValueError|
+|getFeedbacksOfItem|string, int, int, 𝔹|S|item_not_found|
+|getAveRatingOfItem|string|int|item_not_found|
+|getAveRatingOfUser|string|int|user_not_found|
 
 #### Semantics
 ##### State Variables
-S: set of communityInfoObj 
+S: set of feedbackObj
 ##### State Invariants
 None
 ##### Access Routine Semantics
-readFeedback(feedbackID):
-- output: out := obj such that (∃obj: S | (obj.feedback_id == communityID) )
-- exception: exc := (communityID ∉ S => feedback_not_found)
+createFeedback(itemID, userID, raterID, rating, description):
+- transition: S = S ∪ {feedbackObj⟨itemID, userID, raterID, rating, description⟩} 
+- output: out := none
+- exception: exc := invalid format of feedback object => ValueError
 
-readFeedbacksItem(itemID):
-- output: S :=  {feedbackInfoObj | (obj.item_id == itemID)}
-- exception: exc := valiadateItem(itemID) == False => item_not_found
+getFeedbacksOfItem(itemID, limit, startingFrom, reversed):
+- output: out := (∀obj: S | (obj.itemID == itemID))[startingFrom..(startingFrom+limit)] if (reversed == false), (∀obj: S | (obj.itemID == itemID))[::-1][startingFrom..(startingFrom+1)] if (reversed == true)
+- exception: exc := (itemID ∉ S => item_not_found)
 
-readFeedbacksUser(userID):
-- output: S :=  {feedbackInfoObj | (obj.user_id == userID)}
-- exception: exc := valiadateUser(userID) == False => user_not_found
+getAveRatingOfItem(itemID):
+- output: out := ((+obj: feedbackObj | obj ∈ fset : obj.rating) / |fset|) where fset = (∀obj: S | (obj.itemID == itemID))
+- exception: exc := (itemID ∉ S => item_not_found)
 
-removeFeedback(feedbackID):
-- transition: (feedbackID ∈ S => S = (𝑆 - readFeedback(feedbackID))
-- exception: exc := (feedbackID ∉ S => feedback_not_found)
+getAveRatingOfUser(userID):
+- output: out := ((+obj: feedbackObj | obj ∈ fset : obj.rating) / |fset|) where fset = (∀obj: S | (obj.userID == userID))
+- exception: exc := (userID ∉ S => user_not_found)
 
-editFeedback(feedbackID, feedbackInfoObj):
-- transition: obj = feedbackInfoObj where (∃obj: S | (obj.feedback_id == feedbackID) )
-- exception: exc := (feedbackID ∉ S => feedback_not_found)
-
-addFeedback(feedbackID, orderID, feedbackContent):
-- output: new_feedbackInfoObj := feedbackInfoObj(feedbackID, feedbackContent, Order.getUserId(orderID), Order.getItemID(orderID), orderID)
-- exception: exc := validateOrder(orderID) == False => order_not_found
 
 #### Assumptions
 None
@@ -612,31 +636,29 @@ Item
 ##### Exported Constants
 None
 ##### Exported Types
-S = Set of itemInfoObj 
+S = set of itemObj 
+
 ##### Exported Access Programs
 | Routine Name |  In  |  Out  | Exceptions |
 | ------- | --- | --------------------------- | -------------------- |
-| search | string | S | item_not_found |
-| rankResults | S |  | empty_set |
+|searchItems | (f -> 𝔹), int, int, 𝔹 | S | item_not_found |
 
 #### Semantics
 ##### State Variables
-S: set of orderInfoObj
+S: set of orderObj
+
 ##### State Invariants
 None
-##### Access Routine Semantics
-search(string):
-- output: out:= {itemInfoObj: S| name and description of the item partially match the search keyword }
-- exception: exc := (S = ∅ => item_not_found)
 
-rankResults(S):
-- transition: {itemInfoObj: S| items are in order}
-- exception: exc := (S = ∅ => empty_set)
+##### Access Routine Semantics
+searchItems(filter, limit, startingFrom, reversed):
+- output: if not reversed\ 
+          then return fset[startingFrom..(startingFrom+limit)\
+          else fset[::-1][startingFrom..(startingFrom+limit)] where the name or description of the item meets the filter
+- exception: exc := (fset = ∅ => item_not_found)
+
 
 #### Assumptions
-- All items from different categories have certain criteria to be compared so that an algorithm can be designed to rank searching results
-
-
 
 
 ## 8. SRS changes
