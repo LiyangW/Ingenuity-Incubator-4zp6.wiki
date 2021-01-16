@@ -34,4 +34,4 @@ The git commit logs for SRS Changes after design(starting from December 31, 2021
 ### Design Revisions
 The git commit logs for design Changes after design-starting from December 31, 2021: https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design-Document/_history
 
-The detail revisions after design: https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design-Document/_compare/46aec37a21e96151dd23ffaff06ba3c4a7366b70...8edfa7e9ea15f77abd9a0e1b9d5895c78a8a3242
+The detail revisions after design: https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design-Document/_compare/b5d61da0aea28b569ae916ec862576c38b63fa84...8edfa7e9ea15f77abd9a0e1b9d5895c78a8a3242
