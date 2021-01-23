@@ -5,7 +5,7 @@
  * Client: Dr. Benson Honig
  * Team Aquafina: Liyang Wang, Shanghong Shen, Kexin Liu, Weijie Liang, Fang Ye
 
-**Meeting Objective:** Prototype 2 Presentation and Functionality Discussion <br>
+**Meeting Objective:** Prototype 2 Walkthrough and Functionality Discussion <br>
 
 ## Discussion
 * Discussion about the subcategory
