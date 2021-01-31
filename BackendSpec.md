@@ -22,7 +22,8 @@
     city: string,
     province: string,
     country: string,
-    postcode: string
+    postcode: string，
+    shoppingCart: [itemId]
 }
 ```
 
@@ -97,7 +98,8 @@
     senderID: string (email),
     receiverID: string (email),
     time: dateTime,
-    creditUnit: int
+    creditUnit: int,
+    transactionToken: string
 }
 ```
 
@@ -149,13 +151,11 @@
 
 ## Transaction & Balance
 
-| Function Name         | Argument                                          | return value           |
-| --------------------- | ------------------------------------------------- | ---------------------- |
-| createTransaction     | `senderID, receiverID, creditUnit, time`          | TransactionObj         |
-| getTransaction        | `id`                                              | TransactionObj         |
-| getTransactionsOfUser | `userID, limit, startingFrom`                     | list of TransactionObj |
-| getBalance            | `userID`                                          | int                    |
-| adminUpdateBalance    | `adminID,userID, creditUnit (deduct if negative)` | None                   |
+| Function Name         | Argument                                                  | return value           |
+| --------------------- | --------------------------------------------------------- | ---------------------- |
+| createTransaction     | `senderID, receiverID, creditUnit, time,transactionToken` | TransactionObj         |
+| getTransaction        | `id`                                                      | TransactionObj         |
+| getTransactionsOfUser | `userID, limit, startingFrom`                             | list of TransactionObj |
 
 ## Authentication
 
