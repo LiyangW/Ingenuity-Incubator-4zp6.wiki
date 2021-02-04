@@ -156,6 +156,7 @@
 | createTransaction     | `senderID, receiverID, creditUnit, time,transactionToken` | TransactionObj         |
 | getTransaction        | `id`                                                      | TransactionObj         |
 | getTransactionsOfUser | `userID, limit, startingFrom`                             | list of TransactionObj |
+| addCreditToUser | `userId, creditUnit` | |  
 
 ## Authentication
 
