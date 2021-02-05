@@ -5,3 +5,4 @@
 * [MeetingMinute04](MeetingMinute04)
 * [MeetingMinute05](MeetingMinute05)
 * [MeetingMinute06](MeetingMinute06)
+* [MeetingMinute07](MeetingMinute07)
