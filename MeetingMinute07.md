@@ -1,6 +1,6 @@
 # COMPSCI 4ZP6: Capstone Project Meeting Minutes 07
 **Project Name:**       Ingenuity Incubator <br>
-**Time:**               Feb 5, 2021 11:00pm-11:30pm  <br>
+**Time:**               Feb 4, 2021 11:00pm-11:30pm  <br>
 **Attendees :**         
  * Client: Dr. Benson Honig
  * Team Aquafina: Liyang Wang, Shanghong Shen, Kexin Liu, Weijie Liang, Fang Ye
