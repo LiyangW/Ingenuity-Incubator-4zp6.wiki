@@ -15,6 +15,9 @@
 * Discussion about the user profile page 
   * Dr. Honig told us we need to add company name as an attribute for personal seller.
 
+* Discussion about search items 
+  * Dr. Honig suggested to add subcategory for the item searching similarly to the current ecommerce website. Thus, the system should provided a list of subcategories for users when they create their items. The user should not have the functionality to create a subcategory. 
+
 * Discussion about the page for creating items
   * Shanghong asked how many digits we need to limit for the unit price of items 
   * Dr. Honig answered there should be no limit for the unit price of items 
