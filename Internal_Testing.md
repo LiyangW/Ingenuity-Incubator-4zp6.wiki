@@ -25,10 +25,15 @@ All the test files are in the repo:[reframery-frontend/src/test](https://github.
 We did not finish stress testing.
 
 ## 3. run the test
+
 /$ git clone https://github.com/MacAquafina/reframery-frontend.git
+
 /# open new terminal
+
 /$ cd reframery-frontend
+
 /$ npm install
+
 /$ npm test
 
 ## 4. testing result
