@@ -165,15 +165,6 @@
 
 | Function Name | Argument                                            | return value   |
 | ------------- | --------------------------------------------------- | -------------- |
-| searchItem    | `searchKeyword, searchOptions, limit, startingFrom, community` | listOf ItemObj |
+| searchItem    | `searchKeyword, category,subCategoryName, limit, startingFrom, community` | listOf ItemObj |
 
-### searchOptions
 
-```
-{
-    category: string,
-    subCategoryName: string,
-    priceLow: int,
-    priceHigh: int
-}
-```
