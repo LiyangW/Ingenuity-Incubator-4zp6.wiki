@@ -40,7 +40,9 @@
     description: string,
     discount: float (default to 1),
     subCategoryID: string,
-    userID: string (email)
+    userID: string (email),
+    rating: int (0 to 5),
+    numberOfFeedbacks: int
 }
 ```
 
@@ -169,9 +171,8 @@
 | Function Name          | Argument                     | return value        |
 | ---------------------- | ---------------------------- | ------------------- |
 | createFeedback         | all of FeedbackObj except id | FeedbackObj         |
-| getAverageRatingOfItem | `itemID`                     | int                 |
 | getAverageRatingOfUser | `userID`                     | int                 |
-| getFeedbacksOfItem     | `itemID`                     | list of FeedbackObj |
+| getFeedback            | `feedbackID`                 | FeedbackObj         |
 | getFeedbacksOfUser     | `userID`                     | list of FeedbackObj |
 | getFeedbacksOfRater    | `raterID`                    | list of FeedbackObj |
 
