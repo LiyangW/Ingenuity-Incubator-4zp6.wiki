@@ -134,7 +134,7 @@
 | getItemsOfCategory    | `category, limit, startingFrom, reversed(boolean)`      | listOf ItemObj |
 | getItemsOfUser        | `userID, limit, startingFrom, reversed(boolean)`        | listOf ItemObj |
 | getItemsOfSubCategory | `subCategoryID, limit, startingFrom, reversed(boolean)` | listOf ItemObj |
-| getNewestItems        | `limit`                                                 | listOf ItemObj |
+| getNewestItems        | `limit, community (optional), category (optional)`      | listOf ItemObj |
 
 ## Transaction & Balance
 
