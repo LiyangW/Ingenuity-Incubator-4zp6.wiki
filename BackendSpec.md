@@ -41,20 +41,11 @@
     discount: float (default to 1),
     subCategoryID: string,
     userID: string (email),
-    rating: int (0 to 5),
+    averageRating: int (0 to 5),
     numberOfFeedbacks: int
 }
 ```
 
-`SubCategory`
-
-```
-{
-    id: string,
-    name: string,
-    userID: string (email)
-}
-```
 
 `Feedback`
 
@@ -118,14 +109,6 @@
 | updateUser          | `email`, any of the properties of UserObj that is intended to be updated | UserObj           |
 | updateUserImage     | `email, userImageBinary`                                                 | None              |
 | deleteUser          | `email`                                                                  | None              |
-
-## SubCategory
-
-| Function Name     | Argument        | return value          |
-| ----------------- | --------------- | --------------------- |
-| createSubCategory | `name,userID`   | SubCategoryObj        |
-| getSubCategories  | `userID`        | listOf SubCategoryObj |
-| deleteSubCategory | `subCategoryID` | None                  |
 
 ## Order
 
