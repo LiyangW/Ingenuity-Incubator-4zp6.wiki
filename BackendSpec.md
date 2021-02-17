@@ -165,7 +165,7 @@
 
 | Function Name | Argument                                            | return value   |
 | ------------- | --------------------------------------------------- | -------------- |
-| searchItem    | `searchKeyword, searchOptions, limit, startingFrom` | listOf ItemObj |
+| searchItem    | `searchKeyword, searchOptions, limit, startingFrom, community` | listOf ItemObj |
 
 ### searchOptions
 
