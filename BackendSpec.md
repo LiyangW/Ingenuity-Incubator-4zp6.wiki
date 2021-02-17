@@ -147,7 +147,7 @@
 
 | Function Name | Argument          | return value       |
 | ------------- | ----------------- | ------------------ |
-| signIn        | `email, password` | jwt token, userObj |
+| signIn        | `email, password` | jwt token, userObj (except password) |
 
 ## Feedback
 
