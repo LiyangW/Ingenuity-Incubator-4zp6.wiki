@@ -28,12 +28,11 @@ Fang Ye - 400273067<br>
 - 6 [Traceability Matrix](#6-traceability-matrix)
 - 7 [Module Interface Specification](#7-module-interface-specification)
   - 7.1 [MIS for User Module](#71-mis-for-user-module)
-  - 7.2 [MIS for Category Module](#72-mis-for-category-module)
-  - 7.3 [MIS for Order Module](#73-mis-for-order-module)
-  - 7.4 [MIS for Item Module](#74-mis-for-item-module)
-  - 7.5 [MIS for Transaction Module](#75-mis-for-transaction-module)
-  - 7.6 [MIS for Feedback Module](#76-mis-for-feedback-module)  
-  - 7.7 [MIS for Search Module](#77-mis-for-search-module)
+  - 7.2 [MIS for Order Module](#73-mis-for-order-module)
+  - 7.3 [MIS for Item Module](#74-mis-for-item-module)
+  - 7.4 [MIS for Transaction Module](#75-mis-for-transaction-module)
+  - 7.5 [MIS for Feedback Module](#76-mis-for-feedback-module)  
+  - 7.6 [MIS for Search Module](#77-mis-for-search-module)
 - 8 [SRS changes](#8-srs-changes)
 - 9 [Dependency Diagram](#9-dependency-diagram)
 - 10 [Significant Design](#10-significant-design)
@@ -167,12 +166,11 @@ Table 4. A list of modules and their secrets
 | Module | ID  | Secret | Interface | Anticipated Change |
 | ------ | --- | ------ | -------   | ------------------ |
 | User                 | M1  | User info attribute implementation & Database Interaction                                  | searchAdminUsers(), searchUnvalidatedUsers(), getUser(email), createUser(email, username, password, communityName, phoneNumber, admin, manager, firstName, lastName, birthday, address, city, province, country, postcode), updateUser(email, username, password, communityName, phoneNumber, admin, manager, firstName, lastName, birthday, address, city, province, country, postcode), validateUser(email), uploadUserImage(email, imageURL), signin(email, password), deleteUser(email) | AC1, AC5, AC9, AC10, AC13, AC14, AC16|
-| SubCategory          | M2  | Category info attribute implementation & Database Interaction                               | createSubCategory(name, userID), getSubCategories(userID), deleteSubCategory(subCategory id)                                                   | AC2, AC5 |
-| Order                | M3  | Orders Info attribute implementation & Database Interaction                                 | createOrder(buyerID, sellerID, itemID, quantity, totalItemPrice, status), updateOrder(Order id, quantity, totalItemPrice, status, address, city, province, country, postcode, taxPrice, shipingTrackingNumber), getOrder(Order id), getOrdersOfBuyer(user id, limit,startingFrom, reversed), getOrdersOfSeller(user id, limit,startingFrom, reversed)    | AC3, AC5, AC11 |
-| Item                 | M4  | Items Info attribute implementation & Database Interaction                                   | createItem(category, name, price, userId, image, stock, description, discount, subCategoryID), updateItem(id, category, name , price, image,  stock, description, discount, subCategoryID), updateItemImage(id, id, imageURL), deleteItem(id), getItem(id), getNewestItems(limit,startingFrom), getItemsOfCategory(category, limit,startingFrom, reversed), getItemsOfUser(user id, limit,startingFrom, reversed), getItemsOfSubCategory(Subcategory ID, limit, starting from, reversed)                                                                                          | AC4, AC5 |
-| Transaction          | M5  | Transactions Info attribute implementation & Database Interaction                            | createTransaction(senderID, receiverID, creditUnit), getTransacton(id), getTransactonOfUser(user id, limit,startingFrom, reversed), getBalance(user id), deductBalanceToUser(adminID, userID, amount), addBalanceToUser(adminID,userID, amount)    | AC5, AC7, AC8, AC13 |
-| Feedback             | M6  | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction  | createFeedback（itemID, userID, rating, description), getFeedbacksOfItem(itemID, limit, startingFrom, reversed), getAveRatingOfItem(itemID), getAveRatingOfUser(userID)| AC5, AC12|
-| Search               | M7  | Search algorithm and data structure & Database Interaction & Item Module Interaction        | searchItem(filter,  limit(int),startingFrom(int), reversed)  | AC15 |
+| Order                | M2  | Orders Info attribute implementation & Database Interaction                                 | createOrder(buyerID, sellerID, itemID, quantity, totalItemPrice, status), updateOrder(Order id, quantity, totalItemPrice, status, address, city, province, country, postcode, taxPrice, shipingTrackingNumber), getOrder(Order id), getOrdersOfBuyer(user id, limit,startingFrom, reversed), getOrdersOfSeller(user id, limit,startingFrom, reversed)    | AC3, AC5, AC11 |
+| Item                 | M3  | Items Info attribute implementation & Database Interaction                                   | createItem(category, name, price, userId, image, stock, description, discount, subCategoryID), updateItem(id, category, name , price, image,  stock, description, discount, subCategoryID), updateItemImage(id, id, imageURL), deleteItem(id), getItem(id), getNewestItems(limit,startingFrom), getItemsOfCategory(category, limit,startingFrom, reversed), getItemsOfUser(user id, limit,startingFrom, reversed), getItemsOfSubCategory(Subcategory ID, limit, starting from, reversed)                                                                                          | AC4, AC5 |
+| Transaction          | M4  | Transactions Info attribute implementation & Database Interaction                            | createTransaction(senderID, receiverID, creditUnit), getTransacton(id), getTransactonOfUser(user id, limit,startingFrom, reversed), getBalance(user id), deductBalanceToUser(adminID, userID, amount), addBalanceToUser(adminID,userID, amount)    | AC5, AC7, AC8, AC13 |
+| Feedback             | M5  | Feedbackend Info Attribute Implementation & Order Module Interaction & Database Interaction  | createFeedback（itemID, userID, rating, description), getFeedbacksOfItem(itemID, limit, startingFrom, reversed), getAveRatingOfItem(itemID), getAveRatingOfUser(userID)| AC5, AC12|
+| Search               | M6  | Search algorithm and data structure & Database Interaction & Item Module Interaction        | searchItem(filter,  limit(int),startingFrom(int), reversed)  | AC15 |
 
 ## 6. Traceability Matrix
 
@@ -209,23 +207,22 @@ Table 6. Trace Between Functional Requirements and Modules
 | FR3 | M1 |
 | FR4 | M1  | 
 | FR5 |  M1 | 
-| FR6 |  M2  |
-| FR7 |  M2 | 
-| FR8 |M2 | 
-| FR9 |  M4 | 
-| FR10 |   M4| 
-| FR11 |  M4 | 
-| FR12 |  M4 | 
-| FR13 |  M7 |
-| FR14 |  M5, M3|
-| FR15 |   M5  | 
-| FR16 |  M3 | 
-| FR17 |   M3 |
-| FR18 |  M6 | 
-| FR19 |  M6  | 
-| FR20 |   M5 |
-| FR21 |   M1, M5  |
-| FR22 |  M1 | 
+| FR6 |M3 | 
+| FR7 |  M3 | 
+| FR8 |   M3| 
+| FR9 |  M3 | 
+| FR10 |  M3 | 
+| FR11 |  M6 |
+| FR12 |  M4, M2|
+| FR13 |   M4  | 
+| FR14 |  M2 | 
+| FR15 |   M2 |
+| FR16 |  M6 | 
+| FR17 |  M5  | 
+| FR18 |   M4 |
+| FR19 |   M1, M4  |
+| FR20 |   M1  |
+| FR21 |  M1 | 
 
 
 Table 7. Trace Between Anticipated Changes and Modules	/ UI Components？
@@ -233,20 +230,20 @@ Table 7. Trace Between Anticipated Changes and Modules	/ UI Components？
 | Anticipated Changes | Modules /UI Components  |	
 | ---- | ------- | 	
 |   AC1   |  M1      |	
-|   AC2  |    M2     |
-|   AC3   |    M3     |
-|   AC4   |     M4    |
-|   AC5   |     M1-M5    |
-|   AC6   |    M1-M5   |
-|   AC7   |      M5   |
-|   AC8   |     M5    |
+|   AC2  |         |
+|   AC3   |    M2     |
+|   AC4   |     M3    |
+|   AC5   |     M1-M4    |
+|   AC6   |    M1-M4   |
+|   AC7   |      M4   |
+|   AC8   |     M4    |
 |   AC9   |    M1     |
 |   AC10   |     M1    |
-|   AC11   |     M3    |
-|   AC12   |     M6    |
-|   AC13   |     M1, M5    |
+|   AC11   |     M2    |
+|   AC12   |     M5    |
+|   AC13   |     M1, M4    |
 |   AC14   |     M1  |
-|   AC15   |     M7   |
+|   AC15   |     M6   |
 |   AC16   |     M1    |
 |   AC17   |     CP13   |
 |   AC18   |     CP5    |
@@ -339,51 +336,9 @@ deleteUser(email)：
 #### Assumptions
 None
 
-### 7.2 MIS for SubCategory Module
-#### Module
-SubCategory
-#### Uses
-None
-#### Syntax
-##### Exported Constants
-None
-##### Exported Types
-subcategoryObj = tuple of (id: string, name: string, email: string)\
-S = set of subcategoryObj
-
-##### Exported Access Programs
-| Routine Name |  In  |  Out  | Exceptions |
-| ------- | --- | --------------------------- | -------------------- |
-|createSubCategory|string, string|subcategoryObj|ValueError|
-|getSubCategories|string|S|user_not_found|
-|deleteSubCategory|string | |category_not_found|
-
-#### Semantics
-##### State Variables
-S: set of subcategoryObj
-##### State Invariants
-None
-##### Access Routine Semantics
-createSubCategory(name, email):
-- transition: S = S ∪ {subcategoryObj⟨name, email⟩} 
-- output: out := subcategoryObj
-- exception: exc := invalid format of subcategory object => ValueError
-
-getSubCategories(email):
-- output: out := (∀obj: S | (obj.email == email)
-- exception: exc := (email ∉ S => user_not_found)
-
-deleteSubCategory(subCategoryID)：
-- transition: S = S - {subcategoryObj⟨subCategory_id⟩} 
-- output: out := none
-- exception: exc := (subCategoryID ∉ S => category_not_found)
 
 
-#### Assumptions
-None
-
-
-### 7.3 MIS for Order Module
+### 7.2 MIS for Order Module
 #### Module
 Order
 #### Uses
@@ -439,7 +394,7 @@ getOrdersOfSeller(userID, limit, startingFrom, reversed):
 None
 
 
-### 7.4 MIS for Item Module
+### 7.3 MIS for Item Module
 #### Module
 Item
 
@@ -518,7 +473,7 @@ getItemsOfSubCategory(subcategoryID, limit, startingFrom, reversed):
 None
 
 
-### 7.5 MIS for Transaction Module
+### 7.4 MIS for Transaction Module
 #### Module
 Transaction
 #### Uses
@@ -576,7 +531,7 @@ addBalanceToUser(adminID, userID, amount):
 Assume that the amount of user's balance cannot be negative number.
 
 
-### 7.6 MIS for Feedback module
+### 7.5 MIS for Feedback module
 #### Module
 Feedback
 #### Uses
@@ -624,7 +579,7 @@ getAveRatingOfUser(userID):
 None
 
 
-### 7.7 MIS for Search Module
+### 7.6 MIS for Search Module
 #### Module
 Search
 #### Uses
