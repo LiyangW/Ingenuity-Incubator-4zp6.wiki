@@ -104,6 +104,8 @@
 | ------------------- | ------------------------------------------------------------------------ | ----------------- |
 | getAdminUsers       | None                                                                     | listOf UserObject |
 | getUnvalidatedUsers | None                                                                     | listOf UserObject |
+| getNumOfValidatedUsers (except admins)| None|int|
+| getNumOfUnvalidatedUsers (except admins)| None|int|
 | getUser             | `email`                                                                  | UserObj           |
 | createUser          | all of UserObj's properties                                              | UserObj           |
 | updateUser          | `email`, any of the properties of UserObj that is intended to be updated | UserObj           |
