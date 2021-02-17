@@ -23,7 +23,8 @@
     province: string,
     country: string,
     postcode: string，
-    shoppingCart: [itemId]
+    shoppingCart: [itemId],
+    items: [itemId]
 }
 ```
 
@@ -102,10 +103,10 @@
 
 | Function Name       | Argument                                                                 | return value      |
 | ------------------- | ------------------------------------------------------------------------ | ----------------- |
-| getAdminUsers       | None                                                                     | listOf UserObject |
-| getUnvalidatedUsers | None                                                                     | listOf UserObject |
-| getNumOfValidatedUsers (except admins)| None|int|
-| getNumOfUnvalidatedUsers (except admins)| None|int|
+| getAdminUsers       | community (optional)                                                                     | listOf UserObject |
+| getUnvalidatedUsers | community (optional                                                                   | listOf UserObject |
+| getNumOfValidatedUsers (except admins)| community (optional)|int|
+| getNumOfUnvalidatedUsers (except admins)| community (optional)|int|
 | getUser             | `email`                                                                  | UserObj           |
 | createUser          | all of UserObj's properties                                              | UserObj           |
 | updateUser          | `email`, any of the properties of UserObj that is intended to be updated | UserObj           |
@@ -131,9 +132,8 @@
 | updateItemImage       | `id, imageBinary`                                       | None           |
 | getItem               | `id`                                                    | ItemObj        |
 | deleteItem            | `id`                                                    | None           |
-| getItemsOfCategory    | `category, limit, startingFrom, reversed(boolean)`      | listOf ItemObj |
-| getItemsOfUser        | `userID, limit, startingFrom, reversed(boolean)`        | listOf ItemObj |
-| getItemsOfSubCategory | `subCategoryName, limit, startingFrom, reversed(boolean)` | listOf ItemObj |
+| getItemsOfCategory    | `category, limit, startingFrom, reversed(boolean), Community`      | listOf ItemObj |
+| getItemsOfSubCategory | `subCategoryName, limit, startingFrom, reversed(boolean), Community` | listOf ItemObj |
 | getNewestItems        | `limit, community (optional), category (optional)`      | listOf ItemObj |
 
 ## Transaction & Balance
