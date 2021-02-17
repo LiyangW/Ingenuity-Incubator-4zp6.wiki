@@ -39,7 +39,7 @@
     stock: int,
     description: string,
     discount: float (default to 1),
-    subCategoryID: string,
+    subCategoryName: string,
     userID: string (email),
     averageRating: int (0 to 5),
     numberOfFeedbacks: int
@@ -133,7 +133,7 @@
 | deleteItem            | `id`                                                    | None           |
 | getItemsOfCategory    | `category, limit, startingFrom, reversed(boolean)`      | listOf ItemObj |
 | getItemsOfUser        | `userID, limit, startingFrom, reversed(boolean)`        | listOf ItemObj |
-| getItemsOfSubCategory | `subCategoryID, limit, startingFrom, reversed(boolean)` | listOf ItemObj |
+| getItemsOfSubCategory | `subCategoryName, limit, startingFrom, reversed(boolean)` | listOf ItemObj |
 | getNewestItems        | `limit, community (optional), category (optional)`      | listOf ItemObj |
 
 ## Transaction & Balance
@@ -172,7 +172,7 @@
 ```
 {
     category: string,
-    subCategory: string,
+    subCategoryName: string,
     priceLow: int,
     priceHigh: int
 }
