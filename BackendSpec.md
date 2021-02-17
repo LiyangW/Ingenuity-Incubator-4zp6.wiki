@@ -47,7 +47,6 @@
 }
 ```
 
-
 `Feedback`
 
 ```
@@ -101,17 +100,17 @@
 
 ## Users
 
-| Function Name       | Argument                                                                 | return value      |
-| ------------------- | ------------------------------------------------------------------------ | ----------------- |
-| getAdminUsers       | community (optional)                                                                     | listOf UserObject |
-| getUnvalidatedUsers | community (optional                                                                   | listOf UserObject |
-| getNumOfValidatedUsers (except admins)| community (optional)|int|
-| getNumOfUnvalidatedUsers (except admins)| community (optional)|int|
-| getUser             | `email`                                                                  | UserObj           |
-| createUser          | all of UserObj's properties                                              | UserObj           |
-| updateUser          | `email`, any of the properties of UserObj that is intended to be updated | UserObj           |
-| updateUserImage     | `email, userImageBinary`                                                 | None              |
-| deleteUser          | `email`                                                                  | None              |
+| Function Name                            | Argument                                                                 | return value      |
+| ---------------------------------------- | ------------------------------------------------------------------------ | ----------------- |
+| getAdminUsers                            | community (optional)                                                     | listOf UserObject |
+| getUnvalidatedUsers                      | community (optional                                                      | listOf UserObject |
+| getNumOfValidatedUsers (except admins)   | community (optional)                                                     | int               |
+| getNumOfUnvalidatedUsers (except admins) | community (optional)                                                     | int               |
+| getUser                                  | `email`                                                                  | UserObj           |
+| createUser                               | all of UserObj's properties                                              | UserObj           |
+| updateUser                               | `email`, any of the properties of UserObj that is intended to be updated | UserObj           |
+| updateUserImage                          | `email, userImageBinary`                                                 | None              |
+| deleteUser                               | `email`                                                                  | None              |
 
 ## Order
 
@@ -125,16 +124,16 @@
 
 ## Item
 
-| Function Name         | Argument                                                | return value   |
-| --------------------- | ------------------------------------------------------- | -------------- |
-| createItem            | all Of ItemObj except id and imageURL                   | ItemObj        |
-| updateItem            | any of ItemObj except id and imageURL                   | ItemObj        |
-| updateItemImage       | `id, imageBinary`                                       | None           |
-| getItem               | `id`                                                    | ItemObj        |
-| deleteItem            | `id`                                                    | None           |
-| getItemsOfCategory    | `category, limit, startingFrom, reversed(boolean), Community`      | listOf ItemObj |
+| Function Name         | Argument                                                             | return value   |
+| --------------------- | -------------------------------------------------------------------- | -------------- |
+| createItem            | all Of ItemObj except id and imageURL                                | ItemObj        |
+| updateItem            | any of ItemObj except id and imageURL                                | ItemObj        |
+| updateItemImage       | `id, imageBinary`                                                    | None           |
+| getItem               | `id`                                                                 | ItemObj        |
+| deleteItem            | `id`                                                                 | None           |
+| getItemsOfCategory    | `category, limit, startingFrom, reversed(boolean), Community`        | listOf ItemObj |
 | getItemsOfSubCategory | `subCategoryName, limit, startingFrom, reversed(boolean), Community` | listOf ItemObj |
-| getNewestItems        | `limit, community (optional), category (optional)`      | listOf ItemObj |
+| getNewestItems        | `limit, community (optional), category (optional)`                   | listOf ItemObj |
 
 ## Transaction & Balance
 
@@ -143,12 +142,12 @@
 | createTransaction     | `senderID, receiverID, creditUnit, time,transactionToken` | TransactionObj         |
 | getTransaction        | `id`                                                      | TransactionObj         |
 | getTransactionsOfUser | `userID, limit, startingFrom`                             | list of TransactionObj |
-| addCreditToUser | `userId, creditUnit` | |  
+| addCreditToUser       | `userId, creditUnit`                                      |                        |
 
 ## Authentication
 
-| Function Name | Argument          | return value       |
-| ------------- | ----------------- | ------------------ |
+| Function Name | Argument          | return value                         |
+| ------------- | ----------------- | ------------------------------------ |
 | signIn        | `email, password` | jwt token, userObj (except password) |
 
 ## Feedback
@@ -163,8 +162,6 @@
 
 ## Seach
 
-| Function Name | Argument                                            | return value   |
-| ------------- | --------------------------------------------------- | -------------- |
+| Function Name | Argument                                                                  | return value   |
+| ------------- | ------------------------------------------------------------------------- | -------------- |
 | searchItem    | `searchKeyword, category,subCategoryName, limit, startingFrom, community` | listOf ItemObj |
-
-
