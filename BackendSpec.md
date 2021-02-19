@@ -43,7 +43,7 @@
     subCategoryName: string,
     userID: string (email),
     averageRating: int (0 to 5),
-    numberOfFeedbacks: int
+    feedbacks: [feedbackId]
 }
 ```
 
