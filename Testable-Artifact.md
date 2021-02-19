@@ -1,12 +1,12 @@
 # Testable Artifact
 
 ## 0 Introduction
- *The web application is an online marketplace using community currency(blockchain tokens) designed for our client [reframery team](https://www.reframery.org/). 
- *There are three classes of users: buyers and sellers, administrators, managers.
- *Buyers and sellers can create a new account in the website. After the administrators validate the new account, 
+ * The web application is an online marketplace using community currency(blockchain tokens) designed for our client [reframery team](https://www.reframery.org/). 
+ * There are three classes of users: buyers and sellers, administrators, managers.
+ * Buyers and sellers can create a new account in the website. After the administrators validate the new account, 
  they will get the inital 25 dollars in their account and they buy items and add items for selling.
- *Managers can validate/invalidate a user, update user balance, promote an administrator to a manager, create an new administrator, update their personal information
- *Administrator has less permission than managers, they can only validate a user and update their personal information
+ * Managers can validate/invalidate a user, update user balance, promote an administrator to a manager, create an new administrator, update their personal information
+ * Administrator has less permission than managers, they can only validate a user and update their personal information
 
 ## 1 Testing Environment------------------------Liyang
 
@@ -15,14 +15,17 @@
 ### 2.1 Sign in as a manager
 
 email: superAdmin01@gmail.com
+
 password: 1234
 
 ### 2.2 Sign in as an administrator
 email: admin01@gmail.com 
+
 password: 1234
 
 ### 2.3 Sign in as a client user(seller and buyer)
 email: user02@gmail.com
+
 password: 1234
 
 
