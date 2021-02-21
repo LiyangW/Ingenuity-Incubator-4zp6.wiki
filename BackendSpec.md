@@ -100,17 +100,17 @@
 
 ## Users
 
-| Function Name                            | Argument                                                                 | return value      |
-| ---------------------------------------- | ------------------------------------------------------------------------ | ----------------- |
-| getAdminUsers                            | community (optional)                                                     | listOf UserObject |
-| getUnvalidatedUsers                      | community (optional                                                      | listOf UserObject |
-| getNumOfValidatedUsers (except admins)   | community (optional)                                                     | int               |
-| getNumOfUnvalidatedUsers (except admins) | community (optional)                                                     | int               |
-| getUser                                  | `email`                                                                  | UserObj           |
-| createUser                               | all of UserObj's properties                                              | UserObj           |
-| updateUser                               | `email`, any of the properties of UserObj that is intended to be updated | UserObj           |
-| updateUserImage                          | `email, userImageBinary`                                                 | None              |
-| deleteUser                               | `email`                                                                  | None              |
+| Function Name                            | Argument                                  | return value      |
+| ---------------------------------------- | ----------------------------------------- | ----------------- |
+| getAdminUsers                            | communityName (optional)                  | listOf UserObject |
+| getUnvalidatedUsers                      | communityName (optional                   | listOf UserObject |
+| getNumOfValidatedUsers (except admins)   | communityName (optional)                  | int               |
+| getNumOfUnvalidatedUsers (except admins) | communityName (optional)                  | int               |
+| getUser                                  | `email`                                   | UserObj           |
+| createUser                               | all of UserObj's properties               | UserObj           |
+| updateUser                               | `email`, any of the properties of UserObj | UserObj           |
+| updateUserImage                          | `email, userImageBinary`                  | None              |
+| deleteUser                               | `email`                                   | None              |
 
 ## Order
 
