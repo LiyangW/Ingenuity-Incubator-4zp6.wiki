@@ -43,7 +43,7 @@
     description: string,
     discount: float (default to 1),
     subCategoryName: string,
-    userID: string (email),
+    userEmail: string (email),
     averageRating: int (0 to 5),
     numberOfFeedbacks: int
 }
@@ -55,7 +55,7 @@
 {
     id: id,
     itemID: string,
-    userID: string (email),
+    userEmail: string (email),
     raterID,
     rating: int (0 to 5),
     createdTime: dateTime,
@@ -149,8 +149,8 @@
 | --------------------- | --------------------------------------------------------- | ---------------------- |
 | createTransaction     | `senderID, receiverID, creditUnit, time,transactionToken` | TransactionObj         |
 | getTransaction        | `id`                                                      | TransactionObj         |
-| getTransactionsOfUser | `userID, limit, page`                             | list of TransactionObj |
-| addCreditToUser       | `userId, creditUnit`                                      |                        |
+| getTransactionsOfUser | `userEmail, limit, page`                             | list of TransactionObj |
+| addCreditToUser       | `userEmail, creditUnit`                                      |                        |
 
 
 ## Feedback
@@ -158,7 +158,7 @@
 | Function Name          | Argument                     | return value        |
 | ---------------------- | ---------------------------- | ------------------- |
 | createFeedback         | all of FeedbackObj except id | FeedbackObj         |
-| getAverageRatingOfUser | `userID`                     | int                 |
+| getAverageRatingOfUser | `userEmail`                     | int                 |
 | getFeedback            | `feedbackID`                 | FeedbackObj         |
-| getFeedbacksOfUser     | `userID`                     | list of FeedbackObj |
+| getFeedbacksOfUser     | `userEmail`                     | list of FeedbackObj |
 | getFeedbacksOfRater    | `raterID`                    | list of FeedbackObj |
