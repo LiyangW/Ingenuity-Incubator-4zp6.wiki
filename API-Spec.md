@@ -47,7 +47,7 @@
     averageRating: int (0 to 5),
     numberOfFeedbacks: int,
     communityName: string,
-createdTime: dateTime
+    createdTime: dateTime
 }
 ```
 
