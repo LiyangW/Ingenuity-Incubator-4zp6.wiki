@@ -1,4 +1,3 @@
-# Testable Artifact
 
 # Issue Report
 You can open issues in the [Frontend Repo](https://github.com/MacAquafina/reframery-frontend).
