@@ -112,6 +112,7 @@
 | updateUserImage                          | `email, userImageBinary`                  | None              |
 | deleteUser                               | `email`                                   | None              |
 | validateUser| `email`|UserObject|
+| promoteToAdmin| `email`| UserObject|
 
 ## Order
 
