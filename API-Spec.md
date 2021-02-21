@@ -113,6 +113,7 @@
 | deleteUser                               | `email`                                   | None              |
 | validateUser| `email`|UserObject|
 | promoteToAdmin| `email`| UserObject|
+| signIn | `email, password` | UserObject|
 
 ## Order
 
@@ -121,8 +122,8 @@
 | createOrder       | all Of Properties of OrderObj except `id`                    | OrderObj        |
 | updateOrder       | `id`, any of the intended properties of OrderObj             | OrderObj        |
 | getOrder          | `id`                                                         | OrderObj        |
-| getOrdersOfBuyer  | `buyerID, limit(int), startingFrom(int), reversed(boolean)`  | listOf OrderObj |
-| getOrdersOfSeller | `sellerID, limit(int), startingFrom(int), reversed(boolean)` | listOf OrderObj |
+| getOrdersOfBuyer  | `buyerID, limit(int), page(int), reversed(boolean)`  | listOf OrderObj |
+| getOrdersOfSeller | `sellerID, limit(int), page(int), reversed(boolean)` | listOf OrderObj |
 
 ## Item
 
@@ -133,9 +134,11 @@
 | updateItemImage       | `id, imageBinary`                                                    | None           |
 | getItem               | `id`                                                                 | ItemObj        |
 | deleteItem            | `id`                                                                 | None           |
-| getItemsOfCategory    | `category, limit, startingFrom, reversed(boolean), Community`        | listOf ItemObj |
-| getItemsOfSubCategory | `subCategoryName, limit, startingFrom, reversed(boolean), Community` | listOf ItemObj |
-| getNewestItems        | `limit, community (optional), category (optional)`                   | listOf ItemObj |
+| itemsOfCategory    | `category, limit, page, reversed(boolean), Community`        | listOf ItemObj |
+| itemsOfSubCategory | `subCategoryName, limit, page, reversed(boolean), Community` | listOf ItemObj |
+| newestItems        | `limit, community (optional), category (optional)`                   | listOf ItemObj |
+| itemsOfUser | `limit, page, userEmail, reversed(boolean)` | listOf ItemObj|
+| searchItem    | `searchKeyword, category,subCategoryName, limit, page, community` | listOf ItemObj |
 
 ## Transaction & Balance
 
@@ -143,14 +146,9 @@
 | --------------------- | --------------------------------------------------------- | ---------------------- |
 | createTransaction     | `senderID, receiverID, creditUnit, time,transactionToken` | TransactionObj         |
 | getTransaction        | `id`                                                      | TransactionObj         |
-| getTransactionsOfUser | `userID, limit, startingFrom`                             | list of TransactionObj |
+| getTransactionsOfUser | `userID, limit, page`                             | list of TransactionObj |
 | addCreditToUser       | `userId, creditUnit`                                      |                        |
 
-## Authentication
-
-| Function Name | Argument          | return value                         |
-| ------------- | ----------------- | ------------------------------------ |
-| signIn        | `email, password` | jwt token, userObj (except password) |
 
 ## Feedback
 
@@ -161,9 +159,3 @@
 | getFeedback            | `feedbackID`                 | FeedbackObj         |
 | getFeedbacksOfUser     | `userID`                     | list of FeedbackObj |
 | getFeedbacksOfRater    | `raterID`                    | list of FeedbackObj |
-
-## Seach
-
-| Function Name | Argument                                                                  | return value   |
-| ------------- | ------------------------------------------------------------------------- | -------------- |
-| searchItem    | `searchKeyword, category,subCategoryName, limit, startingFrom, community` | listOf ItemObj |
