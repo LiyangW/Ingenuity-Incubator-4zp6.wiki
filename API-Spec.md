@@ -104,8 +104,8 @@
 | ---------------------------------------- | ----------------------------------------- | ----------------- |
 | searchAdminUsers                            | communityName (optional)                      | listOf UserObject |
 | searchUnvalidatedUsers                      | communityName (optional                       | listOf UserObject |
-| getNumOfValidatedUsers (except admins)   | communityName (optional)                      | int               |
-| getNumOfUnvalidatedUsers (except admins) | communityName (optional)                      | int               |
+| NumOfValidatedUsers (except admins)   | communityName (optional)                      | int               |
+| NumOfUnvalidatedUsers (except admins) | communityName (optional)                      | int               |
 | getUser                                  | `email`                                   | UserObj           |
 | createUser                               | all of UserObj's properties               | UserObj           |
 | updateUser                               | `email`, any of the properties of UserObj | UserObj           |
