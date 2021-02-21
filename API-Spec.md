@@ -45,7 +45,8 @@
     subCategoryName: string,
     userEmail: string (email),
     averageRating: int (0 to 5),
-    numberOfFeedbacks: int
+    numberOfFeedbacks: int,
+    communityName: string
 }
 ```
 
@@ -139,7 +140,7 @@
 | deleteItem            | `id`                                                                 | None           |
 | itemsOfCategory    | `category, limit, page, reversed(boolean), Community`        | listOf ItemObj |
 | itemsOfSubCategory | `subCategoryName, limit, page, reversed(boolean), Community` | listOf ItemObj |
-| newestItems        | `limit, community (optional), category (optional)`                   | listOf ItemObj |
+| newestItems        | `limit, communityName (optional), category (optional)`                   | listOf ItemObj |
 | itemsOfUser | `limit, page, userEmail, reversed(boolean)` | listOf ItemObj|
 | searchItem    | `searchKeyword, category,subCategoryName, limit, page, community` | listOf ItemObj |
 
