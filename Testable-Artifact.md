@@ -1,32 +1,37 @@
 # Testable Artifact
 
-## 0 Introduction
+# Issue Report
+You can open issues in the [Frontend Repo](https://github.com/MacAquafina/reframery-frontend).
+
+
+# Install and Run(Testing Environment------------------------Liyang)
+
+# Basic Usage
+## 1 Introduction
  * The web application is an online marketplace using community currency(blockchain tokens) designed for our client [reframery team](https://www.reframery.org/). 
  * There are three classes of users: buyers and sellers, administrators, managers.
  * Buyers and sellers can create a new account in the website. After the administrators validate the new account, 
- they will get the inital 25 dollars in their account and they buy items and add items for selling.
+ they will get the initial 25 dollars in their account and they buy items and add items for selling.
  * Managers can validate/invalidate a user, update user balance, promote an administrator to a manager, create an new administrator, update their personal information
  * Administrator has less permission than managers, they can only validate a user and update their personal information
-
-## 1 Testing Environment------------------------Liyang
 
 ## 2 Signin Sample Account
 
 ### 2.1 Sign in as a manager
 
-email: superAdmin01@gmail.com
+email: manager01@gmail.com
 
-password: 1234
+password: AAaa11
 
 ### 2.2 Sign in as an administrator
-email: admin01@gmail.com 
+email: admin02@gmail.com 
 
-password: 1234
+password: AAaa11
 
 ### 2.3 Sign in as a client user(seller and buyer)
-email: user02@gmail.com
+email: tester@gmail.com
 
-password: 1234
+password: AAaa11
 
 
 ## 3 Home page, register, signin
@@ -52,7 +57,7 @@ You can use the previous sample account to sign in
 You can view how many user in the system. 
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/ManagerUserPage.PNG)
 
-### 4.2 Awaiting valitation page
+### 4.2 Awaiting validation page
 You can view a list of unvalidated users, you can click the Validate button to validate the user
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/ManagerUser-ValidateUsersPage.PNG)
 
@@ -64,11 +69,11 @@ where the manager can update the user balance and invalidate the user.
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/ManagerUser-UpdateUserBalancePage.PNG)
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/ManagerUser-UpdateUserBalance-InvalidateUser.PNG)
 
-### 4.4 Adminstrator Management page
+### 4.4 Administrator Management page
 You can click the Promote As Manger button to promote a administrator to manager or click the link(create a new administrator) to create a new administrator.
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/ManagerUser-ManagerAdmins.PNG)
 
-### 4.5 Adminstrator Management page
+### 4.5 Administrator Management page
 You can update the manager personal information(the functionality of username and password will not be permitted in the testing)
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/ManagerUser-AccountSetting.PNG)
 
@@ -91,7 +96,7 @@ You can update the personal information(the functionality of username and passwo
 ### 6.4 History   ------------Shanghong
 
 
-### 6.5 My ITEMS   ------------Kexin
+### 6.5 My Item   ------------Kexin
 
 ### 6.6 My Cart   ------------Shanghong
 
