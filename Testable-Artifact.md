@@ -47,7 +47,7 @@ You can create a new account in the register page
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/Registerpage.PNG)
 
 ### 3.4 Singin Page
-You can use the previous sample account to sign in  
+You can use the previous sample account to sign in or use your own account created in the register page
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/Signinpage.PNG)
 
 
