@@ -17,6 +17,7 @@
     userImage: string(url to s3 storage),
     validateStatus: boolean,
     validateTime: DateTime,
+    banned: boolean,
     manager: boolean,
     address: string,
     city: string,
