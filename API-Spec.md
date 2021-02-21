@@ -140,11 +140,11 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | updateItemImage       | `id, imageBinary`                                                    | None           |
 | getItem               | `id`                                                                 | ItemObj        |
 | deleteItem            | `id`                                                                 | None           |
-| itemsOfCategory    | `category, limit, page, reversed(boolean), Community`        | listOf ItemObj |
-| itemsOfSubCategory | `subCategoryName, limit, page, reversed(boolean), Community` | listOf ItemObj |
+| itemsOfCategory    | `category, limit, page, reversed(boolean), communityName`        | listOf ItemObj |
+| itemsOfSubCategory | `subCategoryName, limit, page, reversed(boolean), communityName` | listOf ItemObj |
 | newestItems        | `limit, communityName, category (optional)`                   | listOf ItemObj |
 | itemsOfUser | `limit, page, userEmail, reversed(boolean)` | listOf ItemObj|
-| searchItem    | `searchKeyword, category,subCategoryName, limit, page, community` | listOf ItemObj |
+| searchItem    | `searchKeyword, category,subCategoryName, limit, page, communityName` | listOf ItemObj |
 
 ## Transaction & Balance
 
