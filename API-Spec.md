@@ -5,6 +5,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 
 ```
 {
+    id: string,
     email: string(unique),
     password: string(hashed?),
     username: string(unique),
@@ -71,8 +72,8 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 ```
 {
     id: string,
-    buyerID: string (email),
-    sellerID: string (email),
+    buyerEmail: string,
+    sellerEmail: string,
     itemID: string,
     quantity: int,
     status: string,
@@ -114,7 +115,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | numOfUnvalidatedUsers (except admins) | communityName (optional)                      | int               |
 | getUser                                  | `email`                                   | UserObj           |
 | createUser                               | all of UserObj's properties               | UserObj           |
-| updateUser                               | `email`, any of the properties of UserObj | UserObj           |
+| patchUser                               | `email`, any of the properties of UserObj | UserObj           |
 | updateUserImage                          | `email, userImageBinary`                  | None              |
 | deleteUser                               | `email`                                   | None              |
 | validateUser| `email`|UserObject|
@@ -127,17 +128,17 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | Function Name     | Argument                                                     | return value    |
 | ----------------- | ------------------------------------------------------------ | --------------- |
 | createOrder       | all Of Properties of OrderObj except `id`                    | OrderObj        |
-| updateOrder       | `id`, any of the intended properties of OrderObj             | OrderObj        |
+| patchOrder       | `id`, any of the intended properties of OrderObj             | OrderObj        |
 | getOrder          | `id`                                                         | OrderObj        |
-| getOrdersOfBuyer  | `buyerID, limit(int), page(int), reversed(boolean)`  | listOf OrderObj |
-| getOrdersOfSeller | `sellerID, limit(int), page(int), reversed(boolean)` | listOf OrderObj |
+| getOrdersOfBuyer  | `buyerEmail, limit(int), page(int), reversed(boolean)`  | listOf OrderObj |
+| getOrdersOfSeller | `sellerEmail, limit(int), page(int), reversed(boolean)` | listOf OrderObj |
 
 ## Item
 
 | Function Name         | Argument                                                             | return value   |
 | --------------------- | -------------------------------------------------------------------- | -------------- |
 | createItem            | all Of ItemObj except id and imageURL                                | ItemObj        |
-| updateItem            | any of ItemObj except id and imageURL                                | ItemObj        |
+| patchItem            | any of ItemObj except id and imageURL                                | ItemObj        |
 | updateItemImage       | `id, imageBinary`                                                    | None           |
 | getItem               | `id`                                                                 | ItemObj        |
 | deleteItem            | `id`                                                                 | None           |
