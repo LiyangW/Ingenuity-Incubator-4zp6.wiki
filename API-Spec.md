@@ -102,8 +102,8 @@
 
 | Function Name                            | Argument                                  | return value      |
 | ---------------------------------------- | ----------------------------------------- | ----------------- |
-| getAdminUsers                            | communityName (optional)                      | listOf UserObject |
-| getUnvalidatedUsers                      | communityName (optional                       | listOf UserObject |
+| searchAdminUsers                            | communityName (optional)                      | listOf UserObject |
+| searchUnvalidatedUsers                      | communityName (optional                       | listOf UserObject |
 | getNumOfValidatedUsers (except admins)   | communityName (optional)                      | int               |
 | getNumOfUnvalidatedUsers (except admins) | communityName (optional)                      | int               |
 | getUser                                  | `email`                                   | UserObj           |
@@ -111,6 +111,7 @@
 | updateUser                               | `email`, any of the properties of UserObj | UserObj           |
 | updateUserImage                          | `email, userImageBinary`                  | None              |
 | deleteUser                               | `email`                                   | None              |
+| validateUser| `email`|UserObject|
 
 ## Order
 
