@@ -103,7 +103,7 @@
 | Function Name                            | Argument                                  | return value      |
 | ---------------------------------------- | ----------------------------------------- | ----------------- |
 | searchAdminUsers                            | communityName (optional)                      | listOf UserObject |
-| searchUnvalidatedUsers                      | communityName (optional                       | listOf UserObject |
+| searchUnvalidatedUsers(except admins)                      | communityName (optional                       | listOf UserObject |
 | numOfValidatedUsers (except admins)   | communityName (optional)                      | int               |
 | numOfUnvalidatedUsers (except admins) | communityName (optional)                      | int               |
 | getUser                                  | `email`                                   | UserObj           |
