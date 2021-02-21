@@ -46,7 +46,8 @@
     userEmail: string (email),
     averageRating: int (0 to 5),
     numberOfFeedbacks: int,
-    communityName: string
+    communityName: string,
+createdTime: dateTime
 }
 ```
 
