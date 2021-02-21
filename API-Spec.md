@@ -14,6 +14,7 @@
     firstName: string,
     lastName: string,
     birthday: Date,
+    company: string,
     userImage: string(url to s3 storage),
     validateStatus: boolean,
     validateTime: DateTime,
