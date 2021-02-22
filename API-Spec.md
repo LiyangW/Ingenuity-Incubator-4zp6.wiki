@@ -115,6 +115,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | numOfUnvalidatedUsers (except admins) | communityName (optional)                      | int               |
 | getUser                                  | `email`                                   | UserObj           |
 | createUser                               | all of UserObj's properties               | UserObj           |
+| createAdminUser                               | all of UserObj's properties (except `admin`)              | UserObj           |
 | patchUser                               | `email`, any of the properties of UserObj | UserObj           |
 | updateUserImage                          | `email, userImageBinary`                  | None              |
 | deleteUser                               | `email`                                   | None              |
