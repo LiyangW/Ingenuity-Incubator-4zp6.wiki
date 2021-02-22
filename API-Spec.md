@@ -121,6 +121,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | validateUser| `email`|UserObject|
 | banUser| `email` | UserObject|
 | promoteToAdmin| `email`| UserObject|
+| promoteToManager| `email`| UserObject|
 | signIn | `email, password` | UserObject|
 
 ## Order
