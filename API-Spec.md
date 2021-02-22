@@ -28,7 +28,8 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
     country: string,
     postcode: string，
     shoppingCart: [itemId],
-    items: [itemId]
+    items: [itemId],
+    currentCredit: int
 }
 ```
 
@@ -125,6 +126,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | promoteToAdmin| `email`| UserObject|
 | promoteToManager| `email`| UserObject|
 | signIn | `email, password` | UserObject|
+| getCurrentCredit | `email` | int|
 
 ## Order
 
@@ -160,7 +162,6 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | getTransactionsOfUser | `userEmail, limit, page,reversed(boolean)`                             | list of TransactionObj |
 | adminAddCreditToUser       | `receiverEmail, adminEmail,creditUnit`                       |       int(currentCredit)| 
 | adminDeductCreditFromUser | `senderEmail, adminEmail, credit` | int (currentCredit)|
-| getCurrentBalance | `userEmail` | int|
 
 
 ## Feedback
