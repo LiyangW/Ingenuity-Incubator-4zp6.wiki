@@ -158,7 +158,8 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | createTransaction     | `senderEmail, receiverEmail, creditUnit,transactionToken` | TransactionObj         |
 | getTransaction        | `id`                                                      | TransactionObj         |
 | getTransactionsOfUser | `userEmail, limit, page,reversed(boolean)`                             | list of TransactionObj |
-| adminAddCreditToUser       | `receiverEmail, adminEmail,creditUnit`                       |       int(currentCredit)| |adminDeductCreditFromUser | `senderEmail, adminEmail, credit` | int (currentCredit)|
+| adminAddCreditToUser       | `receiverEmail, adminEmail,creditUnit`                       |       int(currentCredit)| 
+| adminDeductCreditFromUser | `senderEmail, adminEmail, credit` | int (currentCredit)|
 | getCurrentBalance | `userEmail` | int|
 
 
