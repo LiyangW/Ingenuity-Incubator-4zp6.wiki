@@ -3,7 +3,8 @@
 You can open issues in the [Frontend Repo](https://github.com/MacAquafina/reframery-frontend).
 
 
-# Install and Run(Testing Environment------------------------Liyang)
+# Find the Website [Here](https://reframery-web.herokuapp.com/)
+
 
 # Basic Usage
 ## 1 Introduction
@@ -11,7 +12,7 @@ You can open issues in the [Frontend Repo](https://github.com/MacAquafina/refram
  * There are three classes of users: buyers and sellers, administrators, managers.
  * Buyers and sellers can create a new account in the website. After the administrators validate the new account, 
  they will get the initial 25 dollars in their account and they buy items and add items for selling.
- * Managers can validate/invalidate a user, update user balance, promote an administrator to a manager, create an new administrator, update their personal information
+ * Managers can validate/invalidate a user, update user balance, promote an administrator to a manager, create a new administrator, update their personal information
  * Administrator has less permission than managers, they can only validate a user and update their personal information
 
 ## 2 Signin Sample Account
