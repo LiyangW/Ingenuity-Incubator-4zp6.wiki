@@ -95,9 +95,10 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 ```
 {
     id: string,
-    senderID: string (email),
-    receiverID: string (email),
-    time: dateTime,
+    senderEmail: string (email),
+    receiverEmail: string (email),
+    adminSenderEmail: string,
+    createdTime: dateTime,
     creditUnit: int,
     transactionToken: string
 }
@@ -154,10 +155,11 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 
 | Function Name         | Argument                                                  | return value           |
 | --------------------- | --------------------------------------------------------- | ---------------------- |
-| createTransaction     | `senderID, receiverID, creditUnit, time,transactionToken` | TransactionObj         |
+| createTransaction     | `senderEmail, receiverEmail, creditUnit,transactionToken` | TransactionObj         |
 | getTransaction        | `id`                                                      | TransactionObj         |
-| getTransactionsOfUser | `userEmail, limit, page`                             | list of TransactionObj |
-| addCreditToUser       | `userEmail, creditUnit`                                      |                        |
+| getTransactionsOfUser | `userEmail, limit, page,reversed(boolean)`                             | list of TransactionObj |
+| adminAddCreditToUser       | `receiverEmail, adminSenderEmail,creditUnit`                       |       int(currentCredit)           |
+| getCurrentBalance | `userEmail` | int|
 
 
 ## Feedback
