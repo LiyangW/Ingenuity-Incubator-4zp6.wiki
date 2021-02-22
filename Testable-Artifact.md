@@ -94,6 +94,7 @@ You can update the personal information(the functionality of username and passwo
 ### 6.3 Wallet   ------------Weijie
 You can check your balance and transaction details here.
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/mywallet.png)
+
 ### 6.4 History   ------------Shanghong
 
 
