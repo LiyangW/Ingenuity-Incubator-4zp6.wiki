@@ -123,7 +123,6 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | deleteUser                               | `email`                                   | None              |
 | validateUser| `email`|UserObject|
 | banUser| `email` | UserObject|
-| promoteToAdmin| `email`| UserObject|
 | promoteToManager| `email`| UserObject|
 | signIn | `email, password` | UserObject|
 | getCurrentCredit | `email` | int|
