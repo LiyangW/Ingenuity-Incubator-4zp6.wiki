@@ -24,12 +24,12 @@ email: manager01@gmail.com
 password: AAaa11
 
 ### 2.2 Sign in as an administrator
-email: admin02@gmail.com 
+email: admin01@gmail.com 
 
 password: AAaa11
 
 ### 2.3 Sign in as a client user(seller and buyer)
-email: tester@gmail.com
+email: user001@gmail.com
 
 password: AAaa11
 
