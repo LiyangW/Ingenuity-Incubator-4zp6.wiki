@@ -8,6 +8,8 @@ You can open issues in the [Frontend Repo](https://github.com/MacAquafina/refram
 2. `npm install` inside the local folder
 3. `npm start` start up the server
 
+*NOTE*
+
 
 # Basic Usage
 ## 1 Introduction
