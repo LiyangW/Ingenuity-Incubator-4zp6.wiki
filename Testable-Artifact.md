@@ -37,58 +37,72 @@ password: AAaa11
 ## 3 Home page, register, signin
 ### 3.1 Reframery Homepage
 You can click the community name to enter a community home page, we currently just have sample data in the community of Canada.
+
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/Homepage.PNG)
 
 
 ### 3.2 Home Page for Canada
+
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/Community-home-page.PNG)
 
 ### 3.3 Register Page
 You can create a new account in the register page
+
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/Registerpage.PNG)
 
 ### 3.4 Singin Page
 You can use the previous sample account to sign in or use your own account created in the register page
+
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/Signinpage.PNG)
 
 
 ## 4 Manager permissions
 ### 4.1 My Admin page
-You can view how many user in the system. 
+You can view how many user in the system(the function have not been done yet).
+
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/ManagerUserPage.PNG)
 
 ### 4.2 Awaiting validation page
-You can view a list of unvalidated users, you can click the Validate button to validate the user
+You can view a list of invalidated users, you can click the Validate button to validate the user, after that, refresh the page, then the user who you are validating will not be shown in this page.
+
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/ManagerUser-ValidateUsersPage.PNG)
 
-### 4.3 Update User Balance page
- * Enter the user email(for example: user02@gmail.com) and click the Search button to go to a new page, 
-where the manager can update the user balance and invalidate the user.
- * Enter a integer for input box, and click Add or Deduct button to add balance to user or deduct balance from user
- * Click the Invalidate button, the user Info will be remove from current page 
+### 4.3 Update User Balance and ban a user
+ * Enter a validated user email(for example: user07@gmail.com, user008@gmail.com, user009@gmail.com) and click the Search button to go to a new page,  
+where the manager can update the user's balance and ban the user(please do not ban the sample user: user001@gmail.com ).
+ * Enter a number in the input box, and click Add or Deduct button to add balance to user or deduct balance from user
+ * Click the ban button, the Status will change to be locked.
+ * You can search the user to see the the changes of Current Credit and Status.
+ 
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/ManagerUser-UpdateUserBalancePage.PNG)
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/ManagerUser-UpdateUserBalance-InvalidateUser.PNG)
 
 ### 4.4 Administrator Management page
-You can click the Promote As Manger button to promote a administrator to manager or click the link(create a new administrator) to create a new administrator.
+You can click the Promote As Manger button to promote a administrator to manager or click the link(create a new administrator) to create a new administrator. please do not promote the sample administrator: admin01@gmail.com.
+After you promote the administrators, you need to refresh the page, and there is no button of Promote As Manager.
+
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/ManagerUser-ManagerAdmins.PNG)
 
 ### 4.5 Administrator Management page
-You can update the manager personal information(the functionality of username and password will not be permitted in the testing)
+You can update the manager personal information(please do not update the information of manager01@gmail.com and admin01@gmail.com). You need to refresh the page to see the updating information. 
+
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/ManagerUser-AccountSetting.PNG)
 
 ## 5 Administrator permissions
 The administrator has no permission for update user balance and manage administrators.
+
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/AdminstratorUserPage.PNG)
 
 ## 6 buyer and seller Permissions
 You can navigate the header and sidebar to check the following functionality.
+
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/SigninUserPage.PNG)
 
 ### 6.1 Purchase Process   ------------Shanghong
 
 ### 6.2 Account Setting
-You can update the personal information(the functionality of username and password will not be permitted in the testing)
+You can update your personal information by entering a new value for the labels and then click the Add or Update button. You need to refresh the page to see the updating information. 
+
 ![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/screenshot/MyprofilePage.PNG)
 
 ### 6.3 Wallet   ------------Weijie
