@@ -8,7 +8,13 @@ You can open issues in the [Frontend Repo](https://github.com/MacAquafina/refram
 2. `npm install` inside the local folder
 3. `npm start` start up the server
 
-_NOTE_
+_NOTE_: If the browser asks for a username and password, input 
+```
+{
+username: "access_key_admin",
+password: "secret_key_hush"
+}
+```
 
 
 # Basic Usage
