@@ -3,7 +3,10 @@
 You can open issues in the [Frontend Repo](https://github.com/MacAquafina/reframery-frontend).
 
 
-# Find the Website [Here](https://reframery-web.herokuapp.com/)
+# Setup and Run
+1. `git clone git@github.com:MacAquafina/reframery-frontend.git` download the git repo to a local folder
+2. `npm install` inside the local folder
+3. `npm start` start up the server
 
 
 # Basic Usage
