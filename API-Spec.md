@@ -50,7 +50,9 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
     averageRating: int (0 to 5),
     numberOfFeedbacks: int,
     communityName: string,
-    createdTime: dateTime
+    createdTime: dateTime,
+    city: string,
+    province: string
 }
 ```
 
