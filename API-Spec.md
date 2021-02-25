@@ -63,7 +63,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
     id: id,
     itemID: string,
     userEmail: string (email),
-    raterID,
+    raterEmail: string,
     rating: int (0 to 5),
     createdTime: dateTime,
     description: string
@@ -173,4 +173,4 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | getAverageRatingOfUser | `userEmail`                     | int                 |
 | getFeedback            | `feedbackID`                 | FeedbackObj         |
 | getFeedbacksOfUser     | `userEmail`                     | list of FeedbackObj |
-| getFeedbacksOfRater    | `raterID`                    | list of FeedbackObj |
+| getFeedbacksOfRater    | `raterEmail`                    | list of FeedbackObj |
