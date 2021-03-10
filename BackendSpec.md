@@ -113,7 +113,7 @@
 | Function Name                            | Argument                                  | return value      |
 | ---------------------------------------- | ----------------------------------------- | ----------------- |
 | getAdminUsers                            | communityName (optional)                  | listOf UserObject |
-| getUnvalidatedUsers                      | communityName (optional                   | listOf UserObject |
+| getUnvalidatedUsers (except admins)                       | communityName (optional                   | listOf UserObject |
 | getNumOfValidatedUsers (except admins)   | communityName (optional)                  | int               |
 | getNumOfUnvalidatedUsers (except admins) | communityName (optional)                  | int               |
 | getUser                                  | `email`                                   | UserObj           |
@@ -129,8 +129,8 @@
 | createOrder       | all Of Properties of OrderObj except `id`                    | OrderObj        |
 | updateOrder       | `id`, any of the intended properties of OrderObj             | OrderObj        |
 | getOrder          | `id`                                                         | OrderObj        |
-| getOrdersOfBuyer  | `buyerID, limit(int), startingFrom(int), reversed(boolean)`  | listOf OrderObj |
-| getOrdersOfSeller | `sellerID, limit(int), startingFrom(int), reversed(boolean)` | listOf OrderObj |
+| getOrdersOfBuyer  | `buyerEmail, limit(int), page(int), reversed(boolean)`  | listOf OrderObj |
+| getOrdersOfSeller | `sellerEmail, limit(int), page(int), reversed(boolean)` | listOf OrderObj |
 
 ## Item
 
@@ -141,37 +141,27 @@
 | updateItemImage       | `id, imageBinary`                                                    | None           |
 | getItem               | `id`                                                                 | ItemObj        |
 | deleteItem            | `id`                                                                 | None           |
-| getItemsOfCategory    | `category, limit, startingFrom, reversed(boolean), Community`        | listOf ItemObj |
-| getItemsOfSubCategory | `subCategoryName, limit, startingFrom, reversed(boolean), Community` | listOf ItemObj |
-| getNewestItems        | `limit, community (optional), category (optional)`                   | listOf ItemObj |
+| getItemsOfCategory    | `category, limit,  page, reversed(boolean), communityName`        | listOf ItemObj |
+| getItemsOfSubCategory | `subCategoryName, limit, page, reversed(boolean), communityName` | listOf ItemObj |
+| getNewestItems        | `limit, communityName, category (optional)`                   | listOf ItemObj |
+| itemsOfUser        | `limit, page, userEmail, reversed(boolean)`                           | listOf ItemObj |
+| searchItem         | `searchKeyword, category,subCategoryName, limit, page, communityName` | listOf ItemObj |
 
 ## Transaction & Balance
 
 | Function Name         | Argument                                                  | return value           |
 | --------------------- | --------------------------------------------------------- | ---------------------- |
-| createTransaction     | `senderID, receiverID, creditUnit, time,transactionToken` | TransactionObj         |
+| createTransaction     | allOfTransaction Object's Attr except ID | TransactionObj         |
 | getTransaction        | `id`                                                      | TransactionObj         |
-| getTransactionsOfUser | `userID, limit, startingFrom`                             | list of TransactionObj |
-| addCreditToUser       | `userId, creditUnit`                                      |                        |
+| getTransactionsOfUser | `userID, limit, page,reversed(boolean)`                             | list of TransactionObj |
 
-## Authentication
-
-| Function Name | Argument          | return value                         |
-| ------------- | ----------------- | ------------------------------------ |
-| signIn        | `email, password` | jwt token, userObj (except password) |
 
 ## Feedback
 
 | Function Name          | Argument                     | return value        |
 | ---------------------- | ---------------------------- | ------------------- |
 | createFeedback         | all of FeedbackObj except id | FeedbackObj         |
-| getAverageRatingOfUser | `userID`                     | int                 |
+| getAverageRatingOfUser | `userEmail`                  | int                 |
 | getFeedback            | `feedbackID`                 | FeedbackObj         |
-| getFeedbacksOfUser     | `userID`                     | list of FeedbackObj |
-| getFeedbacksOfRater    | `raterID`                    | list of FeedbackObj |
-
-## Seach
-
-| Function Name | Argument                                                                  | return value   |
-| ------------- | ------------------------------------------------------------------------- | -------------- |
-| searchItem    | `searchKeyword, category,subCategoryName, limit, startingFrom, community` | listOf ItemObj |
+| getFeedbacksOfUser     | `userEmail`                  | list of FeedbackObj |
+| getFeedbacksOfRater    | `raterEmail`                 | list of FeedbackObj |
