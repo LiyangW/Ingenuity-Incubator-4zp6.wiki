@@ -1,4 +1,5 @@
 Find the repo [here](https://github.com/MacAquafina/reframery-api)
+
 # DataStructure
 
 ## `User`
@@ -110,66 +111,65 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 
 ## Users
 
-| Function Name                            | Argument                                  | return value      |
-| ---------------------------------------- | ----------------------------------------- | ----------------- |
-| searchAdminUsers                            | communityName (optional)                      | listOf UserObject |
-| searchUnvalidatedUsers(except admins)                      | communityName (optional                       | listOf UserObject |
-| numOfValidatedUsers (except admins)   | communityName (optional)                      | int               |
-| numOfUnvalidatedUsers (except admins) | communityName (optional)                      | int               |
-| getUser                                  | `email`                                   | UserObj           |
-| createUser                               | all of UserObj's properties               | UserObj           |
-| createAdminUser                               | all of UserObj's properties (except `admin`)              | UserObj           |
-| patchUser                               | `email`, any of the properties of UserObj | UserObj           |
-| updateUserImage                          | `email, userImageBinary`                  | None              |
-| deleteUser                               | `email`                                   | None              |
-| validateUser| `email`|UserObject|
-| banUser| `email` | UserObject|
-| promoteToManager| `email`| UserObject|
-| signIn | `email, password` | UserObject|
-| getCurrentCredit | `email` | int|
+| Function Name                         | Argument                                     | return value      |
+| ------------------------------------- | -------------------------------------------- | ----------------- |
+| searchAdminUsers                      | communityName (optional)                     | listOf UserObject |
+| searchUnvalidatedUsers(except admins) | communityName (optional                      | listOf UserObject |
+| numOfValidatedUsers (except admins)   | communityName (optional)                     | int               |
+| numOfUnvalidatedUsers (except admins) | communityName (optional)                     | int               |
+| getUser                               | `email`                                      | UserObj           |
+| createUser                            | all of UserObj's properties                  | UserObj           |
+| createAdminUser                       | all of UserObj's properties (except `admin`) | UserObj           |
+| patchUser                             | `email`, any of the properties of UserObj    | UserObj           |
+| updateUserImage                       | `email, userImageBinary`                     | None              |
+| deleteUser                            | `email`                                      | None              |
+| validateUser                          | `email`                                      | UserObject        |
+| banUser                               | `email`                                      | UserObject        |
+| promoteToManager                      | `email`                                      | UserObject        |
+| signIn                                | `email, password`                            | UserObject        |
+| getCurrentCredit                      | `email`                                      | int               |
 
 ## Order
 
-| Function Name     | Argument                                                     | return value    |
-| ----------------- | ------------------------------------------------------------ | --------------- |
-| createOrder       | all Of Properties of OrderObj except `id`                    | OrderObj        |
-| patchOrder       | `id`, any of the intended properties of OrderObj             | OrderObj        |
-| getOrder          | `id`                                                         | OrderObj        |
+| Function Name     | Argument                                                | return value    |
+| ----------------- | ------------------------------------------------------- | --------------- |
+| createOrder       | all Of Properties of OrderObj except `id`               | OrderObj        |
+| patchOrder        | `id`, any of the intended properties of OrderObj        | OrderObj        |
+| getOrder          | `id`                                                    | OrderObj        |
 | getOrdersOfBuyer  | `buyerEmail, limit(int), page(int), reversed(boolean)`  | listOf OrderObj |
 | getOrdersOfSeller | `sellerEmail, limit(int), page(int), reversed(boolean)` | listOf OrderObj |
 
 ## Item
 
-| Function Name         | Argument                                                             | return value   |
-| --------------------- | -------------------------------------------------------------------- | -------------- |
-| createItem            | all Of ItemObj except id and imageURL                                | ItemObj        |
-| patchItem            | any of ItemObj except id and imageURL                                | ItemObj        |
-| updateItemImage       | `id, imageBinary`                                                    | None           |
-| getItem               | `id`                                                                 | ItemObj        |
-| deleteItem            | `id`                                                                 | None           |
-| itemsOfCategory    | `category, limit, page, reversed(boolean), communityName`        | listOf ItemObj |
-| itemsOfSubCategory | `subCategoryName, limit, page, reversed(boolean), communityName` | listOf ItemObj |
-| newestItems        | `limit, communityName, category (optional)`                   | listOf ItemObj |
-| itemsOfUser | `limit, page, userEmail, reversed(boolean)` | listOf ItemObj|
-| searchItem    | `searchKeyword, category,subCategoryName, limit, page, communityName` | listOf ItemObj |
+| Function Name      | Argument                                                              | return value   |
+| ------------------ | --------------------------------------------------------------------- | -------------- |
+| createItem         | all Of ItemObj except id and imageURL                                 | ItemObj        |
+| patchItem          | any of ItemObj except id and imageURL                                 | ItemObj        |
+| updateItemImage    | `id, imageBinary`                                                     | None           |
+| getItem            | `id`                                                                  | ItemObj        |
+| deleteItem         | `id`                                                                  | None           |
+| itemsOfCategory    | `category, limit, page, reversed(boolean), communityName`             | listOf ItemObj |
+| itemsOfSubCategory | `subCategoryName, limit, page, reversed(boolean), communityName`      | listOf ItemObj |
+| newestItems        | `limit, communityName, category (optional)`                           | listOf ItemObj |
+| itemsOfUser        | `limit, page, userEmail, reversed(boolean)`                           | listOf ItemObj |
+| searchItem         | `searchKeyword, category,subCategoryName, limit, page, communityName` | listOf ItemObj |
 
 ## Transaction & Balance
 
-| Function Name         | Argument                                                  | return value           |
-| --------------------- | --------------------------------------------------------- | ---------------------- |
-| createTransaction     | `senderEmail, receiverEmail, creditUnit,transactionToken` | TransactionObj         |
-| getTransaction        | `id`                                                      | TransactionObj         |
-| getTransactionsOfUser | `userEmail, limit, page,reversed(boolean)`                             | list of TransactionObj |
-| adminAddCreditToUser       | `receiverEmail, adminEmail,creditUnit`                       |       int(currentCredit)| 
-| adminDeductCreditFromUser | `senderEmail, adminEmail, credit` | int (currentCredit)|
-
+| Function Name             | Argument                                                  | return value           |
+| ------------------------- | --------------------------------------------------------- | ---------------------- |
+| createTransaction         | `senderEmail, receiverEmail, creditUnit,transactionToken` | TransactionObj         |
+| getTransaction            | `id`                                                      | TransactionObj         |
+| getTransactionsOfUser     | `userEmail, limit, page,reversed(boolean)`                | list of TransactionObj |
+| adminAddCreditToUser      | `receiverEmail, adminEmail,creditUnit`                    | int(currentCredit)     |
+| adminDeductCreditFromUser | `senderEmail, adminEmail, credit`                         | int (currentCredit)    |
 
 ## Feedback
 
 | Function Name          | Argument                     | return value        |
 | ---------------------- | ---------------------------- | ------------------- |
 | createFeedback         | all of FeedbackObj except id | FeedbackObj         |
-| getAverageRatingOfUser | `userEmail`                     | int                 |
+| getAverageRatingOfUser | `userEmail`                  | int                 |
 | getFeedback            | `feedbackID`                 | FeedbackObj         |
-| getFeedbacksOfUser     | `userEmail`                     | list of FeedbackObj |
-| getFeedbacksOfRater    | `raterEmail`                    | list of FeedbackObj |
+| getFeedbacksOfUser     | `userEmail`                  | list of FeedbackObj |
+| getFeedbacksOfRater    | `raterEmail`                 | list of FeedbackObj |
