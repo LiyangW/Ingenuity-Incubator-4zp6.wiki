@@ -4,6 +4,7 @@
 
 ```
 {
+    id: string,
     email: string(unique),
     password: string(hashed?),
     username: string(unique),
@@ -14,9 +15,11 @@
     firstName: string,
     lastName: string,
     birthday: Date,
+    company: string,
     userImage: string(url to s3 storage),
     validateStatus: boolean,
     validateTime: DateTime,
+    banned: boolean,
     manager: boolean,
     address: string,
     city: string,
@@ -32,7 +35,7 @@
 
 ```
 {
-    id: string,
+   id: string,
     category: string (one of product, service, expertise),
     name: string,
     imageURL: string,
@@ -41,9 +44,13 @@
     description: string,
     discount: float (default to 1),
     subCategoryName: string,
-    userID: string (email),
+    userEmail: string (email),
     averageRating: int (0 to 5),
-    feedbacks: [feedbackId]
+    numberOfFeedbacks: int,
+    communityName: string,
+    createdTime: dateTime,
+    city: string,
+    province: string
 }
 ```
 
@@ -53,8 +60,8 @@
 {
     id: id,
     itemID: string,
-    userID: string (email),
-    raterID,
+    userEmail: string (email),
+    raterEmail: string,
     rating: int (0 to 5),
     createdTime: dateTime,
     description: string
@@ -66,8 +73,8 @@
 ```
 {
     id: string,
-    buyerID: string (email),
-    sellerID: string (email),
+    buyerEmail: string,
+    sellerEmail: string,
     itemID: string,
     quantity: int,
     status: string,
@@ -79,7 +86,9 @@
     postcode: string,
     totalItemPrice: int,
     taxPrice: int（0 for now),
-    shipingTrackingNumber: string
+    shipingTrackingNumber: string,
+    createdTime: dateTime
+
 }
 ```
 
@@ -88,9 +97,10 @@
 ```
 {
     id: string,
-    senderID: string (email),
-    receiverID: string (email),
-    time: dateTime,
+    senderEmail: string (email),
+    receiverEmail: string (email),
+    adminEmail: string,
+    createdTime: dateTime,
     creditUnit: int,
     transactionToken: string
 }
