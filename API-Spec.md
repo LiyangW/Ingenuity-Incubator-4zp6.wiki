@@ -153,7 +153,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | itemsOfSubCategory | `subCategoryName, limit, page, reversed(boolean), communityName`      | listOf ItemObj |
 | newestItems        | `limit, communityName, category (optional)`                           | listOf ItemObj |
 | itemsOfUser        | `limit, page, userEmail, reversed(boolean)`                           | listOf ItemObj |
-| searchItem         | `searchKeyword, category,subCategoryName, limit, page, communityName` | listOf ItemObj |
+| searchItem         | `searchKeyword, category (optional),subCategoryName (optional), limit, page, communityName (optional)` | listOf ItemObj |
 
 ## Transaction & Balance
 
