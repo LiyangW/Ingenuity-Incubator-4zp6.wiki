@@ -32,7 +32,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
     currentCredit: int
 }
 ```
-## `Carts`
+## `Cart`
 ```
 {
     id: string,
