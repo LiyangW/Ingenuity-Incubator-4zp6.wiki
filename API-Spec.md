@@ -144,6 +144,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | getUserCarts                     | `userEmail`                                      | listOf CartObj               |
 | createCart | all of CartObj's properties (except id, createTime) | CartObj| 
 | deleteCart| id | none|
+| numOfCartsForUser| userEmail | int| 
 | addItemToCart| cartId, itemId, count | CartObj|
 | updateItemCount| cartId, itemId, count | CartObj|
 | deleteItemFromCart|  cartId, itemId |CartObj|
