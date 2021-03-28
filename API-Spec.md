@@ -115,9 +115,9 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | Function Name                         | Argument                                     | return value      |
 | ------------------------------------- | -------------------------------------------- | ----------------- |
 | searchAdminUsers                      | communityName (optional)                     | listOf UserObject |
-| searchUnvalidatedUsers(except admins) | communityName (optional                      | listOf UserObject |
-| numOfValidatedUsers (except admins)   | communityName (optional)                     | int               |
-| numOfUnvalidatedUsers (except admins) | communityName (optional)                     | int               |
+| searchUnvalidatedUsers(except admins, banned) | communityName (optional                      | listOf UserObject |
+| numOfValidatedUsers (except admins,banned)   | communityName (optional)                     | int               |
+| numOfUnvalidatedUsers (except admins,banned) | communityName (optional)                     | int               |
 | getUser                               | `email`                                      | UserObj           |
 | createUser                            | all of UserObj's properties                  | UserObj           |
 | createAdminUser                       | all of UserObj's properties (except `admin`) | UserObj           |
