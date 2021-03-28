@@ -37,7 +37,8 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 {
     id: string,
     userEmail: string,
-    items: [{itemId: string, count: int}]
+    items: [{itemId: string, count: int}],
+    createTime: DateTime
 }
 ```
 
@@ -142,6 +143,9 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | ------------------------------------- | -------------------------------------------- | ----------------- |
 | getUserCarts                     | `userEmail`                                      | listOf CartObj               |
 | createCart | all of UserObj's properties (except id) | CartObj| 
+| addItemToCart| cartId, itemId, count | CartObj|
+| updateItemCount| cartId, itemId, count | CartObj|
+| deleteItemFromCart|  cartId, itemId |CartObj|
 
 ## Order
 
