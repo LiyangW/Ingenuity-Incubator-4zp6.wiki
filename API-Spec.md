@@ -141,6 +141,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | Function Name                         | Argument                                     | return value      |
 | ------------------------------------- | -------------------------------------------- | ----------------- |
 | getUserCarts                     | `userEmail`                                      | listOf CartObj               |
+| createCart | all of UserObj's properties (except id) | CartObj| 
 
 ## Order
 
