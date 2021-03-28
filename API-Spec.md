@@ -28,9 +28,16 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
     province: string,
     country: string,
     postcode: string，
-    shoppingCart: [itemId],
     items: [itemId],
     currentCredit: int
+}
+```
+## `Carts`
+```
+{
+    id: string,
+    userEmail: string,
+    items: [{itemId: string, count: int}]
 }
 ```
 
@@ -129,6 +136,11 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | promoteToManager                      | `email`                                      | UserObject        |
 | signIn                                | `email, password`                            | UserObject        |
 | getCurrentCredit                      | `email`                                      | int               |
+
+## Cart
+| Function Name                         | Argument                                     | return value      |
+| ------------------------------------- | -------------------------------------------- | ----------------- |
+| getUserCarts                     | `userEmail`                                      | listOf CartObj               |
 
 ## Order
 
