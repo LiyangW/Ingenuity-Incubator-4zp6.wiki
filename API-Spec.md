@@ -70,7 +70,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 ```
 {
     id: id,
-    itemID: string,
+    itemId: string,
     userEmail: string (email),
     raterEmail: string,
     rating: int (0 to 5),
