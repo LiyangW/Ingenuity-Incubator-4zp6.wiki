@@ -194,5 +194,6 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | createFeedback         | all of FeedbackObj except id | FeedbackObj         |
 | getAverageRatingOfUser | `userEmail`                  | int                 |
 | getFeedback            | `feedbackID`                 | FeedbackObj         |
+| getFeedbacksOfItem   | `itemId`                  | list of FeedbackObj |
 | getFeedbacksOfUser     | `userEmail`                  | list of FeedbackObj |
 | getFeedbacksOfRater    | `raterEmail`                 | list of FeedbackObj |
