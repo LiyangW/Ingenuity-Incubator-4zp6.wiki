@@ -158,6 +158,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 | createOrder       | all Of Properties of OrderObj except `id`               | OrderObj        |
 | patchOrder        | `id`, any of the intended properties of OrderObj        | OrderObj        |
 | getOrder          | `id`                                                    | OrderObj        |
+| changeOrderStatus| `id, status` | OrderObj|
 | getOrdersOfBuyer  | `buyerEmail, limit(int), page(int), reversed(boolean)`  | listOf OrderObj |
 | getOrdersOfSeller | `sellerEmail, limit(int), page(int), reversed(boolean)` | listOf OrderObj |
 
