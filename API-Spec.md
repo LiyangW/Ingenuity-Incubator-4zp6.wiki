@@ -97,7 +97,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
     postcode: string,
     totalItemPrice: int,
     taxPrice: int（0 for now),
-    shipingTrackingNumber: string,
+    shippingTrackingNumber: string,
     createdTime: dateTime
 }
 ```
