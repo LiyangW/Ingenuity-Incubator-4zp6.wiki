@@ -693,7 +693,7 @@ The major invariants in the module will be the access token that authenticates t
 
 #### My Item Page
 
-![avatar](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/blob/master/src/img/layout_my_item.png)
+
 
 
 #### Create Item Page
