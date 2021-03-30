@@ -8,6 +8,7 @@ Liyang Wang - 001427336<br>
 Fang Ye - 400273067<br>
 **Instructor** : Dr. Jacques Carette <br>
 **Course** : COMPSCI 4ZP6 <br>
+**Date** : Mar 30, 2021 <br>
  
 
 ## 1. Road Map for implementation
