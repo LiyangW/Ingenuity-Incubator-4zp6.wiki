@@ -11,7 +11,7 @@ Fang Ye - 400273067<br>
 **Date** : Mar 30, 2021 <br>
  
 
-## 1. Road Map for implementation
+## 1. Road Map for Implementation
 [UI requirements](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement%20Specification#311-user-interfaces) \
 [Functional requirements](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement%20Specification#32-functional)
  
@@ -28,7 +28,6 @@ Fang Ye - 400273067<br>
 ### SRS Revisions
 We remove the functionality that allows users to arbitrarily manage the created items by creating/removing subcategory. \
 [Here](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design-Document/_history) is the git commit logs for SRS changes after prototype 2 (Jan 13, 2021).
-
 
 The detail revisions after prototype 2 is [here](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_compare/c5b0c17305ca4c71ca149cb5857dcafffd85225c...0b4caa63ea2a750ce846391c159e353bf6da5407). 
  
