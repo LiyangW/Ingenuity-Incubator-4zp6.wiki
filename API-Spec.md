@@ -37,6 +37,7 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
 {
     id: string,
     userEmail: string,
+    cartName: string,
     items: [{itemId: string, count: int}],
     createTime: DateTime
 }
