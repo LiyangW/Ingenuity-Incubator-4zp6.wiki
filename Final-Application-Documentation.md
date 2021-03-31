@@ -21,17 +21,17 @@ Fang Ye - 400273067<br>
 | ---- | ---- | ------- |------- |------- |
 | UI Requirements | 17 | 17 | 100% |[Code Links for Pages and Components](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement%20Specification#311-user-interfaces) |
 | Functional Requirements - frontend | 21 | 21 | 100% |[Code Links for backend API and frontend API](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement%20Specification#32-functional) |
-| Functional Requirements - backend | 23 | 23 | 100% |[Code Links for backend and frontend modules](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement%20Specification#32-functional) |
+| Functional Requirements - backend | 21 | 21 | 100% |[Code Links for backend and frontend modules](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement%20Specification#32-functional) |
 
 
 ## 3. SRS and Design Revisions
 ### SRS Revisions
-We remove the functionality that allows users to arbitrarily manage the created items by creating/removing subcategory. \
+We remove the functionality that allows users to arbitrarily manage the created items by creating/removing subcategories. \
 [Here](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design-Document/_history) is the git commit logs for SRS changes after prototype 2 (Jan 13, 2021).
 
-The detail revisions after prototype 2 is [here](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_compare/c5b0c17305ca4c71ca149cb5857dcafffd85225c...0b4caa63ea2a750ce846391c159e353bf6da5407). 
+The detail revisions after prototype 2 are [here](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement-Specification/_compare/c5b0c17305ca4c71ca149cb5857dcafffd85225c...0b4caa63ea2a750ce846391c159e353bf6da5407). 
  
 ### Design Revisions
-The design documentation does not change to much after prototype 2. The only updates are the screenshots of final application UI pages. 
-Please check git commit logs for design changes [here](to be done).
+The design documentation does not change too much after prototype 2. The only updates are to fix typos and grammar check. 
+Please check git repo for design documentation [here](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Design%20Document).
 
