@@ -16,7 +16,7 @@ Fang Ye - 400273067<br>
 [Functional requirements](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement%20Specification#32-functional)
  
 ## 2. Finished Work 
-
+\*We applied an online hosting service to update item/user images because the functional backend was not fully implemented by another team.\*
 |Category| Overall Number of Requirements and Modules| finished Number | Percentage|Links |
 | ---- | ---- | ------- |------- |------- |
 | UI Requirements | 17 | 17 | 100% |[Code Links for Pages and Components](https://github.com/LiyangW/Ingenuity-Incubator-4zp6/wiki/Requirement%20Specification#311-user-interfaces) |
