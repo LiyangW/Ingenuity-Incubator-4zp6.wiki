@@ -29,7 +29,8 @@ Find the repo [here](https://github.com/MacAquafina/reframery-api)
     country: string,
     postcode: string，
     items: [itemId],
-    currentCredit: int
+    currentCredit: int,
+    walletAddress: string
 }
 ```
 ## `Cart`
