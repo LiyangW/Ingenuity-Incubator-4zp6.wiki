@@ -27,7 +27,8 @@
     country: string,
     postcode: string，
     shoppingCart: [itemId],
-    items: [itemId]
+    items: [itemId],
+    walletAddress:string
 }
 ```
 
